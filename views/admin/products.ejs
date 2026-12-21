@@ -1,0 +1,16 @@
+<%- include('partials/head', { title: 'Productos' }) %>
+<div class="headrow"><h1>Productos <span class="muted">(<%= products.length %>)</span></h1><a class="btn" href="/admin/productos/nuevo">Agregar producto</a></div>
+<form class="toolbar"><input type="search" name="q" value="<%= q %>" placeholder="Buscar por nombre">
+  <select name="cat"><option value="">Todas las categorías</option><% cats.forEach(c => { %><option value="<%= c.slug %>" <%= cat === c.slug ? 'selected' : '' %>><%= c.name %></option><% }) %></select>
+  <button class="btn btn--sec">Filtrar</button></form>
+<div class="tablewrap"><table class="table">
+  <thead><tr><th></th><th>Producto</th><th>Categoría</th><th>Precio</th><th>Opciones</th><th>Estado</th></tr></thead>
+  <tbody><% products.forEach(p => { %>
+  <tr><td><img class="thumb" src="<%= fmt.img(p.image) %>" alt="" loading="lazy"></td>
+    <td><a href="/admin/productos/<%= p.id %>"><b><%= p.name %></b></a><% if (!p.visible) { %> <span class="pill">oculto</span><% } %></td>
+    <td><%= p.cat_name || '—' %></td>
+    <td><%= fmt.usd(p.price_min || 0) %><%= p.price_max !== p.price_min ? ' – ' + fmt.usd(p.price_max) : '' %></td>
+    <td><%= p.n_variants > 1 ? p.n_avail + ' de ' + p.n_variants + ' disp.' : '—' %></td>
+    <td><% if (!p.available) { %><span class="status status--cancelado">Agotado</span><% } else if (p.last_units) { %><span class="status status--pendiente">Queda<%= p.last_units === 1 ? '' : 'n' %> <%= p.last_units %></span><% } else { %><span class="status status--entregado">Disponible<%= p.untracked ? '' : ' · ' + p.units %></span><% } %></td></tr>
+  <% }) %></tbody></table></div>
+<%- include('partials/foot') %>

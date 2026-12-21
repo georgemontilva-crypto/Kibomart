@@ -1,0 +1,14 @@
+<%- include('partials/head') %>
+<section class="wrap page">
+  <h1 class="logo-type">Blog</h1>
+  <div class="chips">
+    <a class="chip" href="/blog" <%- !kind ? 'aria-current="page"' : '' %>>Todo</a>
+    <a class="chip" href="/blog?tipo=evento" <%- kind === 'evento' ? 'aria-current="page"' : '' %>>Eventos</a>
+    <a class="chip" href="/blog?tipo=guia" <%- kind === 'guia' ? 'aria-current="page"' : '' %>>Pedidos y servicios</a>
+    <a class="chip" href="/blog?tipo=novedad" <%- kind === 'novedad' ? 'aria-current="page"' : '' %>>Novedades</a>
+  </div>
+  <% if (posts.length) { %>
+  <div class="posts"><% posts.forEach(post => { %><%- include('partials/postcard', { post }) %><% }) %></div>
+  <% } else { %><p class="muted">Todavía no hay entradas aquí. Vuelve pronto.</p><% } %>
+</section>
+<%- include('partials/foot') %>

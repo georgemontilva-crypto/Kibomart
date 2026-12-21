@@ -1,0 +1,21 @@
+<%- include('partials/head', { title: post.title || 'Nueva entrada' }) %>
+<div class="headrow"><h1><%= post.id === 'nuevo' ? 'Nueva entrada' : post.title %></h1><% if (post.id !== 'nuevo' && post.published) { %><a href="/blog/<%= post.slug %>" target="_blank" rel="noopener">Ver en la tienda</a><% } %></div>
+<form method="post" action="/admin/blog/<%= post.id %>" enctype="multipart/form-data" class="form">
+  <section class="card">
+    <div class="row"><label>Título <input name="title" value="<%= post.title %>" required></label>
+      <label>Tipo <select name="kind"><option value="evento" <%= post.kind === 'evento' ? 'selected' : '' %>>Evento</option><option value="guia" <%= post.kind === 'guia' ? 'selected' : '' %>>Pedidos y servicios</option><option value="novedad" <%= post.kind === 'novedad' ? 'selected' : '' %>>Novedad</option></select></label></div>
+    <label>Resumen (una o dos líneas, sale en la tarjeta) <input name="excerpt" value="<%= post.excerpt %>"></label>
+    <label>Texto <textarea name="body" rows="14" placeholder="Escribe aquí. Deja una línea en blanco entre párrafos."><%= post.body %></textarea></label>
+    <p class="muted">Formato rápido: <code>## Subtítulo</code> · <code>**negrita**</code> · <code>- lista</code> · <code>[texto](enlace)</code></p>
+  </section>
+  <section class="card">
+    <h2>Fotos</h2>
+    <% if (post.cover) { %><img class="bannerprev" src="/media/<%= post.cover %>" alt=""><% } %>
+    <label>Foto de portada <input type="file" name="cover" accept="image/*"></label>
+    <div class="photos"><% gallery.forEach(f => { %><div class="photo"><img src="/media/<%= f %>" alt=""><label class="check"><input type="checkbox" name="remove_photo" value="<%= f %>"> Quitar</label></div><% }) %></div>
+    <label>Agregar fotos a la galería <input type="file" name="photos" accept="image/*" multiple></label>
+  </section>
+  <div class="actions"><label class="check"><input type="checkbox" name="published" <%= post.published ? 'checked' : '' %>> Publicada</label><button class="btn">Guardar entrada</button>
+    <% if (post.id !== 'nuevo') { %><button class="linkbtn danger" name="delete" value="1" data-confirm-btn="¿Eliminar esta entrada?">Eliminar</button><% } %></div>
+</form>
+<%- include('partials/foot') %>

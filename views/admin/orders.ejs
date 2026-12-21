@@ -1,0 +1,9 @@
+<%- include('partials/head', { title: 'Pedidos' }) %>
+<h1>Pedidos</h1>
+<div class="tabs"><a href="/admin/pedidos" <%- !estado ? 'aria-current="page"' : '' %>>Todos</a><% Object.entries(STATUS).forEach(([k, v]) => { %><a href="/admin/pedidos?estado=<%= k %>" <%- estado === k ? 'aria-current="page"' : '' %>><%= v %></a><% }) %></div>
+<% if (!orders.length) { %><p class="muted">No hay pedidos en esta vista.</p><% } else { %>
+<div class="tablewrap"><table class="table"><thead><tr><th>#</th><th>Fecha</th><th>Cliente</th><th>Pago</th><th>Total</th><th>Estado</th></tr></thead><tbody>
+<% orders.forEach(o => { %><tr><td><a href="/admin/pedidos/<%= o.id %>"><b>#<%= o.id %></b></a></td><td><%= fmt.date(o.created_at) %></td><td><%= o.first_name %> <%= o.last_name %></td>
+  <td><%= o.payment_name %><%= o.proof ? ' 📎' : '' %></td><td><%= fmt.usd(o.total) %></td><td><span class="status status--<%= o.status %>"><%= STATUS[o.status] %></span></td></tr><% }) %>
+</tbody></table></div><% } %>
+<%- include('partials/foot') %>

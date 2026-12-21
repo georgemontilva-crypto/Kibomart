@@ -1,0 +1,5095 @@
+{
+ "categories": [
+  {
+   "name": "Figuras de acrílico",
+   "slug": "figuras-de-acrilico"
+  },
+  {
+   "name": "Anillos",
+   "slug": "anillos"
+  },
+  {
+   "name": "Aretes",
+   "slug": "aretes"
+  },
+  {
+   "name": "Snacks asiáticos",
+   "slug": "snacks-asiaticos"
+  },
+  {
+   "name": "Artículos variados",
+   "slug": "articulos-variados"
+  },
+  {
+   "name": "Entretenimiento",
+   "slug": "entretenimiento"
+  },
+  {
+   "name": "Cajas misteriosas y sobres",
+   "slug": "cajas-misteriosas-y-sobres"
+  },
+  {
+   "name": "Itabags",
+   "slug": "itabags"
+  },
+  {
+   "name": "Accesorios",
+   "slug": "accesorios"
+  },
+  {
+   "name": "Collares y cadenas",
+   "slug": "collares-y-cadenas"
+  },
+  {
+   "name": "Pines",
+   "slug": "pines"
+  },
+  {
+   "name": "Figuras",
+   "slug": "figuras"
+  },
+  {
+   "name": "Gorros y sombreros",
+   "slug": "gorros-y-sombreros"
+  },
+  {
+   "name": "Porta-carnets y holders",
+   "slug": "porta-carnets-y-holders"
+  },
+  {
+   "name": "Llaveros",
+   "slug": "llaveros"
+  },
+  {
+   "name": "Peluches",
+   "slug": "peluches"
+  },
+  {
+   "name": "Pulseras",
+   "slug": "pulseras"
+  }
+ ],
+ "products": [
+  {
+   "name": "Aretes Cartas UNO",
+   "slug": "aretes-cartas-uno",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 2,
+   "created": "2025-03-16 01:25:19",
+   "images": [
+    "a42abc19-4e47-48f5-944f-85965bc87cef.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Banderines Casas Hogwarts",
+   "slug": "banderines-casas-hogwarts",
+   "category": "Artículos variados",
+   "description": "Medidas: Lago 35cm, ancho 30cm",
+   "option_hint": "Elije la casa de tu prefenrencia",
+   "position": 1,
+   "created": "2025-03-16 18:50:41",
+   "images": [
+    "0a6b3d01-1537-4c5a-a011-c8a1a9a3ca80.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hufflepuff",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Ravenclaw",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini bloques animales",
+   "slug": "mini-bloques-animales",
+   "category": "Entretenimiento",
+   "description": "Regalo ideal de lindos animalitos de mini bloques  para armar",
+   "option_hint": "Elije el modelo a comprar",
+   "position": 0,
+   "created": "2025-03-16 19:33:57",
+   "images": [
+    "c4e42adf-9853-4ccc-a0ae-76cf88522373.webp"
+   ],
+   "variants": [
+    {
+     "name": "Pollito",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Caballo",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Hamster",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Rinoceronte",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Tigre",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Ciervo",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Oso",
+     "price": 500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Funko pop Harry Potter",
+   "slug": "funko-pop-harry-potter",
+   "category": "Figuras",
+   "description": "Figura original",
+   "option_hint": "",
+   "position": 0,
+   "created": "2025-03-16 20:00:43",
+   "images": [
+    "bb4b1777-95c0-46e0-96cc-c7535d8bde91.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Gorra y2k negra",
+   "slug": "gorra-y2k-negra",
+   "category": "Gorros y sombreros",
+   "description": "Circunferencia de la cabeza:  58cm",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-03-16 20:53:17",
+   "images": [
+    "8c940769-bb94-4d72-8e80-3d39ef4c7ccf.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Stickers Stray kids",
+   "slug": "stickers-stray-kids",
+   "category": "Artículos variados",
+   "description": "Paquete de 7 stickers aleatorios",
+   "option_hint": "",
+   "position": 11,
+   "created": "2025-03-16 21:22:27",
+   "images": [
+    "a51ab026-829d-4ba6-b2d6-8f99c5f4da3d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 100,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Ppulbatu TXT",
+   "slug": "llaveros-ppulbatu-txt",
+   "category": "Llaveros",
+   "description": "Medidas 5cm de alto",
+   "option_hint": "Elije el modelo",
+   "position": 24,
+   "created": "2025-03-16 21:22:28",
+   "images": [
+    "ca22e3ef-245f-4ae2-872b-432cf48990bc.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hwang Choon (Yeonjun)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Choi Yong Meong (Soobin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Hhm Nya Ring (Huening Kai)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Da-go-nyang (Taehyun)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Bamgeut (Beomgyu)",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Aniteez",
+   "slug": "llaveros-aniteez",
+   "category": "Llaveros",
+   "description": "Incluye foto grupal de ateez tipo postal de regalo",
+   "option_hint": "Elije el modelo",
+   "position": 21,
+   "created": "2025-03-16 21:22:29",
+   "images": [
+    "cd37cd2e-7b54-4765-91ac-5182b70c92c7.webp"
+   ],
+   "variants": [
+    {
+     "name": "JJOONGrami · Hongjoong.",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "DDEONGbyeoli · Seonghwa.",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "TYUdeongi · Yunho.",
+     "price": 400,
+     "sold_out": 0
+    },
+    {
+     "name": "HETmongi · Yeosang.",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "SANdeoki · San.",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "bbyongMING · Mingi",
+     "price": 400,
+     "sold_out": 0
+    },
+    {
+     "name": "WOOYOnyang · Wooyoung.",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "JJONGbear. Jongho.",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros BT21 Bebes Edition",
+   "slug": "llaveros-bt21-bebes-edition",
+   "category": "Llaveros",
+   "description": "Medidas de alto 4cm",
+   "option_hint": "",
+   "position": 19,
+   "created": "2025-03-16 21:30:41",
+   "images": [
+    "05b90434-eea9-4a71-95e1-3cf81bcdcb7b.webp"
+   ],
+   "variants": [
+    {
+     "name": "Tata (V)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mang (J-hope)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Chimmy (Jimin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Cooky (Jungkook)",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Shooky (Suga)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "RJ (Jin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Koya (RM)",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Llaveros BT21 Art Edition",
+   "slug": "llaveros-bt21-art-edition",
+   "category": "Llaveros",
+   "description": "Medidas de alto 4cm",
+   "option_hint": "",
+   "position": 20,
+   "created": "2025-03-16 21:32:05",
+   "images": [
+    "96e22e34-bade-44ec-8458-9ef6115b0c77.webp"
+   ],
+   "variants": [
+    {
+     "name": "Tata (V)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mang (J-hope)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Chimmy (Jimin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Cooky (Jungkook)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Shooky (Suga)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "RJ (Jin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Koya (RM)",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llavero Teto",
+   "slug": "llavero-teto",
+   "category": "Llaveros",
+   "description": "Largo 7cm",
+   "option_hint": "Elije un modelo",
+   "position": 0,
+   "created": "2025-03-16 21:57:36",
+   "images": [
+    "311c2001-e306-46dc-9e77-7d5149cdd400.webp"
+   ],
+   "variants": [
+    {
+     "name": "Izquierda",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Derecha",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llavero The freak circus",
+   "slug": "llavero-the-freak-circus",
+   "category": "Llaveros",
+   "description": "Tamaño: 5cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 1,
+   "created": "2025-03-16 21:57:37",
+   "images": [
+    "6dc09517-e1dd-433e-9cbb-aa721ac0dca5.webp"
+   ],
+   "variants": [
+    {
+     "name": "Pierrot",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Harlequin",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llavero Capibara arcoiris",
+   "slug": "llavero-capibara-arcoiris",
+   "category": "Llaveros",
+   "description": "Tamaño 5.5cm",
+   "option_hint": "",
+   "position": 2,
+   "created": "2025-03-17 17:58:33",
+   "images": [
+    "1f3106e1-cf4d-4bb4-a7b7-24f6f74a3b00.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Kimetsu no Yaiba",
+   "slug": "llaveros-kimetsu-no-yaiba",
+   "category": "Llaveros",
+   "description": "Medida 5cm. Puede solicitar foto de la opción de su preferencia",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-03-17 18:24:24",
+   "images": [
+    "a8cf56d6-e96b-4471-a8c9-d37f3ac46ac9.webp"
+   ],
+   "variants": [
+    {
+     "name": "Sanemi Shinazugawa",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Gyomei Himejima",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Kanae Kocho",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Makoto",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Muichiro Tokito",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Tengen Uzui",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Sabito",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mitsuri Kanjori",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Kyojuro Rengoku",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Muzan Kibutsuji",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Shinobu Kocho",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Nezuko",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Tanjiro Kamado",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Obanai Iguro",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Giyu Tomioka",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Zenitsu Agatsuma",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Inosuke Hashibira",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluches Gojo y Geto",
+   "slug": "peluches-gojo-y-geto",
+   "category": "Peluches",
+   "description": "Medidas 20cm de alto",
+   "option_hint": "Elije el modelo",
+   "position": 0,
+   "created": "2025-03-17 18:39:48",
+   "images": [
+    "aa449b03-ef86-4da3-b557-d292cfc50186.webp"
+   ],
+   "variants": [
+    {
+     "name": "Gojo",
+     "price": 1300,
+     "sold_out": 1
+    },
+    {
+     "name": "Geto",
+     "price": 1300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Hora de Aventura bebida",
+   "slug": "pines-hora-de-aventura-bebida",
+   "category": "Pines",
+   "description": "Medidas 2.8cm",
+   "option_hint": "Elije el modelo",
+   "position": 0,
+   "created": "2025-03-17 22:32:25",
+   "images": [],
+   "variants": [
+    {
+     "name": "Bmo",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Princesa Grumosa",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Marceline",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines capibara",
+   "slug": "pines-capibara",
+   "category": "Pines",
+   "description": "Pines de acrilico",
+   "option_hint": "Elije el modelo",
+   "position": 1,
+   "created": "2025-03-17 22:32:27",
+   "images": [],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 200,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 6",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 8",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 9",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 10",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 11",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 12",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 13",
+     "price": 200,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 14",
+     "price": 200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Pines de ranita musica",
+   "slug": "pines-de-ranita-musica",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije el modelo",
+   "position": 2,
+   "created": "2025-03-17 22:46:00",
+   "images": [
+    "11cfbc71-5670-47db-a460-28e43ee4aa0c.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Porta-carnet Capi-pez",
+   "slug": "porta-carnet-capi-pez",
+   "category": "Porta-carnets y holders",
+   "description": "Porta-carnet para guardar tu identificacion, tarjeta o photocard.\nMedidas: 11cmx7cm por fuera, por dentro 8.6cmx5.5cm",
+   "option_hint": "",
+   "position": 0,
+   "created": "2025-03-17 22:55:15",
+   "images": [
+    "8f6c0482-1c4f-453f-bc85-7b8fea513b82.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Samyang Buldak Ramen Carbonara",
+   "slug": "samyang-buldak-ramen-carbonara",
+   "category": "Snacks asiáticos",
+   "description": "Los Ramen de Carbonara Samyang combinan la cremosidad de la salsa carbonara con el picante característico de la línea Buldak Hot Chicken. Esta fusión única ofrece una experiencia de sabor intensa y placentera, perfecta para aquellos que buscan un toque diferente en sus fideos instantáneos. Se venden por unidad",
+   "option_hint": "",
+   "position": 0,
+   "created": "2025-03-17 23:33:59",
+   "images": [
+    "e19fe1ed-0ceb-4f76-93c7-78a6dcab3f00.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Samyang Buldak Ramen original",
+   "slug": "samyang-buldak-ramen-original",
+   "category": "Snacks asiáticos",
+   "description": "Experimenta el delicioso sabor de Samyang Buldak Ramen Hot Chicken Original , ¡un verdadero placer para los amantes de los platos asiáticos picantes! El sabor innovador del popular ramen de pollo caliente de Samyang proporciona una experiencia de sabor coreana única. ¡Disfruta del calor! Se vende por unidad",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-03-17 23:34:27",
+   "images": [
+    "9840349b-8164-4fc4-83d4-3e8000ba0133.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Samyang Buldak Quattro Queso",
+   "slug": "samyang-buldak-quattro-queso",
+   "category": "Snacks asiáticos",
+   "description": "El Buldak 4 Quesos es una variante del famoso ramen Buldak de Samyang, que combina la picantez característica del buldak con la cremosidad de cuatro tipos de queso. Camembert, Queso Gouda. namórate del encanto de una mezcla perfecta de 4 diferentes quesos, que envuelve suavemente tu paladar. Se vende por unidad",
+   "option_hint": "",
+   "position": 1,
+   "created": "2025-03-17 23:34:28",
+   "images": [
+    "9b9353c7-98eb-40d7-94b9-363e41ceb913.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Shin Ramen Kpop demon hunters",
+   "slug": "shin-ramen-kpop-demon-hunters",
+   "category": "Snacks asiáticos",
+   "description": "es un ramen instantáneo coreano reconocido por su sabor picante, profundo y especiado, ideal para quienes disfrutan de una experiencia intensa y reconfortante en cada plato",
+   "option_hint": "",
+   "position": 4,
+   "created": "2025-03-17 23:34:29",
+   "images": [
+    "2e9e74ee-5b07-419f-a1dc-5d6ee128d44c.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Ado",
+   "slug": "peluche-ado",
+   "category": "Peluches",
+   "description": "Medida 18cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 34,
+   "created": "2025-03-18 19:55:39",
+   "images": [
+    "8d0ac70b-e846-430f-a111-b1eb7c380e99.webp"
+   ],
+   "variants": [
+    {
+     "name": "Derecha",
+     "price": 1400,
+     "sold_out": 0
+    },
+    {
+     "name": "Izquierda",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura cuadro Zayne M2",
+   "slug": "figura-cuadro-zayne-m2",
+   "category": "Figuras de acrílico",
+   "description": "Alto10cm, largo 7,5cm",
+   "option_hint": "",
+   "position": 20,
+   "created": "2025-04-08 17:54:41",
+   "images": [
+    "733fffc3-bf1e-4d08-9cd0-873da1312ddf.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Skzoo",
+   "slug": "pines-skzoo",
+   "category": "Pines",
+   "description": "Tamaño 20cm",
+   "option_hint": "Elije el modelo",
+   "position": 38,
+   "created": "2025-04-08 18:36:24",
+   "images": [
+    "17abaacc-bce7-4891-a1dd-2eb7bc80ca16.webp"
+   ],
+   "variants": [
+    {
+     "name": "Wolf Chan (Bang Chan",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Leebit (Lee Know)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Dwaekki (Changbin)",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Bbokari (Felix)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Foxi (I.N)",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Jiniret ( Hyunjin)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Han Quokka (Han)",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Puppym (Seungmin)",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Juego dados Gonggi",
+   "slug": "juego-dados-gonggi",
+   "category": "Entretenimiento",
+   "description": "",
+   "option_hint": "",
+   "position": 5,
+   "created": "2025-04-10 00:55:17",
+   "images": [
+    "6fa36ba5-7895-46a9-9be2-26e2450f8ed0.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Till e Ivan",
+   "slug": "llaveros-till-e-ivan",
+   "category": "Llaveros",
+   "description": "Largo 10cm",
+   "option_hint": "Elije el modelo",
+   "position": 4,
+   "created": "2025-04-13 15:18:23",
+   "images": [
+    "7c4a5f9d-a9f9-49c6-9430-2ef135a30bb2.webp"
+   ],
+   "variants": [
+    {
+     "name": "Till",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Cuadro diamante Itto",
+   "slug": "cuadro-diamante-itto",
+   "category": "Entretenimiento",
+   "description": "Medida 15cm\nIncluye todos los materiales para armarlo, también incluye marco para colocar el lienzo",
+   "option_hint": "",
+   "position": 6,
+   "created": "2025-04-13 15:37:31",
+   "images": [
+    "e2872b05-3dca-4b4c-b362-7668a68026c9.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche kirby",
+   "slug": "peluche-kirby",
+   "category": "Peluches",
+   "description": "Alto 18cm",
+   "option_hint": "Elije un modelo",
+   "position": 13,
+   "created": "2025-04-24 02:49:29",
+   "images": [
+    "a4016549-b3ca-479d-b966-e6ed7d6ce4c1.webp"
+   ],
+   "variants": [
+    {
+     "name": "Kirby sencillo",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Kirby espada",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Kirby corazon",
+     "price": 1200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Aretes charmander",
+   "slug": "aretes-charmander",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-04-24 14:29:16",
+   "images": [
+    "51b56e6b-30b0-4d87-87b9-126c28e3f14e.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes squirtle",
+   "slug": "aretes-squirtle",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 4,
+   "created": "2025-04-24 14:30:50",
+   "images": [
+    "65ad7d95-fedd-4005-8e42-2b4efbe5eea7.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Arcane League of legends",
+   "slug": "llaveros-arcane-league-of-legends",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije el modelo",
+   "position": 9,
+   "created": "2025-05-01 23:19:53",
+   "images": [
+    "2e5e2984-6e09-45ab-8467-6a3ca6e801e8.webp"
+   ],
+   "variants": [
+    {
+     "name": "Ekko",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Vi",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Jinx",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Caitlyn",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines bottle cats",
+   "slug": "pines-bottle-cats",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije el modelo",
+   "position": 3,
+   "created": "2025-05-02 00:05:54",
+   "images": [
+    "a4a6cf4b-d1ea-4d52-b715-82526b73fb56.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Figuras Kirby M1",
+   "slug": "figuras-kirby-m1",
+   "category": "Figuras",
+   "description": "Medidas: 5-7cm",
+   "option_hint": "Elije el modelo",
+   "position": 2,
+   "created": "2025-05-02 01:06:25",
+   "images": [
+    "61583f60-69ca-4c29-86b6-f07ba577f2e5.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 400,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 6",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 8",
+     "price": 400,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Lampara Poción Minecraft",
+   "slug": "lampara-pocion-minecraft",
+   "category": "Artículos variados",
+   "description": "Lampara recargable, incluye su cable usb. Cambia a 8 colores diferentes. Mide 18cm de alto. Incluye su caja",
+   "option_hint": "",
+   "position": 2,
+   "created": "2025-05-20 20:26:48",
+   "images": [
+    "6e724053-340d-4851-a6a0-93fbaadc1c1e.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes rompecabezas foami",
+   "slug": "aretes-rompecabezas-foami",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "Elije el modelo",
+   "position": 5,
+   "created": "2025-06-01 13:40:58",
+   "images": [
+    "db854c42-431c-402b-b24e-c4784eabae84.webp"
+   ],
+   "variants": [
+    {
+     "name": "4 U",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "N O",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Maomao",
+   "slug": "peluche-maomao",
+   "category": "Peluches",
+   "description": "Medidas: 10cm de alto",
+   "option_hint": "",
+   "position": 15,
+   "created": "2025-07-02 20:37:56",
+   "images": [
+    "80961e38-8dc5-4432-b3b8-e680c76c4527.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llavero kpop",
+   "slug": "llavero-kpop-w8dq",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "",
+   "position": 25,
+   "created": "2025-07-04 23:15:41",
+   "images": [],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche minis Vocaloid",
+   "slug": "peluche-minis-vocaloid",
+   "category": "Peluches",
+   "description": "Medidas 12cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 7,
+   "created": "2025-07-05 17:56:04",
+   "images": [
+    "4cb4180a-a623-4310-9187-d510174cd5b2.webp"
+   ],
+   "variants": [
+    {
+     "name": "Miku",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Luka",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Kaito",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Meiko",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Rin",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Len",
+     "price": 800,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Figura Till e Ivan Alien Stage",
+   "slug": "figura-till-e-ivan-alien-stage",
+   "category": "Figuras de acrílico",
+   "description": "Mide 10cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 6,
+   "created": "2025-07-08 20:26:23",
+   "images": [
+    "3d725488-8719-4950-a2d5-7a28c9c3068f.webp"
+   ],
+   "variants": [
+    {
+     "name": "Till",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 800,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluches Skzoo pilots",
+   "slug": "peluches-skzoo-pilots",
+   "category": "Peluches",
+   "description": "Tamaño 10cm",
+   "option_hint": "Elije el modelo",
+   "position": 33,
+   "created": "2025-08-03 00:59:10",
+   "images": [
+    "42a6440c-6b09-4c88-b87e-ed768cca8c23.webp"
+   ],
+   "variants": [
+    {
+     "name": "Wolf Chan (Bang Chan",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Leebit (Lee Know)",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Foxi (I.N)",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Dwaekki (Changbin)",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Bbokari (Felix)",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Jiniret ( Hyunjin)",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Han Quokka (Han)",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Puppym (Seungmin)",
+     "price": 800,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Juego de cartas Balatro",
+   "slug": "juego-de-cartas-balatro",
+   "category": "Entretenimiento",
+   "description": "",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-08-03 15:16:28",
+   "images": [
+    "8f27314d-8092-4dc5-bf07-bc5465069cc2.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluches Kagamine",
+   "slug": "peluches-kagamine",
+   "category": "Peluches",
+   "description": "Medidas 16cm de alto",
+   "option_hint": "",
+   "position": 8,
+   "created": "2025-08-03 15:47:16",
+   "images": [
+    "75341512-3b2e-47be-9575-38eecba6d559.webp"
+   ],
+   "variants": [
+    {
+     "name": "Rin",
+     "price": 1400,
+     "sold_out": 1
+    },
+    {
+     "name": "Len",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Pinguino Noot Noot",
+   "slug": "pines-pinguino-noot-noot",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 4,
+   "created": "2025-08-07 14:45:01",
+   "images": [
+    "5898450e-1ec8-4393-bd7e-d92d6693eb95.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo  4",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Mizi y Sua",
+   "slug": "llaveros-mizi-y-sua",
+   "category": "Llaveros",
+   "description": "Miden 5cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 5,
+   "created": "2025-09-02 16:55:29",
+   "images": [
+    "cffa5611-a270-4cbc-8409-6810305bd2e6.webp"
+   ],
+   "variants": [
+    {
+     "name": "Mizi",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Sua",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Gorro Corazón telaraña",
+   "slug": "gorro-corazon-telarana",
+   "category": "Gorros y sombreros",
+   "description": "Tamaño: 23cm de largo, Medida de la cabeza 70cm",
+   "option_hint": "Elije el color",
+   "position": 2,
+   "created": "2025-09-11 15:55:35",
+   "images": [
+    "225d53c1-3423-44d5-aebd-aa164d2f88b5.webp"
+   ],
+   "variants": [
+    {
+     "name": "Negro",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Blanco",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes Zenitzu",
+   "slug": "aretes-zenitzu",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 1,
+   "created": "2025-10-09 02:36:02",
+   "images": [
+    "58eb72b7-3358-4afd-9506-026de1849610.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Cinta adhesiva para peluca",
+   "slug": "cinta-adhesiva-para-peluca",
+   "category": "Artículos variados",
+   "description": "2 piezas por 1$ son doble faz",
+   "option_hint": "",
+   "position": 3,
+   "created": "2025-10-09 02:42:18",
+   "images": [
+    "a85fcecc-a2dd-4efd-b623-21c0a0888276.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 100,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Lomocards Zayne",
+   "slug": "lomocards-zayne",
+   "category": "Artículos variados",
+   "description": "Paquete de 55 photocards variada",
+   "option_hint": "",
+   "position": 18,
+   "created": "2025-10-22 02:46:14",
+   "images": [
+    "6698041c-b337-4e5a-b005-d5cf23bf49a1.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Paquete de lomocards Alien Stage",
+   "slug": "paquete-de-lomocards-alien-stage",
+   "category": "Artículos variados",
+   "description": "Trae 30 photocards",
+   "option_hint": "",
+   "position": 0,
+   "created": "2025-11-12 12:59:22",
+   "images": [
+    "ea7cdade-6daf-4a47-9b8c-805fe8cb7669.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Labubu exciting macaron",
+   "slug": "labubu-exciting-macaron",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Medida 17cm de alto. Cajas sorpresas, viene un llavero aleatorio",
+   "option_hint": "",
+   "position": 0,
+   "created": "2025-11-12 13:23:00",
+   "images": [
+    "bcdd8e8e-c959-4e3e-b08a-fed33dd5efca.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Lomocards Caleb",
+   "slug": "lomocards-caleb",
+   "category": "Artículos variados",
+   "description": "Paquete de 55 photocards variada",
+   "option_hint": "",
+   "position": 19,
+   "created": "2025-11-12 13:28:32",
+   "images": [
+    "a5e3576b-033a-4428-bfef-721737dc71b7.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mascara Japonesa M1",
+   "slug": "mascara-japonesa-m1",
+   "category": "Artículos variados",
+   "description": "",
+   "option_hint": "",
+   "position": 4,
+   "created": "2025-11-12 14:34:53",
+   "images": [
+    "64bce5c9-aabd-47a8-99e2-4745b27d1f9a.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Miku Bostezando",
+   "slug": "figura-miku-bostezando",
+   "category": "Figuras",
+   "description": "Incluiye caja medida de alto 11.5cm",
+   "option_hint": "",
+   "position": 15,
+   "created": "2025-11-13 00:23:50",
+   "images": [
+    "0929727b-5588-4b94-9ca6-f3188f24c0e0.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini bloques gatos",
+   "slug": "mini-bloques-gatos",
+   "category": "Entretenimiento",
+   "description": "Miden entre 7 a 10cm de alto. Vienen en una bolsa sellada con todo para armarlos, no en caja",
+   "option_hint": "Elije un modelo",
+   "position": 1,
+   "created": "2025-12-07 17:21:48",
+   "images": [
+    "bf1819e2-d445-456a-bc4d-8f730d21bf26.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 6",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 8",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 9",
+     "price": 500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Mini bloques perros",
+   "slug": "mini-bloques-perros",
+   "category": "Entretenimiento",
+   "description": "Miden entre 7 a 10cm de alto. Vienen en una bolsa sellada con todo para armarlos, no en caja",
+   "option_hint": "Elije un modelo",
+   "position": 2,
+   "created": "2025-12-07 18:08:10",
+   "images": [
+    "84d25a61-1b76-4d59-a49d-085b21263dea.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 6",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 8",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 9",
+     "price": 500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluches Till E Ivan Alien Stage",
+   "slug": "peluches-till-e-ivan-alien-stage",
+   "category": "Peluches",
+   "description": "Medida 10cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 16,
+   "created": "2025-12-07 18:40:05",
+   "images": [
+    "0e795118-4253-465f-afbc-97c013a82f32.webp"
+   ],
+   "variants": [
+    {
+     "name": "Till",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 1200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Bolso Hatsune Miku bandolero",
+   "slug": "bolso-hatsune-miku-bandolero",
+   "category": "Itabags",
+   "description": "Medida 23cm",
+   "option_hint": "",
+   "position": 1,
+   "created": "2025-12-07 19:56:59",
+   "images": [
+    "cc5339cf-47b9-407b-a995-f52067fd9922.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Cult of the lamb",
+   "slug": "pines-cult-of-the-lamb",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 7,
+   "created": "2025-12-07 23:02:40",
+   "images": [
+    "e28c063a-2fee-44dd-ae7d-c7f20383dab8.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collares gato blanco",
+   "slug": "collares-gato-blanco",
+   "category": "Collares y cadenas",
+   "description": "",
+   "option_hint": "",
+   "position": 10,
+   "created": "2025-12-19 02:47:05",
+   "images": [
+    "6bdf1180-74fa-41d1-ad08-700440164eaa.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes Till e Ivan",
+   "slug": "aretes-till-e-ivan",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 8,
+   "created": "2025-12-19 03:54:33",
+   "images": [
+    "4c58218f-04c5-49fb-af36-f2fcdb0819fa.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Acrilicos Alien Stage",
+   "slug": "llaveros-acrilicos-alien-stage",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un personaje",
+   "position": 8,
+   "created": "2026-02-06 17:15:15",
+   "images": [
+    "fbeafdef-7e0c-456c-8268-006be508399d.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hyuna",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Luka",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Till",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mizi",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Sua",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Porta-carnet cute oso",
+   "slug": "porta-carnet-cute-oso",
+   "category": "Porta-carnets y holders",
+   "description": "Porta-carnet para guardar tu identificación, tarjeta o photocard.\nMedidas: 11cmx7cm por fuera, por dentro 8.6cmx5.5cm",
+   "option_hint": "",
+   "position": 2,
+   "created": "2026-02-06 18:16:11",
+   "images": [
+    "d961ae76-fdb8-45f4-8796-a67bc80e1627.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Medias de estampados fresas",
+   "slug": "medias-de-estampados-fresas",
+   "category": "Accesorios",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 14,
+   "created": "2026-02-09 17:55:51",
+   "images": [
+    "e365eafb-8773-4d6a-9270-e3acd4a6e263.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 400,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 6",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 8",
+     "price": 400,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Mini peluches Valorant",
+   "slug": "mini-peluches-valorant",
+   "category": "Peluches",
+   "description": "10cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 19,
+   "created": "2026-03-19 16:03:15",
+   "images": [
+    "f73f75df-f288-488b-97d4-f51efff562e3.webp"
+   ],
+   "variants": [
+    {
+     "name": "Reina",
+     "price": 1300,
+     "sold_out": 0
+    },
+    {
+     "name": "Jett",
+     "price": 1300,
+     "sold_out": 0
+    },
+    {
+     "name": "Clove",
+     "price": 1300,
+     "sold_out": 1
+    },
+    {
+     "name": "Omen",
+     "price": 1300,
+     "sold_out": 0
+    },
+    {
+     "name": "Neon",
+     "price": 1300,
+     "sold_out": 0
+    },
+    {
+     "name": "Sage",
+     "price": 1300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Frieren sentada",
+   "slug": "figura-frieren-sentada",
+   "category": "Figuras",
+   "description": "Altura 15cm, incluye caja",
+   "option_hint": "",
+   "position": 18,
+   "created": "2026-03-22 19:28:00",
+   "images": [
+    "eb1b1954-7e8e-4904-bf7a-fc7b6db242ba.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines ghibli",
+   "slug": "pines-ghibli",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 11,
+   "created": "2026-03-22 19:37:33",
+   "images": [
+    "49a639a0-0498-4f07-a609-5b12ea226cb3.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo  4",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Itabag Gato plateado",
+   "slug": "itabag-gato-plateado",
+   "category": "Itabags",
+   "description": "Tamaño: 28x20x12cm",
+   "option_hint": "",
+   "position": 9,
+   "created": "2026-03-22 19:44:47",
+   "images": [
+    "52416524-0aa9-4c34-9241-5a7a5556d0ca.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Guantes corazón",
+   "slug": "guantes-corazon",
+   "category": "Accesorios",
+   "description": "Alto 13cm x 8cm de ancho",
+   "option_hint": "",
+   "position": 12,
+   "created": "2026-04-02 12:25:46",
+   "images": [
+    "a68fbc4a-34a5-4e45-9acb-8cf97e5da5b0.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Porta chapas negro",
+   "slug": "porta-chapas-negro",
+   "category": "Artículos variados",
+   "description": "",
+   "option_hint": "",
+   "position": 6,
+   "created": "2026-04-17 16:43:46",
+   "images": [
+    "5e59e9b0-1543-48a3-a7a0-9013fd83f109.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blind boxes Eevee evolution",
+   "slug": "blind-boxes-eevee-evolution",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye una figura aleatoria con su cama. Son figuras oficiales",
+   "option_hint": "",
+   "position": 1,
+   "created": "2026-04-17 16:52:51",
+   "images": [
+    "cfd9909e-2adb-439c-ae0f-e62d26c0d9f6.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Berserk",
+   "slug": "pines-berserk",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 12,
+   "created": "2026-04-17 17:09:35",
+   "images": [
+    "6e73a23a-90ce-4342-a915-4ce662fb9e27.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo  4",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Figura Ichigo Bleach",
+   "slug": "figura-ichigo-bleach",
+   "category": "Figuras",
+   "description": "Alto 22ccm, no incluye caja",
+   "option_hint": "",
+   "position": 22,
+   "created": "2026-04-17 17:11:46",
+   "images": [
+    "2093fe73-c166-47ec-b4b1-8d2abd8d5f16.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines de One Piece",
+   "slug": "pines-de-one-piece",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 13,
+   "created": "2026-04-21 12:48:40",
+   "images": [
+    "0614686d-44df-4997-846c-904e5df0c031.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 6",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Teto M2",
+   "slug": "pines-teto-m2",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 9,
+   "created": "2026-05-16 17:17:52",
+   "images": [
+    "b64fbdf7-f7c5-49ec-9f35-fcfefb1a282c.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Twisted Wondelarnd",
+   "slug": "pines-twisted-wondelarnd",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 5,
+   "created": "2026-05-16 17:40:11",
+   "images": [
+    "eb8b74c7-e547-492c-95d5-c164cf03791b.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 6",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche mini Teto",
+   "slug": "peluche-mini-teto",
+   "category": "Peluches",
+   "description": "10cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 9,
+   "created": "2026-05-16 17:51:36",
+   "images": [
+    "5d10e9aa-589f-4f0b-b432-a3b7a8c1f4d0.webp"
+   ],
+   "variants": [
+    {
+     "name": "Derecha",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Izquierda",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Maomao",
+   "slug": "figura-maomao",
+   "category": "Figuras",
+   "description": "Incluye su caja",
+   "option_hint": "",
+   "position": 22,
+   "created": "2026-05-16 18:15:25",
+   "images": [
+    "5f820880-25d0-4b7c-8478-bdfc7d2d94bd.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche Rei cabello largo",
+   "slug": "peluche-rei-cabello-largo",
+   "category": "Peluches",
+   "description": "Medida: 20cm de alto",
+   "option_hint": "",
+   "position": 24,
+   "created": "2026-05-16 18:33:34",
+   "images": [
+    "2589d528-1a9b-4adc-b6b0-11d9c081478a.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Kasane Teto Chokonose",
+   "slug": "figura-kasane-teto-chokonose",
+   "category": "Figuras",
+   "description": "No incluye caja",
+   "option_hint": "",
+   "position": 23,
+   "created": "2026-06-06 15:23:10",
+   "images": [
+    "e3e93bf3-0d86-444d-9c03-eedf2fbe5c63.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini peluche The freak circus",
+   "slug": "mini-peluche-the-freak-circus",
+   "category": "Peluches",
+   "description": "Media 10cm de alto",
+   "option_hint": "",
+   "position": 25,
+   "created": "2026-06-17 19:26:53",
+   "images": [
+    "3cea4b09-79cb-41f2-b48b-aa766fe990a3.webp"
+   ],
+   "variants": [
+    {
+     "name": "Pierrot",
+     "price": 1300,
+     "sold_out": 0
+    },
+    {
+     "name": "Harlequin",
+     "price": 1300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Jimbo Balatro",
+   "slug": "peluche-jimbo-balatro",
+   "category": "Peluches",
+   "description": "",
+   "option_hint": "",
+   "position": 27,
+   "created": "2026-07-11 02:05:07",
+   "images": [
+    "9df102c2-9c01-4ccf-a470-a7253aaa4638.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Itabag Gato blanco con gris",
+   "slug": "itabag-gato-blanco-con-gris",
+   "category": "Itabags",
+   "description": "Tamaño: 28x20x12cm (solo bolso, no incluye accesorios)",
+   "option_hint": "",
+   "position": 11,
+   "created": "2026-07-11 16:26:00",
+   "images": [
+    "1d9f9092-ed55-40ff-aae3-90e44025713d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluches Blue Lock",
+   "slug": "peluches-blue-lock",
+   "category": "Peluches",
+   "description": "Alto 12cm",
+   "option_hint": "Elije un modelo",
+   "position": 30,
+   "created": "2026-07-11 16:47:38",
+   "images": [
+    "f5432178-43db-4fe7-91eb-7af8d0d194f9.webp"
+   ],
+   "variants": [
+    {
+     "name": "Nagi",
+     "price": 1200,
+     "sold_out": 1
+    },
+    {
+     "name": "Bachira",
+     "price": 1200,
+     "sold_out": 1
+    },
+    {
+     "name": "Isagi",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Rin",
+     "price": 1200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Himmel",
+   "slug": "peluche-himmel",
+   "category": "Peluches",
+   "description": "Medida 10cm",
+   "option_hint": "",
+   "position": 31,
+   "created": "2026-07-11 17:05:53",
+   "images": [
+    "e876377c-2872-4289-9509-12f2d605b3c2.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih Alga K-súper Picante",
+   "slug": "arih-alga-k-super-picante",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 9,
+   "created": "2026-07-11 17:50:22",
+   "images": [],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih Mantequilla Gochujang",
+   "slug": "arih-mantequilla-gochujang",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 10,
+   "created": "2026-07-11 17:50:23",
+   "images": [
+    "f6f26185-9afe-49c0-8a52-351086fe41ec.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih Soya con Mantequilla",
+   "slug": "arih-soya-con-mantequilla",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 11,
+   "created": "2026-07-11 17:50:23",
+   "images": [
+    "106b16ea-e028-4c42-98d1-d1183f8c126e.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura chibi Kasane Teto",
+   "slug": "figura-chibi-kasane-teto",
+   "category": "Figuras",
+   "description": "No incluye caja",
+   "option_hint": "",
+   "position": 25,
+   "created": "2026-07-15 15:35:58",
+   "images": [
+    "6dbd52bb-50eb-42b2-a971-a8ede2e906ec.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Escudo Link",
+   "slug": "pin-escudo-link",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 14,
+   "created": "2026-07-15 15:48:42",
+   "images": [
+    "b66e2229-791f-4638-94aa-076688c93612.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collar Luciernagas the last of us",
+   "slug": "collar-luciernagas-the-last-of-us",
+   "category": "Collares y cadenas",
+   "description": "Material: aleación",
+   "option_hint": "",
+   "position": 27,
+   "created": "2026-07-15 15:56:44",
+   "images": [
+    "574eebff-6b4a-4903-b6d5-35adfe4bdaf3.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collar espada maestra Link",
+   "slug": "collar-espada-maestra-link",
+   "category": "Collares y cadenas",
+   "description": "",
+   "option_hint": "",
+   "position": 30,
+   "created": "2026-07-15 15:59:29",
+   "images": [
+    "9e791117-21ff-496f-93b7-f662ab0d8791.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collar Mascara Majoras",
+   "slug": "collar-mascara-majoras",
+   "category": "Collares y cadenas",
+   "description": "",
+   "option_hint": "",
+   "position": 29,
+   "created": "2026-07-15 15:59:29",
+   "images": [
+    "b99639bb-a102-4c1a-adbe-689358bc27af.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines de Witch Hat Atelier",
+   "slug": "pines-de-witch-hat-atelier",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 17,
+   "created": "2026-07-15 16:07:10",
+   "images": [
+    "5c96f697-e82f-490e-9f19-10bb2a14a0d4.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 5",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 6",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Buldak Rose",
+   "slug": "buldak-rose",
+   "category": "Snacks asiáticos",
+   "description": "fideo instantáneo coreano de la marca Samyang que mezcla el picante clásico del pollo con una salsa cremosa estilo \"rosé\" a base de crema, leche y un toque de tomate o gochujang",
+   "option_hint": "",
+   "position": 2,
+   "created": "2026-07-30 23:55:33",
+   "images": [
+    "3fd6422f-9fd4-43d7-a1bb-51bd283591ca.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Arih Black Pepper",
+   "slug": "arih-black-pepper",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 12,
+   "created": "2026-07-30 23:55:36",
+   "images": [
+    "c18e07cd-0459-4470-abf3-a89fa4fa564b.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih Vongole",
+   "slug": "arih-vongole",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 13,
+   "created": "2026-07-30 23:55:44",
+   "images": [
+    "420d0a15-1ef8-4d36-82a3-75a0fa98c5b0.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih spicy seaweed",
+   "slug": "arih-spicy-seaweed",
+   "category": "Snacks asiáticos",
+   "description": "Fusión coreana y occidental: Sabores audaces y refinados que combinan artísticamente auténticas especias coreanas con un toque occidental moderno y sabroso.\n\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 14,
+   "created": "2026-07-31 00:41:41",
+   "images": [
+    "0d51aee8-41b2-4ad5-ad79-d05b014f97e6.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Figura Rei Evangelion",
+   "slug": "figura-rei-evangelion",
+   "category": "Figuras",
+   "description": "Incluye su caja",
+   "option_hint": "",
+   "position": 27,
+   "created": "2026-08-06 13:20:26",
+   "images": [
+    "d9058979-5425-47a0-a70e-07006df0dfce.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini peluches Persona",
+   "slug": "mini-peluches-persona",
+   "category": "Peluches",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 32,
+   "created": "2026-08-06 13:23:08",
+   "images": [
+    "0450b613-aa28-4441-b1be-1537f82d118c.webp"
+   ],
+   "variants": [
+    {
+     "name": "Makoto Yuki",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Ren Amamiya",
+     "price": 1200,
+     "sold_out": 1
+    },
+    {
+     "name": "Aigis",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Joker / Ren Amamiya",
+     "price": 1200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Collar Pimenton",
+   "slug": "collar-pimenton",
+   "category": "Collares y cadenas",
+   "description": "Largo cadena: 45cm\n+5cm material: aleacion de zinc",
+   "option_hint": "",
+   "position": 33,
+   "created": "2026-08-06 13:50:40",
+   "images": [
+    "207e1654-bcbd-4a56-9233-b98b89d17981.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Teto noddle topper",
+   "slug": "figura-teto-noddle-topper",
+   "category": "Figuras",
+   "description": "Incluye su caja. Producto no oficial",
+   "option_hint": "",
+   "position": 26,
+   "created": "2026-08-06 14:07:03",
+   "images": [
+    "ec663b93-3090-4958-9a3a-5860054db346.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Itabag Gato negro",
+   "slug": "itabag-gato-negro",
+   "category": "Itabags",
+   "description": "Tamaño: 28x20x12cm",
+   "option_hint": "",
+   "position": 10,
+   "created": "2026-08-15 00:08:12",
+   "images": [
+    "23a140c4-78ac-47c2-83c1-da04f53dae2d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Twisted wondeland blazing jewel",
+   "slug": "twisted-wondeland-blazing-jewel",
+   "category": "Figuras de acrílico",
+   "description": "15cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 13,
+   "created": "2026-08-15 00:11:17",
+   "images": [
+    "f4781702-8208-4477-9137-cce64269a5eb.webp"
+   ],
+   "variants": [
+    {
+     "name": "Leona",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Malleus",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Floyd",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Riddle",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Lilia",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Azul",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Twisted Wonderland dormitorio",
+   "slug": "twisted-wonderland-dormitorio",
+   "category": "Figuras de acrílico",
+   "description": "15cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 14,
+   "created": "2026-08-15 02:05:19",
+   "images": [
+    "310ffd31-98ad-44cb-81bc-5c3409e821f0.webp"
+   ],
+   "variants": [
+    {
+     "name": "Riddle",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Malleus",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Leona",
+     "price": 1000,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Twisted Wonderland dormitorio",
+   "slug": "twisted-wonderland-dormitorio-ootw",
+   "category": "Figuras de acrílico",
+   "description": "15cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 15,
+   "created": "2026-08-24 11:10:34",
+   "images": [
+    "be65dca5-f9a7-48ca-ba29-c13cbbb017ca.webp"
+   ],
+   "variants": [
+    {
+     "name": "Lilia",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Idia",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Vil",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines pacman",
+   "slug": "pines-pacman",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 18,
+   "created": "2026-08-25 18:43:17",
+   "images": [
+    "ccaffd6b-fcf5-4ed9-9948-2191d74e8e36.webp"
+   ],
+   "variants": [
+    {
+     "name": "Pacman",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Fantasma rojo",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Fantasma naranja",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Fantasma azul",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Fantasma lila",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Pin Maomao",
+   "slug": "pin-maomao",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-08-25 19:30:23",
+   "images": [
+    "9a3439c2-7a77-4a1e-863a-3bc9fef5cce7.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Chill",
+   "slug": "pin-chill",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 20,
+   "created": "2026-08-25 19:30:27",
+   "images": [
+    "c09b9742-8e7d-4fdf-82c4-5c346a913b8d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox Alien Stage llaveros",
+   "slug": "blindbox-alien-stage-llaveros",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cajas Misteriosas originales de Alien Stage, las figuras son aleatorias. Cada caja  incluye 1 personaje",
+   "option_hint": "",
+   "position": 2,
+   "created": "2026-08-26 15:28:54",
+   "images": [
+    "975b816b-6e4a-44b2-aa34-9f79e55960ea.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih bebida clear lemon",
+   "slug": "arih-bebida-clear-lemon",
+   "category": "Snacks asiáticos",
+   "description": "",
+   "option_hint": "",
+   "position": 17,
+   "created": "2026-08-28 16:02:42",
+   "images": [
+    "37e852b5-cb03-4c70-93d4-393b1789cdd5.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin espada maestra Zelda",
+   "slug": "pin-espada-maestra-zelda",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 15,
+   "created": "2026-09-04 18:00:16",
+   "images": [
+    "0a03691e-2f03-4123-aab2-c909a8d38f20.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Link",
+   "slug": "pin-link",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 16,
+   "created": "2026-09-04 18:01:15",
+   "images": [
+    "cb12e43a-fe43-4e4a-aff6-ecda0c56778e.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pomni Nendoroid",
+   "slug": "pomni-nendoroid",
+   "category": "Figuras",
+   "description": "Figura no oficial. Incluye su caja y todos sus accesorios",
+   "option_hint": "",
+   "position": 1,
+   "created": "2026-09-04 18:02:03",
+   "images": [
+    "b80841cc-f1d1-4c54-bb8c-7cbd23375834.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Harajuku Shoulder Bag negro",
+   "slug": "harajuku-shoulder-bag-negro",
+   "category": "Itabags",
+   "description": "32cm x 20cm x 7cm",
+   "option_hint": "",
+   "position": 12,
+   "created": "2026-09-04 18:34:42",
+   "images": [
+    "0575b270-b271-418c-965f-760ec6d2b63d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines Kimetsu no yaiba",
+   "slug": "pines-kimetsu-no-yaiba",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 23,
+   "created": "2026-09-04 18:41:39",
+   "images": [
+    "47ebab59-1460-4613-abc5-8ee6d4b876ad.webp"
+   ],
+   "variants": [
+    {
+     "name": "Tanjiro",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Nezuko",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Inosuke",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Zenitsu",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Pin Im not a robot",
+   "slug": "pin-im-not-a-robot-qidg",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 27,
+   "created": "2026-09-09 17:49:23",
+   "images": [
+    "ded29a82-dd2f-49b1-bd09-fc31a6a1e686.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes fresas colgantes",
+   "slug": "aretes-fresas-colgantes",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-09-09 18:02:48",
+   "images": [
+    "9c688358-1235-41f9-a954-121a524c9b91.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Porta-carnet Hollow Knight",
+   "slug": "porta-carnet-hollow-knight",
+   "category": "Porta-carnets y holders",
+   "description": "Porta-carnet para guardar tu identificación, tarjeta o photocard.\nMedidas: 11cmx7cm por fuera, por dentro 8.6cmx5.5cm",
+   "option_hint": "",
+   "position": 3,
+   "created": "2026-09-09 18:32:51",
+   "images": [
+    "5542c48b-bb97-4eca-9925-c70e57bf9ced.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Ajolote",
+   "slug": "pin-ajolote",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 30,
+   "created": "2026-09-09 18:33:27",
+   "images": [
+    "88bc0f1d-0fc0-4969-bdf4-0236085d1040.webp"
+   ],
+   "variants": [
+    {
+     "name": "Derecha",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Izquierda",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin BTS swim",
+   "slug": "pin-bts-swim",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 31,
+   "created": "2026-09-09 18:45:58",
+   "images": [
+    "6c7bf513-9f81-4c3c-a4b0-3d1e65aef672.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pines gatos alien",
+   "slug": "pines-gatos-alien",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 32,
+   "created": "2026-09-09 19:00:36",
+   "images": [
+    "5ec77f4f-8ad0-4838-94d8-ff936e8a5dec.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 5",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Pines Hollow Knight",
+   "slug": "pines-hollow-knight",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 10,
+   "created": "2026-09-09 19:03:50",
+   "images": [
+    "3b4e92d2-2b97-4619-8e03-c824fc2c38d4.webp"
+   ],
+   "variants": [
+    {
+     "name": "Cabellero",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Cabello botella",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Hornet",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Hornet Botella",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluches pokemon",
+   "slug": "peluches-pokemon",
+   "category": "Peluches",
+   "description": "24cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 14,
+   "created": "2026-09-09 20:03:34",
+   "images": [
+    "b2bf3ae6-0fa8-474c-b3c6-73ae194f325c.webp"
+   ],
+   "variants": [
+    {
+     "name": "Gengar",
+     "price": 2000,
+     "sold_out": 1
+    },
+    {
+     "name": "Vaporeon",
+     "price": 1200,
+     "sold_out": 1
+    },
+    {
+     "name": "Quaxly",
+     "price": 1200,
+     "sold_out": 0
+    },
+    {
+     "name": "Sprigatito",
+     "price": 1200,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Clips cabello",
+   "slug": "clips-cabello",
+   "category": "Accesorios",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 15,
+   "created": "2026-09-17 15:17:41",
+   "images": [
+    "fc2ece90-50e2-49b0-a60d-24b86a48c012.webp"
+   ],
+   "variants": [
+    {
+     "name": "Fuego",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "!?",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "?",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Corazón roto",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "Gota",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Zzz",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Burbuja Zzz",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Burbuja ....",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Enojo fondo blanco",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Enojo fondo negro",
+     "price": 100,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Pines The freak circus",
+   "slug": "pines-the-freak-circus",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 34,
+   "created": "2026-09-17 15:29:20",
+   "images": [
+    "f64b7202-eeaa-4a73-a8fd-c77fcd2dea01.webp"
+   ],
+   "variants": [
+    {
+     "name": "Pierrot",
+     "price": 400,
+     "sold_out": 1
+    },
+    {
+     "name": "Harlequin",
+     "price": 400,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Acrilico Pierrot",
+   "slug": "acrilico-pierrot",
+   "category": "Figuras de acrílico",
+   "description": "Medida 10cm de alto",
+   "option_hint": "",
+   "position": 7,
+   "created": "2026-09-17 16:01:22",
+   "images": [
+    "a08c8121-a2fb-4f17-a99a-5a45329ba7e2.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Issac",
+   "slug": "pin-issac",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 37,
+   "created": "2026-09-17 16:04:46",
+   "images": [
+    "99bfba17-8b4d-490b-b8d0-331ed05fb294.webp"
+   ],
+   "variants": [
+    {
+     "name": "Izquierda",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Derecha",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Clips cabello estrella",
+   "slug": "clips-cabello-estrella",
+   "category": "Accesorios",
+   "description": "",
+   "option_hint": "",
+   "position": 17,
+   "created": "2026-09-17 16:13:10",
+   "images": [
+    "365a0e34-848f-453a-bdd9-191e40ca1f87.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Tamagochi",
+   "slug": "llaveros-tamagochi",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 26,
+   "created": "2026-09-17 16:17:48",
+   "images": [],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros acrilicos Digital Circus",
+   "slug": "llaveros-acrilicos-digital-circus",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 27,
+   "created": "2026-09-17 16:30:19",
+   "images": [],
+   "variants": [
+    {
+     "name": "Ribbit y Jax",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Ribbit y Jax abstraidos",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Pomnijax",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Jax",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Holder malteada",
+   "slug": "holder-malteada",
+   "category": "Porta-carnets y holders",
+   "description": "Medida: 11cmx7cm por fuera, por dentro 8.6cmx5.5cm",
+   "option_hint": "",
+   "position": 8,
+   "created": "2026-09-17 17:07:22",
+   "images": [
+    "d93db151-5c0e-4693-b0c0-551c08a4ebf6.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Dijes The freak circus",
+   "slug": "dijes-the-freak-circus",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 35,
+   "created": "2026-09-24 23:04:41",
+   "images": [
+    "f9839222-08e6-4166-b82a-32508d1ce596.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Medias panti murciélago",
+   "slug": "medias-panti-murcielago",
+   "category": "Accesorios",
+   "description": "",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-10-12 20:27:45",
+   "images": [
+    "5e1b7c92-4fb5-40b1-a1ae-783b7be2a945.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collar trifuerza Zelda",
+   "slug": "collar-trifuerza-zelda",
+   "category": "Collares y cadenas",
+   "description": "",
+   "option_hint": "",
+   "position": 32,
+   "created": "2026-10-12 20:36:14",
+   "images": [
+    "38707a6c-5a6f-4257-957f-90ede21bff86.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes halloween calabaza fanstasma",
+   "slug": "aretes-halloween-calabaza-fanstasma",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "",
+   "position": 25,
+   "created": "2026-10-12 20:36:26",
+   "images": [
+    "e65e1d89-5f72-4ed3-a38f-710839167e27.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Alien Stage school AU",
+   "slug": "llaveros-alien-stage-school-au",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un personaje",
+   "position": 6,
+   "created": "2026-10-12 20:41:17",
+   "images": [
+    "808220bf-7f56-4ad6-b0d5-673facea548c.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hyuna",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Luka",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Till",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mizi",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Sua",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin brochas dibujo",
+   "slug": "pin-brochas-dibujo",
+   "category": "Pines",
+   "description": "7,5cm de alto",
+   "option_hint": "",
+   "position": 39,
+   "created": "2026-10-12 20:43:56",
+   "images": [
+    "d0e00a41-7d54-4c9c-93be-8fd93d8773ca.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Canchos cabellos coronas",
+   "slug": "canchos-cabellos-coronas",
+   "category": "Accesorios",
+   "description": "Son 2 piezas",
+   "option_hint": "",
+   "position": 20,
+   "created": "2026-10-12 20:45:56",
+   "images": [
+    "51ba486a-40a0-479f-8c40-d9c1c8317d37.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Collar Hornet",
+   "slug": "collar-hornet",
+   "category": "Collares y cadenas",
+   "description": "",
+   "option_hint": "",
+   "position": 36,
+   "created": "2026-10-12 21:26:14",
+   "images": [
+    "abafb6a9-e5e0-4f6d-beb5-a1187d489ff4.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figuras Tsum Blue Lock",
+   "slug": "figuras-tsum-blue-lock",
+   "category": "Figuras",
+   "description": "Medida 5cm",
+   "option_hint": "",
+   "position": 37,
+   "created": "2026-10-12 21:46:39",
+   "images": [
+    "3cd24d26-ee6b-4336-9f81-374ab744186f.webp"
+   ],
+   "variants": [
+    {
+     "name": "Isagi",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Bachira",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Nagi",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Reo",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Stand acrilico Ivan Till Alien stage",
+   "slug": "stand-acrilico-ivan-till-alien-stage",
+   "category": "Figuras de acrílico",
+   "description": "12cm de alto",
+   "option_hint": "",
+   "position": 16,
+   "created": "2026-10-12 21:48:25",
+   "images": [
+    "ce077bb3-5958-4de0-be57-fd46140e7434.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Ita Bag estrella blanca",
+   "slug": "ita-bag-estrella-blanca",
+   "category": "Itabags",
+   "description": "Medidas: 30*27*8cm",
+   "option_hint": "",
+   "position": 5,
+   "created": "2026-10-12 22:26:22",
+   "images": [
+    "5ef1f83d-f94b-4bf8-94be-a066385e86f5.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Alien Stage Singer Ver",
+   "slug": "llaveros-alien-stage-singer-ver",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un personaje",
+   "position": 7,
+   "created": "2026-10-12 23:46:59",
+   "images": [
+    "42405295-d914-4131-8ef2-49d4f6c68e00.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hyuna",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Luka",
+     "price": 300,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Till",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Mizi",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Sua",
+     "price": 300,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Anillos negros",
+   "slug": "anillos-negros",
+   "category": "Anillos",
+   "description": "Pregunte primero a nuestro DM por modelos disponibles de la talla que busca",
+   "option_hint": "Elije una talla",
+   "position": 5,
+   "created": "2026-10-13 01:27:07",
+   "images": [
+    "8c1cf9cb-cda8-4bce-b4de-f986979003f7.webp"
+   ],
+   "variants": [
+    {
+     "name": "Talla 7",
+     "price": 200,
+     "sold_out": 0
+    },
+    {
+     "name": "Talla 8",
+     "price": 200,
+     "sold_out": 0
+    },
+    {
+     "name": "Talla 9",
+     "price": 200,
+     "sold_out": 0
+    },
+    {
+     "name": "Talla 12",
+     "price": 200,
+     "sold_out": 0
+    },
+    {
+     "name": "Talla 11",
+     "price": 200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Aretes consolas",
+   "slug": "aretes-consolas",
+   "category": "Aretes",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 27,
+   "created": "2026-10-13 01:32:49",
+   "images": [
+    "c6d86581-8e59-4a29-bfbf-b5460282ecb6.webp"
+   ],
+   "variants": [
+    {
+     "name": "Rosa",
+     "price": 300,
+     "sold_out": 1
+    },
+    {
+     "name": "Morado",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox lampara studio Ghibli",
+   "slug": "blindbox-lampara-studio-ghibli",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Medida 10cm de alto. Cada caja contiene 1 personaje aleatorio",
+   "option_hint": "",
+   "position": 4,
+   "created": "2026-10-19 20:30:30",
+   "images": [
+    "c0af3530-dde5-46d9-99ce-3b05dd6bef6e.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox cherry blosson Studi ghibli",
+   "slug": "blindbox-cherry-blosson-studi-ghibli",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja contiene 1 personaje aleatorio",
+   "option_hint": "",
+   "position": 5,
+   "created": "2026-10-19 20:30:34",
+   "images": [
+    "e69f7ed2-3e64-4452-87a7-a9125c5513a3.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figuras snowmiku 2026",
+   "slug": "figuras-snowmiku-2026",
+   "category": "Figuras",
+   "description": "Figuras originales. No incluyen caja. Altura 6cm",
+   "option_hint": "Elije un modelo",
+   "position": 29,
+   "created": "2026-10-23 20:00:15",
+   "images": [
+    "f19b275f-6bf1-45a7-9348-ac7daa31fa26.webp"
+   ],
+   "variants": [
+    {
+     "name": "Meiko",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Rin",
+     "price": 1000,
+     "sold_out": 0
+    },
+    {
+     "name": "Miku",
+     "price": 1000,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Blindbox Alien stage mini peluche",
+   "slug": "blindbox-alien-stage-mini-peluche",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cajas Misteriosas originales de Alien Stage, los peluches son aleatorios. Cada caja  incluye 1 personaje",
+   "option_hint": "",
+   "position": 6,
+   "created": "2026-10-24 15:50:07",
+   "images": [
+    "65b5b2ee-5ba9-4eb6-bf01-25e4ef327595.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1600,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Blindbox ice cream Pokemon",
+   "slug": "blindbox-ice-cream-pokemon",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye 1 figura aleatoria",
+   "option_hint": "",
+   "position": 10,
+   "created": "2026-10-24 16:10:27",
+   "images": [
+    "d91a6873-b022-47c0-a6a9-edfde84022ca.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llaveros Vocaloids",
+   "slug": "llaveros-vocaloids",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 29,
+   "created": "2026-10-24 16:17:47",
+   "images": [],
+   "variants": [
+    {
+     "name": "Kaito",
+     "price": 500,
+     "sold_out": 1
+    },
+    {
+     "name": "Rin y Len",
+     "price": 500,
+     "sold_out": 0
+    },
+    {
+     "name": "Teto",
+     "price": 500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Blindbox figura dragon chino",
+   "slug": "blindbox-figura-dragon-chino",
+   "category": "Cajas misteriosas y sobres",
+   "description": "",
+   "option_hint": "",
+   "position": 11,
+   "created": "2026-10-24 16:19:17",
+   "images": [
+    "ac4eacb4-5674-4805-bd22-5e1a6f3741c4.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini peluche Kaito",
+   "slug": "mini-peluche-kaito",
+   "category": "Peluches",
+   "description": "MIde 10cm de alto",
+   "option_hint": "",
+   "position": 6,
+   "created": "2026-10-28 22:21:03",
+   "images": [
+    "ca376d56-d901-4b5b-9140-7c91aa59e63a.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox Link click imanes",
+   "slug": "blindbox-link-click-imanes",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Producto oficial de Bilibili, cada sobre incluye 1 personaje aleatorio",
+   "option_hint": "",
+   "position": 9,
+   "created": "2026-10-28 22:25:38",
+   "images": [
+    "095fde87-e275-4143-a019-b5e4b9ef99d5.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini peluche Pierrot",
+   "slug": "mini-peluche-pierrot",
+   "category": "Peluches",
+   "description": "Media 10cm de alto",
+   "option_hint": "",
+   "position": 26,
+   "created": "2026-10-28 22:30:22",
+   "images": [
+    "a7b5452f-c214-484d-9df0-c540414b27e4.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluches Hyuna y Luka Alien Stage",
+   "slug": "peluches-hyuna-y-luka-alien-stage",
+   "category": "Peluches",
+   "description": "Medida 10cm de alto",
+   "option_hint": "Elije un modelo",
+   "position": 17,
+   "created": "2026-10-28 23:40:44",
+   "images": [
+    "205cad44-0956-45e6-9e11-b2168ae829d2.webp"
+   ],
+   "variants": [
+    {
+     "name": "Luka",
+     "price": 1200,
+     "sold_out": 1
+    },
+    {
+     "name": "Hyuna",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Arih Doenjang butter",
+   "slug": "arih-doenjang-butter",
+   "category": "Snacks asiáticos",
+   "description": "Combina la intensidad umami del doenjang (pasta de soya fermentada coreana), notas cremosas de mantequilla y un toque distintivo de mantequilla de maní.\nPrecio por unidad individual",
+   "option_hint": "",
+   "position": 15,
+   "created": "2026-10-29 01:04:39",
+   "images": [
+    "595689fb-b0d2-4109-b405-22a317927ffc.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pulsera minimalista mariposa",
+   "slug": "pulsera-minimalista-mariposa",
+   "category": "Pulseras",
+   "description": "",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-10-31 00:39:54",
+   "images": [
+    "d257c6d0-6b68-40e0-93aa-e9bfef0d1bbd.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Cinturón corazón",
+   "slug": "cinturon-corazon",
+   "category": "Accesorios",
+   "description": "Largo: 1metro",
+   "option_hint": "",
+   "position": 4,
+   "created": "2026-10-31 01:35:02",
+   "images": [
+    "4b730d02-8f8e-4f88-b6a1-51a89826feb7.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche llavero Chiikawa",
+   "slug": "peluche-llavero-chiikawa",
+   "category": "Peluches",
+   "description": "Medida 10cm",
+   "option_hint": "Elije un modelo",
+   "position": 36,
+   "created": "2026-11-12 17:37:26",
+   "images": [
+    "11b1ffe5-4aac-4aac-8f45-d48c71572547.webp"
+   ],
+   "variants": [
+    {
+     "name": "Chiiwaka",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Usagi",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Hachiware",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Fern sentada",
+   "slug": "figura-fern-sentada",
+   "category": "Figuras",
+   "description": "Altura 15cm, incluye caja",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-11-12 17:48:26",
+   "images": [
+    "36843e33-95b7-499d-9833-6155ea765d0d.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Set figuras acrílicas Link Click",
+   "slug": "set-figuras-acrilicas-link-click",
+   "category": "Figuras de acrílico",
+   "description": "Son los 3 personajes. Miden 10cm de alto",
+   "option_hint": "",
+   "position": 19,
+   "created": "2026-11-12 22:31:27",
+   "images": [
+    "fda268c0-869b-4bf5-8c47-f3913f61ac02.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche my hero academia",
+   "slug": "peluche-my-hero-academia",
+   "category": "Peluches",
+   "description": "Miden 15cm de alto",
+   "option_hint": "Elije un personaje",
+   "position": 39,
+   "created": "2026-11-18 16:58:29",
+   "images": [
+    "0339c6a8-a17b-4d90-b425-b8648bb96f56.webp"
+   ],
+   "variants": [
+    {
+     "name": "Bakugo",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Todoroki",
+     "price": 1000,
+     "sold_out": 1
+    },
+    {
+     "name": "Deku",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Clips cabello expresiones",
+   "slug": "clips-cabello-expresiones",
+   "category": "Accesorios",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 16,
+   "created": "2026-11-18 17:23:28",
+   "images": [
+    "6cddb86a-0666-472b-8ef3-f4dbb1f6d627.webp"
+   ],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 2",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 3",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 4",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 5",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 6",
+     "price": 100,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 7",
+     "price": 100,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 8",
+     "price": 100,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Ned",
+   "slug": "peluche-ned",
+   "category": "Peluches",
+   "description": "mide 17cm",
+   "option_hint": "",
+   "position": 40,
+   "created": "2026-11-24 20:10:42",
+   "images": [
+    "37b93e9c-4442-4aaf-8ee0-ce0ae833f064.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Miku Figma",
+   "slug": "figura-miku-figma",
+   "category": "Figuras",
+   "description": "Figura no oficial",
+   "option_hint": "",
+   "position": 13,
+   "created": "2026-11-26 21:32:48",
+   "images": [
+    "ee8cc6f3-1f48-459f-a75d-0894bf54fa55.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche Mofusand",
+   "slug": "peluche-mofusand",
+   "category": "Peluches",
+   "description": "20cm de alto",
+   "option_hint": "",
+   "position": 41,
+   "created": "2026-12-02 00:55:22",
+   "images": [
+    "e87dbd44-5f1a-482f-a9a2-1ae96a5dbbc0.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox My hero academia",
+   "slug": "blindbox-my-hero-academia",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye 1 personaje aleatorio",
+   "option_hint": "",
+   "position": 13,
+   "created": "2026-12-02 01:02:22",
+   "images": [
+    "01c603f7-e242-4400-90b1-a8f34e896376.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini Peluche Momonga",
+   "slug": "mini-peluche-momonga",
+   "category": "Peluches",
+   "description": "Medida 12cm",
+   "option_hint": "",
+   "position": 38,
+   "created": "2026-12-02 01:04:29",
+   "images": [
+    "623c220a-ea37-4ed9-b6c4-43f0cc65fb6f.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blazing jewel CD Twisted Wonderland",
+   "slug": "blazing-jewel-cd-twisted-wonderland",
+   "category": "Artículos variados",
+   "description": "",
+   "option_hint": "",
+   "position": 15,
+   "created": "2026-12-03 14:25:16",
+   "images": [
+    "9162a666-d6f4-4ffb-a6de-b3b2c17b1df5.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1500,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Bolsito para mini peluches Milk",
+   "slug": "bolsito-para-mini-peluches-milk",
+   "category": "Artículos variados",
+   "description": "Medica 10cm de alto",
+   "option_hint": "",
+   "position": 16,
+   "created": "2026-12-05 03:38:09",
+   "images": [
+    "44a17211-d7b9-4afe-824d-63b51ae6d1bc.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche Toji",
+   "slug": "peluche-toji",
+   "category": "Peluches",
+   "description": "18cm de alto",
+   "option_hint": "",
+   "position": 42,
+   "created": "2026-12-05 03:42:41",
+   "images": [
+    "500f28bc-d90b-4b01-9c73-6180ae633774.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Mini figura Hollow Knight",
+   "slug": "mini-figura-hollow-knight",
+   "category": "Figuras",
+   "description": "Incluye su caja 12cm de alto",
+   "option_hint": "",
+   "position": 36,
+   "created": "2026-12-05 03:45:33",
+   "images": [
+    "e48131a4-9241-46e0-99a5-d05e45ea50ed.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Nagi BlueLock",
+   "slug": "figura-nagi-bluelock",
+   "category": "Figuras",
+   "description": "Incluye su caja",
+   "option_hint": "",
+   "position": 38,
+   "created": "2026-12-13 01:49:11",
+   "images": [
+    "f8ce2eab-3b76-436f-9ecf-b27f87518278.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figura Sae Blue Lock",
+   "slug": "figura-sae-blue-lock",
+   "category": "Figuras",
+   "description": "",
+   "option_hint": "",
+   "position": 39,
+   "created": "2026-12-13 01:49:12",
+   "images": [
+    "a3e565b5-a3d9-4e98-aca8-49b9822f243b.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Producto 34",
+   "slug": "producto-34",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 33,
+   "created": "2026-12-13 02:26:49",
+   "images": [],
+   "variants": [
+    {
+     "name": "Izquierda",
+     "price": 400,
+     "sold_out": 0
+    },
+    {
+     "name": "Derecha",
+     "price": 400,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "HUNTER X HUNTER Petadoll",
+   "slug": "hunter-x-hunter-petadoll",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye 1 personaje aleatorio. Producto no oficial",
+   "option_hint": "",
+   "position": 14,
+   "created": "2026-12-13 02:32:19",
+   "images": [
+    "07580257-f76f-45bc-957e-89dfe73ea7ac.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Barco insumergible One Piece",
+   "slug": "barco-insumergible-one-piece",
+   "category": "Entretenimiento",
+   "description": "",
+   "option_hint": "",
+   "position": 8,
+   "created": "2026-12-13 02:36:35",
+   "images": [
+    "5476316a-3145-4ff2-a9d8-4b411ed084e2.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2200,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Llavero Ado",
+   "slug": "llavero-ado",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "Elije un modelo",
+   "position": 34,
+   "created": "2026-12-13 02:38:27",
+   "images": [],
+   "variants": [
+    {
+     "name": "Modelo 1",
+     "price": 700,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 2",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 3",
+     "price": 800,
+     "sold_out": 1
+    },
+    {
+     "name": "Modelo 4",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 5",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Modelo 6",
+     "price": 700,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Llavero Majoras Mask",
+   "slug": "llavero-majoras-mask",
+   "category": "Llaveros",
+   "description": "",
+   "option_hint": "",
+   "position": 35,
+   "created": "2026-12-13 02:45:30",
+   "images": [],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox persona 5",
+   "slug": "blindbox-persona-5",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye un personaje aleatorio",
+   "option_hint": "",
+   "position": 15,
+   "created": "2026-12-13 02:50:43",
+   "images": [
+    "dad3e617-1b68-40c5-a09d-8871d2c0ac13.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Peluche Naruto",
+   "slug": "peluche-naruto",
+   "category": "Peluches",
+   "description": "",
+   "option_hint": "",
+   "position": 43,
+   "created": "2026-12-13 02:57:00",
+   "images": [
+    "a78f1752-38b9-4fc9-a736-2c46d84eab49.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche Link Breath of the Wild",
+   "slug": "peluche-link-breath-of-the-wild",
+   "category": "Peluches",
+   "description": "21cm de alto",
+   "option_hint": "",
+   "position": 44,
+   "created": "2026-12-13 02:57:03",
+   "images": [
+    "5cca2240-d9ba-4bbb-86f7-ef3b3d2c3a1b.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 2000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Bolsito para mini peluches cereza",
+   "slug": "bolsito-para-mini-peluches-cereza",
+   "category": "Artículos variados",
+   "description": "Medica 10cm de alto",
+   "option_hint": "",
+   "position": 17,
+   "created": "2026-12-15 19:47:07",
+   "images": [
+    "1b5555f2-f42b-4212-a924-924b2baf40a6.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Jax Blind Box",
+   "slug": "jax-blind-box",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Merch oficial. Incluye un modelo aleatorio",
+   "option_hint": "",
+   "position": 16,
+   "created": "2026-12-16 18:45:27",
+   "images": [
+    "6c1e2cc5-e3d9-4ed1-9171-0292388fd2ac.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 3000,
+     "sold_out": 1
+    }
+   ]
+  },
+  {
+   "name": "Haikyu Blind Box Pet Tumbler",
+   "slug": "haikyu-blind-box-pet-tumbler",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Cada caja incluye 1 personaje aleatorio",
+   "option_hint": "",
+   "position": 17,
+   "created": "2026-12-21 16:33:04",
+   "images": [
+    "c5138116-41f6-4ae5-8aa2-e56225c88528.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1000,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Figuras Acrilicas Alien Stage",
+   "slug": "figuras-acrilicas-alien-stage",
+   "category": "Figuras de acrílico",
+   "description": "Mide 15cm de alto",
+   "option_hint": "Elije un personaje",
+   "position": 5,
+   "created": "2026-12-21 16:36:30",
+   "images": [
+    "31724da7-b28b-4c97-9f08-eb8833fe24e7.webp"
+   ],
+   "variants": [
+    {
+     "name": "Hyuna",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Luka",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Ivan",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Till",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Mizi",
+     "price": 700,
+     "sold_out": 0
+    },
+    {
+     "name": "Sua",
+     "price": 700,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Pin Kirby",
+   "slug": "pin-kirby",
+   "category": "Pines",
+   "description": "",
+   "option_hint": "",
+   "position": 40,
+   "created": "2026-12-21 16:38:25",
+   "images": [
+    "0c6c0230-6bfc-4138-a924-a24c6978c5be.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 300,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Peluche llavero Chiikawa estrellas",
+   "slug": "peluche-llavero-chiikawa-estrellas",
+   "category": "Peluches",
+   "description": "Medida 10cm",
+   "option_hint": "Elije un modelo",
+   "position": 37,
+   "created": "2026-12-21 16:42:42",
+   "images": [
+    "0faa89e6-c70e-4f8f-bb76-a20a8bc09eac.webp"
+   ],
+   "variants": [
+    {
+     "name": "Chiiwaka",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Usagi",
+     "price": 800,
+     "sold_out": 0
+    },
+    {
+     "name": "Hachiware",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Blindbox Miku Doll Pendant",
+   "slug": "blindbox-miku-doll-pendant",
+   "category": "Cajas misteriosas y sobres",
+   "description": "Oficial de BLOKEES, cada caja incluye 1 figura aleatoria. Altura 10cm",
+   "option_hint": "",
+   "position": 18,
+   "created": "2026-12-21 16:53:32",
+   "images": [
+    "7e5e423d-9a1f-4220-ad77-c04271297cc8.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 1400,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Media de mallas arcoiris",
+   "slug": "media-de-mallas-arcoiris",
+   "category": "Accesorios",
+   "description": "Largo 94cm y ancgo 56cm",
+   "option_hint": "",
+   "position": 21,
+   "created": "2026-12-21 17:00:05",
+   "images": [
+    "162a8004-3ae1-4380-bd33-30e19326775f.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 800,
+     "sold_out": 0
+    }
+   ]
+  },
+  {
+   "name": "Porta-carnet gato alien",
+   "slug": "porta-carnet-gato-alien",
+   "category": "Porta-carnets y holders",
+   "description": "Porta-carnet para guardar tu identificación, tarjeta o photocard.\nMedidas: 11cmx7cm por fuera, por dentro 8.6cmx5.5cm",
+   "option_hint": "",
+   "position": 12,
+   "created": "2026-12-21 17:09:41",
+   "images": [
+    "3446bb45-aa60-4666-9b5a-f22791017065.webp"
+   ],
+   "variants": [
+    {
+     "name": "",
+     "price": 600,
+     "sold_out": 0
+    }
+   ]
+  }
+ ]
+}

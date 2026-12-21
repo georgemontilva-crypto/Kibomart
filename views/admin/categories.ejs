@@ -1,0 +1,13 @@
+<%- include('partials/head', { title: 'Categorías' }) %>
+<h1>Categorías</h1>
+<section class="card">
+  <% cats.forEach(c => { %>
+  <form method="post" action="/admin/categorias/<%= c.id %>" class="inline">
+    <input name="name" value="<%= c.name %>" aria-label="Nombre"><input class="num" type="number" name="position" value="<%= c.position %>" aria-label="Orden" title="Orden">
+    <span class="muted"><%= c.n %> productos</span><button class="btn btn--sec">Guardar</button>
+    <button class="linkbtn danger" name="delete" value="1" data-confirm-btn="¿Eliminar la categoría «<%= c.name %>»? Sus productos quedan sin categoría.">Eliminar</button>
+  </form>
+  <% }) %>
+  <form method="post" action="/admin/categorias" class="inline"><input name="name" placeholder="Nueva categoría" required><button class="btn">Agregar categoría</button></form>
+</section>
+<%- include('partials/foot') %>

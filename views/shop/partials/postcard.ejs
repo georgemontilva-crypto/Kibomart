@@ -1,0 +1,9 @@
+<a class="win postcard" href="/blog/<%= post.slug %>">
+  <span class="win__bar"><span class="win__title"><%= { evento: 'evento', guia: 'guía', novedad: 'novedad' }[post.kind] %>.txt</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></span>
+  <% if (post.cover) { %><img class="postcard__img" src="/media/<%= post.cover %>" alt="" loading="lazy"><% } %>
+  <span class="postcard__body">
+    <b><%= post.title %></b>
+    <% if (post.excerpt) { %><span><%= post.excerpt %></span><% } %>
+    <small><%= fmt.date(post.created_at) %></small>
+  </span>
+</a>

@@ -1,0 +1,21 @@
+<%- include('partials/head', { title: 'Banners' }) %>
+<h1>Banners del inicio</h1>
+<p class="muted">Son los destacados que se deslizan apenas alguien entra a la tienda: pedidos abiertos, cosas nuevas, eventos. Al hacer clic llevan al enlace que pongas (un producto, una categoría o una entrada del blog). Sin imagen, el banner usa el arte del logo.</p>
+<% [...banners, { id: 'nuevo', title: '', subtitle: '', link: '', cta: '', theme: 'cyan', active: 1, position: banners.length, image: '' }].forEach(b => { %>
+<form method="post" action="/admin/banners/<%= b.id %>" enctype="multipart/form-data" class="card form">
+  <h2><%= b.id === 'nuevo' ? 'Agregar banner' : b.title %></h2>
+  <div class="row"><label>Título <input name="title" value="<%= b.title %>" required placeholder="Ej.: ¡Pedido abierto de Miku!"></label>
+    <label>Texto del botón <input name="cta" value="<%= b.cta %>" placeholder="Ver más"></label></div>
+  <label>Texto corto <input name="subtitle" value="<%= b.subtitle %>" placeholder="Cierra el 30 de enero. Aparta el tuyo."></label>
+  <div class="row"><label>Enlace al hacer clic <input name="link" value="<%= b.link %>" placeholder="/catalogo?cat=peluches o /blog/mi-entrada"></label>
+    <label>Color <select name="theme"><option value="cyan" <%= b.theme === 'cyan' ? 'selected' : '' %>>Cian</option><option value="pink" <%= b.theme === 'pink' ? 'selected' : '' %>>Rosa</option><option value="blue" <%= b.theme === 'blue' ? 'selected' : '' %>>Azul</option></select></label>
+    <label>Orden <input class="num" type="number" name="position" value="<%= b.position %>"></label></div>
+  <div class="row">
+    <% if (b.image) { %><img class="bannerprev" src="/media/<%= b.image %>" alt=""><label class="check"><input type="checkbox" name="remove_image"> Quitar imagen</label><% } %>
+    <label>Imagen de fondo (opcional, horizontal) <input type="file" name="image" accept="image/*"></label>
+    <label class="check"><input type="checkbox" name="active" <%= b.active ? 'checked' : '' %>> Activo</label></div>
+  <div class="actions"><button class="btn"><%= b.id === 'nuevo' ? 'Agregar banner' : 'Guardar banner' %></button>
+    <% if (b.id !== 'nuevo') { %><button class="linkbtn danger" name="delete" value="1" data-confirm-btn="¿Eliminar este banner?">Eliminar</button><% } %></div>
+</form>
+<% }) %>
+<%- include('partials/foot') %>

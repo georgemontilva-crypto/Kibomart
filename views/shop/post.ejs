@@ -1,0 +1,13 @@
+<%- include('partials/head') %>
+<article class="wrap page page--narrow post">
+  <nav class="crumbs"><a href="/blog">Blog</a> / <a href="/blog?tipo=<%= post.kind %>"><%= { evento: 'Eventos', guia: 'Pedidos y servicios', novedad: 'Novedades' }[post.kind] %></a></nav>
+  <h1 class="logo-type"><%= post.title %></h1>
+  <p class="muted"><%= fmt.date(post.created_at) %></p>
+  <% if (post.cover) { %><img class="post__cover" src="/media/<%= post.cover %>" alt=""><% } %>
+  <div class="prose"><%- html %></div>
+  <% if (gallery.length) { %>
+  <h2>Fotos</h2>
+  <div class="gallery"><% gallery.forEach(f => { %><a href="/media/<%= f %>" target="_blank" rel="noopener"><img src="/media/<%= f %>" alt="" loading="lazy"></a><% }) %></div>
+  <% } %>
+</article>
+<%- include('partials/foot') %>

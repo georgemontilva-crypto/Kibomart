@@ -1,0 +1,63 @@
+<%- include('partials/head') %>
+<section class="wrap page">
+  <h1 class="logo-type">Finalizar pedido</h1>
+  <form class="co" data-checkout novalidate>
+    <div class="co__form">
+      <div class="win"><div class="win__bar"><span class="win__title">cupón</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="win__body coupon">
+          <label for="coupon">¿Tienes un cupón?</label>
+          <div class="coupon__row"><input id="coupon" name="coupon" placeholder="Introduce tu código" autocomplete="off"><button type="button" class="btn btn--ghost" data-apply-coupon>Aplicar cupón</button></div>
+          <p class="hint" data-coupon-msg role="status"></p>
+        </div></div>
+
+      <div class="win"><div class="win__bar"><span class="win__title">detalles de facturación</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="win__body fields">
+          <label>Nombre <input name="first_name" required autocomplete="given-name"></label>
+          <label>Apellido <input name="last_name" required autocomplete="family-name"></label>
+          <label class="full">Email <input name="email" type="email" required autocomplete="email"></label>
+        </div></div>
+
+      <div class="win"><div class="win__bar"><span class="win__title">detalles para el envío</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="win__body fields">
+          <label>Nombre de quien recibe <input name="ship_first" autocomplete="off" placeholder="Si es otra persona"></label>
+          <label>Apellido de quien recibe <input name="ship_last" autocomplete="off"></label>
+          <label>Teléfono <input name="phone" type="tel" required autocomplete="tel" placeholder="0412-0000000"></label>
+          <label>Método de envío
+            <select name="ship_method" required data-ship-method>
+              <% fmt.lines(S.ship_methods).forEach(m => { %><option><%= m %></option><% }) %>
+            </select></label>
+          <div class="full fields" data-national>
+            <label>Estado
+              <select name="state"><% ESTADOS.forEach(e => { %><option <%= e === 'Zulia' ? 'selected' : '' %>><%= e %></option><% }) %></select></label>
+            <label>Cédula <input name="cedula" inputmode="numeric" placeholder="La pide la agencia para entregar"></label>
+            <label>Agencia donde retiras
+              <select name="agency"><% fmt.lines(S.agencies).forEach(a => { %><option><%= a %></option><% }) %></select></label>
+            <label class="full">Código y dirección de tu agencia más cercana <input name="agency_address"></label>
+          </div>
+          <label class="full">Nota para tu pedido (opcional) <textarea name="notes" rows="2"></textarea></label>
+        </div></div>
+    </div>
+
+    <aside class="co__side">
+      <div class="win win--light"><div class="win__bar"><span class="win__title">tu pedido</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div class="win__body">
+          <div data-summary><p class="muted">Cargando…</p></div>
+          <fieldset class="pay">
+            <legend>Método de pago</legend>
+            <% methods.forEach((m, i) => { %>
+            <label class="pay__opt"><input type="radio" name="payment_id" value="<%= m.id %>" <%= i === 0 ? 'checked' : '' %>>
+              <span><b><%= m.name %></b><% if (m.discount_pct) { %> <em>Ahorra <%= m.discount_pct %>%</em><% } %><% if (m.note) { %> <small><%= m.note %></small><% } %></span></label>
+            <div class="pay__info" data-pay-info="<%= m.id %>" hidden><% if (m.instructions) { %><% m.instructions.split('\n').forEach(l => { %><%= l %><br><% }) %><% } else { %>Te enviaremos los datos de pago por WhatsApp al confirmar tu pedido.<% } %></div>
+            <% }) %>
+          </fieldset>
+          <label class="proof">Comprobante de pago (imagen o PDF, opcional)
+            <input type="file" name="proof" accept="image/*,application/pdf"></label>
+          <label>Número de referencia (opcional) <input name="payment_ref" autocomplete="off"></label>
+          <p class="error" data-error role="alert" hidden></p>
+          <button class="btn btn--big btn--block" type="submit" data-submit>Realizar el pedido</button>
+          <p class="hint">Al realizar el pedido apartamos tus productos del inventario. Si aún no pagaste, puedes enviar el comprobante después por WhatsApp.</p>
+        </div></div>
+    </aside>
+  </form>
+</section>
+<%- include('partials/foot') %>

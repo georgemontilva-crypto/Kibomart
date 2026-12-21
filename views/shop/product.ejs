@@ -1,0 +1,42 @@
+<%- include('partials/head') %>
+<section class="wrap page">
+  <nav class="crumbs" aria-label="Ruta"><a href="/catalogo">Catálogo</a><% if (p.cat_name) { %> / <a href="/catalogo?cat=<%= p.cat_slug %>"><%= p.cat_name %></a><% } %></nav>
+  <div class="pdp" data-product>
+    <div class="win pdp__gallery">
+      <div class="win__bar"><span class="win__title"><%= p.slug %>.png</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="pdp__main"><img data-main src="<%= fmt.img(p.images[0] && p.images[0].file) %>" alt="<%= p.name %>" width="900" height="900"></div>
+      <% if (p.images.length > 1) { %>
+      <div class="pdp__thumbs">
+        <% p.images.forEach((im, i) => { %><button type="button" data-thumb="/media/<%= im.file %>" <%- i === 0 ? 'aria-current="true"' : '' %> aria-label="Ver foto <%= i + 1 %>"><img src="/media/<%= im.file %>" alt="" loading="lazy"></button><% }) %>
+      </div>
+      <% } %>
+    </div>
+    <div class="pdp__info">
+      <h1><%= p.name %></h1>
+      <p class="pdp__price"><b data-price></b><% if (rate) { %> <span data-price-bs></span><% } %></p>
+      <% if (p.variants.length > 1) { %>
+      <fieldset class="opts">
+        <legend><%= p.option_hint || ('Elige ' + p.option_label.toLowerCase()) %></legend>
+        <div class="opts__list">
+          <% p.variants.forEach(v => { %>
+          <label class="opt<%= v.available ? '' : ' is-out' %>"><input type="radio" name="variant" value="<%= v.id %>" <%= v.available ? '' : 'disabled' %>><span><%= v.name %><% if (!v.available) { %> <em>agotado</em><% } %></span></label>
+          <% }) %>
+        </div>
+      </fieldset>
+      <% } %>
+      <p class="pdp__stock" data-stock role="status"></p>
+      <div class="pdp__buy">
+        <div class="qty"><button type="button" data-qty="-1" aria-label="Quitar uno">−</button><input data-qty-input type="number" value="1" min="1" aria-label="Cantidad"><button type="button" data-qty="1" aria-label="Agregar uno">+</button></div>
+        <button type="button" class="btn btn--big" data-add>Agregar al carrito</button>
+      </div>
+      <% if (p.description) { %><div class="pdp__desc"><% p.description.split('\n').filter(Boolean).forEach(l => { %><p><%= l %></p><% }) %></div><% } %>
+      <% if (S.whatsapp) { %><a class="link" target="_blank" rel="noopener" href="https://wa.me/<%= S.whatsapp %>?text=<%= encodeURIComponent('Hola, tengo una pregunta sobre "' + p.name + '"') %>">Preguntar por este producto en WhatsApp</a><% } %>
+    </div>
+  </div>
+  <script type="application/json" data-product-json><%- JSON.stringify({ id: p.id, name: p.name, variants: p.variants.map(v => ({ id: v.id, name: v.name, price: v.price, stock: v.stock, available: v.available, last: v.last })) }).replace(/</g, '\\u003c') %></script>
+</section>
+<% if (related.length) { %>
+<section class="wrap sec"><div class="sec__head"><h2 class="logo-type">También en <%= p.cat_name %></h2></div>
+  <div class="grid"><% related.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div></section>
+<% } %>
+<%- include('partials/foot') %>

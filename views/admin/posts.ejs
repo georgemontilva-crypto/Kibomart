@@ -1,0 +1,8 @@
+<%- include('partials/head', { title: 'Blog' }) %>
+<div class="headrow"><h1>Blog</h1><a class="btn" href="/admin/blog/nuevo">Escribir entrada</a></div>
+<p class="muted">Resúmenes de eventos con fotos, y guías sobre tus tipos de pedido y servicios.</p>
+<% if (!posts.length) { %><p class="muted">Aún no hay entradas.</p><% } %>
+<div class="tablewrap"><table class="table"><tbody><% posts.forEach(p => { %>
+  <tr><td><a href="/admin/blog/<%= p.id %>"><b><%= p.title %></b></a></td><td><%= { evento: 'Evento', guia: 'Pedidos y servicios', novedad: 'Novedad' }[p.kind] %></td><td><%= fmt.date(p.created_at) %></td>
+    <td><span class="status status--<%= p.published ? 'entregado' : 'pendiente' %>"><%= p.published ? 'Publicada' : 'Borrador' %></span></td></tr><% }) %></tbody></table></div>
+<%- include('partials/foot') %>

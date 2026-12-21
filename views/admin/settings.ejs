@@ -1,0 +1,37 @@
+<%- include('partials/head', { title: 'Ajustes' }) %>
+<h1>Ajustes</h1>
+<% if (tempPass) { %><p class="flash flash--warn">Estás usando una contraseña temporal. Define la variable <code>ADMIN_PASSWORD</code> en Railway para fijar la tuya.</p><% } %>
+<form method="post" action="/admin/ajustes" class="form">
+  <section class="card">
+    <h2>Tasa del dólar</h2>
+    <p>Tasa actual: <b><%= S.rate && S.rate !== '0' ? fmt.bs(100) + ' por dólar' : 'sin definir (los precios en Bs no se muestran)' %></b><% if (S.rate_updated) { %> <span class="muted">· actualizada el <%= fmt.date(S.rate_updated) %></span><% } %></p>
+    <label class="check"><input type="checkbox" name="rate_auto" <%= S.rate_auto === '1' ? 'checked' : '' %>> Actualizar sola con la tasa oficial del BCV (cada 4 horas)</label>
+    <label>Tasa manual (se usa si desmarcas la casilla) <input class="num num--wide" name="rate" type="number" step="0.01" min="0" value="<%= S.rate %>"></label>
+  </section>
+  <section class="card">
+    <h2>Inventario</h2>
+    <label>Avisar «últimas unidades» cuando queden <input class="num" name="low_stock" type="number" min="1" value="<%= S.low_stock %>"> o menos</label>
+  </section>
+  <section class="card">
+    <h2>Tienda</h2>
+    <div class="row"><label>Nombre <input name="store_name" value="<%= S.store_name %>"></label><label>Ciudad <input name="city" value="<%= S.city %>"></label></div>
+    <label>Frase de la tienda <input name="tagline" value="<%= S.tagline %>"></label>
+    <label>Cinta de aviso (arriba de todo; vacía = oculta) <input name="announcement" value="<%= S.announcement %>"></label>
+    <div class="row"><label>WhatsApp (con código de país) <input name="whatsapp" value="<%= S.whatsapp %>" placeholder="584120000000"></label>
+      <label>Instagram (usuario) <input name="instagram" value="<%= S.instagram %>"></label><label>TikTok (usuario) <input name="tiktok" value="<%= S.tiktok %>"></label><label>Email <input name="email" value="<%= S.email %>"></label></div>
+  </section>
+  <section class="card">
+    <h2>Envíos</h2>
+    <div class="row"><label>Métodos de envío (uno por línea) <textarea name="ship_methods" rows="3"><%= S.ship_methods %></textarea></label>
+      <label>Agencias (una por línea) <textarea name="agencies" rows="3"><%= S.agencies %></textarea></label></div>
+    <p class="muted">Los métodos que contienen la palabra «Envío» piden cédula, estado y agencia en el checkout.</p>
+  </section>
+  <section class="card">
+    <h2>Reseñas de Google</h2>
+    <div class="row"><label>Place ID de tu ficha de Google <input name="google_place_id" value="<%= S.google_place_id %>" placeholder="ChIJ…"></label>
+      <label>Clave de Google Places API <input name="google_api_key" value="<%= S.google_api_key %>" <%= envKey ? 'placeholder="Configurada en Railway (GOOGLE_PLACES_API_KEY)"' : '' %> autocomplete="off"></label></div>
+    <label>Enlace a tus reseñas en Google (para el botón «Ver todas») <input name="google_reviews_url" value="<%= S.google_reviews_url %>" placeholder="https://g.page/…"></label>
+  </section>
+  <div class="actions actions--sticky"><button class="btn">Guardar ajustes</button></div>
+</form>
+<%- include('partials/foot') %>

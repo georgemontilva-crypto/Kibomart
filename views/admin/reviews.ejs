@@ -1,0 +1,20 @@
+<%- include('partials/head', { title: 'Reseñas' }) %>
+<h1>Reseñas de Google</h1>
+<section class="card">
+  <h2>Conexión automática</h2>
+  <% if (google.rating) { %><p class="flash flash--ok">Conectado: <b><%= google.rating %></b> ★ con <%= google.count %> reseñas. Google entrega las 5 más relevantes y se actualizan cada 12 horas.</p>
+  <% } else { %><p class="muted">Para traer las reseñas directo de Google, coloca el <b>Place ID</b> de tu ficha y una <b>clave de Google Places API</b> en <a href="/admin/ajustes">Ajustes</a>. Mientras tanto puedes copiar aquí abajo las que quieras mostrar.</p><% } %>
+</section>
+<section class="card">
+  <h2>Reseñas copiadas a mano</h2>
+  <p class="muted">Copia el texto tal cual aparece en Google. Se muestran antes que las automáticas.</p>
+  <ul class="list"><% reviews.forEach(x => { %><li><span><b><%= x.author %></b> · <%= '★'.repeat(x.rating) %><br><span class="muted"><%= x.body %></span></span>
+    <form method="post" action="/admin/resenas"><button class="linkbtn danger" name="delete" value="<%= x.id %>">Quitar</button></form></li><% }) %></ul>
+  <form method="post" action="/admin/resenas" class="form">
+    <div class="row"><label>Nombre <input name="author" required></label><label>Estrellas <select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+      <label>Fecha (texto) <input name="date_label" placeholder="hace 2 semanas"></label></div>
+    <label>Reseña <textarea name="body" rows="3" required></textarea></label>
+    <div class="actions"><button class="btn">Agregar reseña</button></div>
+  </form>
+</section>
+<%- include('partials/foot') %>

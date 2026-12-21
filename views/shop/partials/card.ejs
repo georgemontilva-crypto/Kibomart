@@ -1,0 +1,17 @@
+<a class="pcard<%= p.available ? '' : ' is-out' %>" href="/producto/<%= p.slug %>">
+  <span class="win__bar"><span class="win__title"><%= p.cat_name || 'Kibomart' %></span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></span>
+  <span class="pcard__img">
+    <img src="<%= fmt.img(p.image) %>" alt="" loading="lazy" width="400" height="400">
+    <% if (!p.available) { %><span class="tag tag--out">Agotado</span>
+    <% } else if (p.last_units === 1) { %><span class="tag tag--last">¡Última unidad!</span>
+    <% } else if (p.last_units > 1) { %><span class="tag tag--last">Quedan <%= p.last_units %></span><% } %>
+  </span>
+  <span class="pcard__body">
+    <span class="pcard__name"><%= p.name %></span>
+    <span class="pcard__price">
+      <b><%= p.price_min !== p.price_max ? 'Desde ' : '' %><%= fmt.usd(p.price_min || 0) %></b>
+      <% if (rate) { %><small><%= fmt.bs(p.price_min || 0) %></small><% } %>
+    </span>
+    <% if (p.n_variants > 1) { %><span class="pcard__opts"><%= p.n_variants %> opciones</span><% } %>
+  </span>
+</a>

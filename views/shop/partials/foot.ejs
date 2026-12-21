@@ -1,0 +1,36 @@
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <img class="foot__logo" src="/img/wordmark.webp" alt="<%= S.store_name %>" width="900" height="163" loading="lazy">
+      <p><%= S.tagline %></p>
+      <% if (S.city) { %><p class="muted"><%= S.city %>, Venezuela</p><% } %>
+    </div>
+    <nav aria-label="Tienda">
+      <h3>Tienda</h3>
+      <a href="/catalogo">Catálogo completo</a>
+      <a href="/catalogo?orden=nuevo">Recién llegados</a>
+      <a href="/catalogo?disp=1">Solo disponibles</a>
+      <a href="/carrito">Tu carrito</a>
+    </nav>
+    <nav aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="/blog/como-comprar-en-kibomart">Cómo comprar</a>
+      <a href="/blog?tipo=guia">Tipos de pedido y servicios</a>
+      <a href="/blog?tipo=evento">Eventos</a>
+    </nav>
+    <nav aria-label="Contacto">
+      <h3>Escríbenos</h3>
+      <% if (S.whatsapp) { %><a href="https://wa.me/<%= S.whatsapp %>" target="_blank" rel="noopener">WhatsApp</a><% } %>
+      <% if (S.instagram) { %><a href="https://instagram.com/<%= S.instagram.replace(/^@/, '') %>" target="_blank" rel="noopener">Instagram</a><% } %>
+      <% if (S.tiktok) { %><a href="https://tiktok.com/@<%= S.tiktok.replace(/^@/, '') %>" target="_blank" rel="noopener">TikTok</a><% } %>
+      <% if (S.email) { %><a href="mailto:<%= S.email %>"><%= S.email %></a><% } %>
+    </nav>
+  </div>
+  <p class="foot__end wrap">© <%= new Date().getFullYear() %> <%= S.store_name %>. Precios en dólares<% if (rate) { %>; el monto en bolívares se calcula a <%= fmt.bs(100) %> por dólar<% } %>.</p>
+</footer>
+<div class="toast" data-toast role="status" hidden></div>
+<script>window.KB = { rate: <%= rate %> };</script>
+<script src="/js/site.js?v=1" defer></script>
+</body>
+</html>

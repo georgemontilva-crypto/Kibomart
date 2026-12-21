@@ -1,0 +1,10 @@
+<%- include('partials/head') %>
+<section class="wrap page page--narrow center">
+  <div class="win empty"><div class="win__bar"><span class="win__title">error.exe</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="empty__body">
+      <h1 class="logo-type"><%= locals.error ? 'Algo falló' : 'Página no encontrada' %></h1>
+      <p><%= locals.error ? 'No pudimos cargar esta página. Intenta de nuevo en un momento.' : 'Esta página no existe o el producto ya no está en la tienda.' %></p>
+      <a class="btn" href="/catalogo">Ir al catálogo</a>
+    </div></div>
+</section>
+<%- include('partials/foot') %>

@@ -1,0 +1,47 @@
+<%- include('partials/head', { title: p.name || 'Nuevo producto' }) %>
+<div class="headrow"><h1><%= p.id === 'nuevo' ? 'Nuevo producto' : p.name %></h1>
+  <% if (p.id !== 'nuevo') { %><a href="/producto/<%= p.slug %>" target="_blank" rel="noopener">Ver en la tienda</a><% } %></div>
+<form method="post" action="/admin/productos/<%= p.id %>" enctype="multipart/form-data" class="form">
+  <section class="card">
+    <h2>Datos</h2>
+    <label>Nombre <input name="name" value="<%= p.name %>" required></label>
+    <label>Categoría <select name="category_id"><option value="">Sin categoría</option><% cats.forEach(c => { %><option value="<%= c.id %>" <%= p.category_id === c.id ? 'selected' : '' %>><%= c.name %></option><% }) %></select></label>
+    <label>Descripción <textarea name="description" rows="4"><%= p.description %></textarea></label>
+    <div class="row"><label class="check"><input type="checkbox" name="visible" <%= p.visible ? 'checked' : '' %>> Visible en la tienda</label>
+      <label class="check"><input type="checkbox" name="featured" <%= p.featured ? 'checked' : '' %>> Mostrar en «Favoritos de la tienda» del inicio</label></div>
+  </section>
+  <section class="card">
+    <h2>Fotos</h2>
+    <p class="muted">Puedes subir varias. Marca cuál es la principal (la que sale en el catálogo).</p>
+    <div class="photos">
+      <% p.images.forEach((im, i) => { %>
+      <div class="photo"><img src="/media/<%= im.file %>" alt="">
+        <label class="check"><input type="radio" name="main_image" value="<%= im.id %>" <%= i === 0 ? 'checked' : '' %>> Principal</label>
+        <label class="check"><input type="checkbox" name="remove_image" value="<%= im.id %>"> Quitar</label></div>
+      <% }) %>
+    </div>
+    <label>Agregar fotos <input type="file" name="photos" accept="image/*" multiple></label>
+  </section>
+  <section class="card">
+    <h2>Opciones, precio e inventario</h2>
+    <p class="muted">Si el producto tiene varios modelos, personajes o tallas, agrega una fila por cada uno: el cliente elige cuál quiere. Si es un solo producto, deja una fila sin nombre.<br>
+      <b>Unidades:</b> escribe cuántas tienes y se descuentan solas con cada pedido; al llegar a 0 pasa a agotado. Si dejas el campo vacío no se lleva conteo y controlas el estado a mano.</p>
+    <div class="row"><label>¿Qué elige el cliente? <input name="option_label" value="<%= p.option_label %>" placeholder="Modelo, Personaje, Talla…"></label>
+      <label>Mensaje sobre las opciones (opcional) <input name="option_hint" value="<%= p.option_hint %>" placeholder="Ej.: Elige una talla"></label></div>
+    <div class="tablewrap"><table class="table" data-variants>
+      <thead><tr><th>Nombre de la opción</th><th>Precio ($)</th><th>Unidades</th><th>Sin conteo</th><th></th></tr></thead>
+      <tbody><% p.variants.forEach(v => { %>
+        <tr><td><input type="hidden" name="v_id" value="<%= v.id %>"><input name="v_name" value="<%= v.name %>" placeholder="(única opción)"></td>
+          <td><input name="v_price" type="number" step="0.01" min="0" value="<%= (v.price / 100).toFixed(2) %>" required></td>
+          <td><input name="v_stock" type="number" min="0" value="<%= v.stock === null ? '' : v.stock %>" placeholder="sin conteo"></td>
+          <td><select name="v_sold"><option value="0">Disponible</option><option value="1" <%= v.sold_out ? 'selected' : '' %>>Agotado</option></select></td>
+          <td><button type="button" class="linkbtn" data-del-row>Quitar</button></td></tr>
+      <% }) %></tbody></table></div>
+    <button type="button" class="btn btn--sec" data-add-row>Agregar otra opción</button>
+  </section>
+  <div class="actions"><button class="btn">Guardar producto</button><a href="/admin/productos">Volver</a></div>
+</form>
+<% if (p.id !== 'nuevo') { %>
+<form method="post" action="/admin/productos/<%= p.id %>/eliminar" data-confirm="¿Eliminar este producto? No se puede deshacer."><button class="linkbtn danger">Eliminar producto</button></form>
+<% } %>
+<%- include('partials/foot') %>

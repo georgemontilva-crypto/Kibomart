@@ -1,0 +1,23 @@
+{
+  "name": "kibomart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda online de Kibomart: catálogo, inventario, pedidos, blog y panel de administración",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "compression": "^1.8.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "marked": "^15.0.7",
+    "multer": "^2.0.2",
+    "sharp": "^0.35.6"
+  }
+}

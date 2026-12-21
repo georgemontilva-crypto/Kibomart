@@ -1,0 +1,15 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= locals.title || 'Panel' %> · Kibomart admin</title><link rel="icon" href="/img/icon-64.png">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/admin.css?v=1"></head><body>
+<header class="abar">
+  <a class="abar__logo" href="/admin"><img src="/img/wordmark.webp" alt="Kibomart"> <span>admin</span></a>
+  <nav>
+    <% const nav = [['inicio','/admin','Inicio'],['pedidos','/admin/pedidos','Pedidos'],['productos','/admin/productos','Productos'],['inventario','/admin/inventario','Inventario'],['categorias','/admin/categorias','Categorías'],['banners','/admin/banners','Banners'],['blog','/admin/blog','Blog'],['resenas','/admin/resenas','Reseñas'],['cupones','/admin/cupones','Cupones'],['pagos','/admin/pagos','Pagos'],['ajustes','/admin/ajustes','Ajustes']]; %>
+    <% nav.forEach(([k, href, label]) => { %><a href="<%= href %>" <%- section === k ? 'aria-current="page"' : '' %>><%= label %><% if (k === 'pedidos' && pendingOrders) { %> <b class="pill"><%= pendingOrders %></b><% } %></a><% }) %>
+  </nav>
+  <div class="abar__end"><a href="/" target="_blank" rel="noopener">Ver tienda</a><form method="post" action="/admin/salir"><button class="linkbtn">Salir</button></form></div>
+</header>
+<main class="amain">
+<% if (ok) { %><p class="flash flash--ok" role="status"><%= ok %></p><% } %>
+<% if (err) { %><p class="flash flash--err" role="alert"><%= err %></p><% } %>

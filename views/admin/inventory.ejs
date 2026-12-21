@@ -1,0 +1,19 @@
+<%- include('partials/head', { title: 'Inventario' }) %>
+<h1>Inventario</h1>
+<p class="muted">Escribe las unidades que tienes de cada opción y guarda. Con cada pedido se descuentan solas; al quedar en 0 el producto pasa a «Agotado». Campo vacío = sin conteo (lo marcas a mano).</p>
+<form class="toolbar"><input type="search" name="q" value="<%= q %>" placeholder="Buscar producto">
+  <select name="ver"><option value="">Todo</option><option value="pocos" <%= ver === 'pocos' ? 'selected' : '' %>>Últimas unidades</option><option value="agotados" <%= ver === 'agotados' ? 'selected' : '' %>>Agotados</option><option value="sinconteo" <%= ver === 'sinconteo' ? 'selected' : '' %>>Sin conteo</option></select>
+  <button class="btn btn--sec">Filtrar</button></form>
+<form method="post" action="/admin/inventario">
+  <input type="hidden" name="q" value="<%= q %>"><input type="hidden" name="ver" value="<%= ver %>">
+  <div class="tablewrap"><table class="table table--inv">
+    <thead><tr><th></th><th>Producto</th><th>Opción</th><th>Precio</th><th>Unidades</th><th>Sin conteo</th></tr></thead>
+    <tbody><% rows.forEach(v => { %>
+      <tr class="<%= !v.available ? 'is-out' : v.last ? 'is-last' : '' %>"><td><img class="thumb" src="<%= fmt.img(v.image) %>" alt="" loading="lazy"></td>
+        <td><a href="/admin/productos/<%= v.pid %>"><%= v.product_name %></a></td><td><%= v.name || '—' %></td><td><%= fmt.usd(v.price) %></td>
+        <td><input class="num" type="number" min="0" name="stock[v<%= v.id %>]" value="<%= v.stock === null ? '' : v.stock %>" placeholder="—" aria-label="Unidades de <%= v.product_name %> <%= v.name %>"></td>
+        <td><select name="sold[v<%= v.id %>]" aria-label="Estado sin conteo"><option value="0">Disponible</option><option value="1" <%= v.sold_out ? 'selected' : '' %>>Agotado</option></select></td></tr>
+    <% }) %></tbody></table></div>
+  <div class="actions actions--sticky"><button class="btn">Guardar inventario</button><span class="muted"><%= rows.length %> opciones</span></div>
+</form>
+<%- include('partials/foot') %>

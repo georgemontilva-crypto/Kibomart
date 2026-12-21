@@ -1,0 +1,34 @@
+<%- include('partials/head') %>
+<%
+  const wa = 'Hola ' + S.store_name + ', hice el pedido #' + o.id + ' por ' + fmt.usd(o.total) + ' (' + o.payment_name + '). ' + (o.proof ? 'Ya adjunté el comprobante en la web.' : 'Te envío el comprobante por aquí.');
+%>
+<section class="wrap page page--narrow" data-order-done>
+  <h1 class="logo-type"><%= o.status === 'cancelado' ? 'Pedido cancelado' : '¡Pedido recibido!' %></h1>
+  <p class="lead">Pedido <b>#<%= o.id %></b> del <%= fmt.date(o.created_at) %>. Estado: <span class="status status--<%= o.status %>"><%= STATUS[o.status] %></span></p>
+  <p class="muted">Guarda el enlace de esta página para consultar el estado de tu pedido cuando quieras.</p>
+
+  <% if (o.status === 'pendiente') { %>
+  <div class="win"><div class="win__bar"><span class="win__title">cómo pagar</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="win__body">
+      <p>Total a pagar con <b><%= o.payment_name %></b>: <b class="big"><%= method && method.in_bs && o.rate ? fmt.bs(o.total, o.rate) : fmt.usd(o.total) %></b>
+        <% if (method && method.in_bs && o.rate) { %><span class="muted">(<%= fmt.usd(o.total) %> a <%= fmt.bs(100, o.rate) %> por dólar)</span><% } %></p>
+      <% if (method && method.instructions) { %><p class="payinfo"><% method.instructions.split('\n').forEach(l => { %><%= l %><br><% }) %></p><% } %>
+      <% if (S.whatsapp) { %><a class="btn btn--big" target="_blank" rel="noopener" href="https://wa.me/<%= S.whatsapp %>?text=<%= encodeURIComponent(wa) %>"><%= o.proof ? 'Avisar por WhatsApp' : 'Enviar comprobante por WhatsApp' %></a><% } %>
+    </div></div>
+  <% } %>
+
+  <div class="win win--light"><div class="win__bar"><span class="win__title">resumen</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="win__body">
+      <table class="sum">
+        <% items.forEach(it => { %><tr><td><%= it.qty %> × <%= it.name %><% if (it.variant_name) { %> <small>(<%= it.variant_name %>)</small><% } %></td><td><%= fmt.usd(it.price * it.qty) %></td></tr><% }) %>
+        <tr class="sum__line"><td>Subtotal</td><td><%= fmt.usd(o.subtotal) %></td></tr>
+        <% if (o.coupon_discount) { %><tr><td>Cupón <%= o.coupon_code %></td><td>−<%= fmt.usd(o.coupon_discount) %></td></tr><% } %>
+        <% if (o.payment_discount) { %><tr><td>Descuento por <%= o.payment_name %></td><td>−<%= fmt.usd(o.payment_discount) %></td></tr><% } %>
+        <tr><td>Envío</td><td><%= o.ship_method %><% if (o.agency && /env/i.test(o.ship_method)) { %> · <%= o.agency %><% } %></td></tr>
+        <tr class="sum__total"><td>Total</td><td><%= fmt.usd(o.total) %></td></tr>
+        <% if (o.rate) { %><tr><td>Total (Bs) a tasa <%= fmt.bs(100, o.rate) %></td><td><%= fmt.bs(o.total, o.rate) %></td></tr><% } %>
+      </table>
+    </div></div>
+  <p class="center"><a class="link" href="/catalogo">Seguir viendo el catálogo</a></p>
+</section>
+<%- include('partials/foot') %>

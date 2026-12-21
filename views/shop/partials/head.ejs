@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= title ? title + ' · ' + S.store_name : S.store_name + ' · ' + S.tagline %></title>
+<meta name="description" content="<%= desc || S.tagline %>">
+<meta property="og:title" content="<%= title || S.store_name %>">
+<meta property="og:description" content="<%= desc || S.tagline %>">
+<meta property="og:image" content="<%= ogImage %>">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="/img/icon-64.png">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<% if (S.announcement) { %>
+<div class="ticker" aria-label="Aviso"><div class="ticker__track">
+  <% for (let i = 0; i < 4; i++) { %><span><%= S.announcement %></span><span class="spark" aria-hidden="true"></span><% } %>
+</div></div>
+<% } %>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__logo" href="/" aria-label="<%= S.store_name %>, ir al inicio"><img src="/img/wordmark.webp" alt="<%= S.store_name %>" width="900" height="163"></a>
+    <nav class="top__nav" aria-label="Principal">
+      <a href="/catalogo" <%- path.startsWith('/catalogo') || path.startsWith('/producto') ? 'aria-current="page"' : '' %>>Catálogo</a>
+      <a href="/blog" <%- path.startsWith('/blog') ? 'aria-current="page"' : '' %>>Blog</a>
+      <a href="/blog/como-comprar-en-kibomart">Cómo comprar</a>
+    </nav>
+    <form class="top__search" action="/catalogo" role="search">
+      <input type="search" name="q" placeholder="Buscar peluches, pines…" aria-label="Buscar productos">
+    </form>
+    <% if (rate) { %><span class="ratechip" title="Tasa usada para mostrar los precios en bolívares">1 $ = <b><%= fmt.bs(100) %></b></span><% } %>
+    <a class="cartbtn" href="/carrito" aria-label="Ver carrito">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2.5l2.2 11h10.6L20.5 7H7M9.5 20a1 1 0 100-2 1 1 0 000 2zm8 0a1 1 0 100-2 1 1 0 000 2z"/></svg>
+      <span>Carrito</span><b class="cartbtn__n" data-cart-count hidden>0</b>
+    </a>
+  </div>
+</header>
+<main id="contenido">

@@ -1,0 +1,30 @@
+<%- include('partials/head') %>
+<section class="wrap page">
+  <h1 class="logo-type"><%= q ? 'Resultados para “' + q + '”' : title %></h1>
+  <div class="chips" role="navigation" aria-label="Categorías">
+    <a class="chip" href="/catalogo<%= disp ? '?disp=1' : '' %>" <%- !cat ? 'aria-current="page"' : '' %>>Todo</a>
+    <% cats.forEach(c => { %><a class="chip" href="/catalogo?cat=<%= c.slug %><%= disp ? '&disp=1' : '' %>" <%- cat === c.slug ? 'aria-current="page"' : '' %>><%= c.name %></a><% }) %>
+  </div>
+  <form class="filters" action="/catalogo">
+    <% if (cat) { %><input type="hidden" name="cat" value="<%= cat %>"><% } %>
+    <% if (q) { %><input type="hidden" name="q" value="<%= q %>"><% } %>
+    <label>Ordenar
+      <select name="orden" onchange="this.form.submit()">
+        <option value="">Disponibles primero</option>
+        <option value="nuevo" <%= orden === 'nuevo' ? 'selected' : '' %>>Más nuevos</option>
+        <option value="barato" <%= orden === 'barato' ? 'selected' : '' %>>Precio: menor a mayor</option>
+        <option value="caro" <%= orden === 'caro' ? 'selected' : '' %>>Precio: mayor a menor</option>
+        <option value="nombre" <%= orden === 'nombre' ? 'selected' : '' %>>Nombre</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" name="disp" value="1" <%= disp ? 'checked' : '' %> onchange="this.form.submit()"> Ocultar agotados</label>
+    <span class="filters__n"><%= products.length %> producto<%= products.length === 1 ? '' : 's' %></span>
+  </form>
+  <% if (products.length) { %>
+  <div class="grid"><% products.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div>
+  <% } else { %>
+  <div class="win empty"><div class="win__bar"><span class="win__title">sin_resultados.txt</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="empty__body"><p>No encontramos productos con esa búsqueda.</p><a class="btn" href="/catalogo">Ver todo el catálogo</a></div></div>
+  <% } %>
+</section>
+<%- include('partials/foot') %>

@@ -1,0 +1,96 @@
+<%- include('partials/head') %>
+<section class="hero wrap">
+  <h1 class="sr"><%= S.store_name %>: <%= S.tagline %></h1>
+  <div class="win win--hero slider" data-slider aria-roledescription="carrusel" aria-label="Destacados">
+    <div class="win__bar"><span class="win__title">destacados.exe</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="slider__view">
+      <% banners.forEach((b, i) => { %>
+      <article class="slide slide--<%= b.theme %><%= b.image ? ' has-img' : '' %><%= i === 0 ? ' is-on' : '' %>" data-slide aria-roledescription="diapositiva" aria-label="<%= i + 1 %> de <%= banners.length %>">
+        <% if (b.image) { %><img class="slide__bg" src="/media/<%= b.image %>" alt="" <%= i ? 'loading="lazy"' : '' %>><% } %>
+        <div class="slide__txt">
+          <h2 class="logo-type"><%= b.title %></h2>
+          <% if (b.subtitle) { %><p><%= b.subtitle %></p><% } %>
+          <% if (b.link) { %><a class="btn btn--big" href="<%= b.link %>"><%= b.cta || 'Ver más' %></a><% } %>
+        </div>
+        <% if (!b.image) { %>
+        <div class="slide__art" aria-hidden="true">
+          <img src="/img/emblem.webp" alt="" width="1000" height="657">
+          <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+        </div>
+        <% } %>
+      </article>
+      <% }) %>
+      <% if (!banners.length) { %>
+      <article class="slide slide--cyan is-on">
+        <div class="slide__txt"><h2 class="logo-type">Bienvenid@ a <%= S.store_name %></h2><p><%= S.tagline %></p><a class="btn btn--big" href="/catalogo">Ver el catálogo</a></div>
+        <div class="slide__art" aria-hidden="true"><img src="/img/emblem.webp" alt="" width="1000" height="657"></div>
+      </article>
+      <% } %>
+    </div>
+    <% if (banners.length > 1) { %>
+    <div class="slider__ctl">
+      <button type="button" class="slider__arrow" data-prev aria-label="Anterior">‹</button>
+      <div class="slider__dots"><% banners.forEach((b, i) => { %><button type="button" data-dot aria-label="Ir al destacado <%= i + 1 %>"<%- i === 0 ? ' aria-current="true"' : '' %>></button><% }) %></div>
+      <button type="button" class="slider__arrow" data-next aria-label="Siguiente">›</button>
+    </div>
+    <% } %>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="sec__head"><h2 class="logo-type">Explora por categoría</h2></div>
+  <div class="desktop">
+    <% cats.forEach(c => { %>
+    <a class="dicon" href="/catalogo?cat=<%= c.slug %>"><span class="dicon__folder" aria-hidden="true"></span><span class="dicon__name"><%= c.name %></span><span class="dicon__n"><%= c.n %></span></a>
+    <% }) %>
+  </div>
+</section>
+
+<% if (ultimas.length) { %>
+<section class="wrap sec">
+  <div class="sec__head"><h2 class="logo-type">Últimas unidades</h2><p>Cuando se van, se van.</p></div>
+  <div class="grid"><% ultimas.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div>
+</section>
+<% } %>
+
+<% if (destacados.length) { %>
+<section class="wrap sec">
+  <div class="sec__head"><h2 class="logo-type">Favoritos de la tienda</h2></div>
+  <div class="grid"><% destacados.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div>
+</section>
+<% } %>
+
+<section class="wrap sec">
+  <div class="sec__head"><h2 class="logo-type">Recién llegados</h2><a class="link" href="/catalogo?orden=nuevo">Ver todo el catálogo</a></div>
+  <div class="grid"><% nuevos.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div>
+</section>
+
+<% if (rev.reviews.length) { %>
+<section class="wrap sec">
+  <div class="sec__head">
+    <h2 class="logo-type">Lo que dicen en Google</h2>
+    <% if (rev.rating) { %><p class="gscore"><b><%= rev.rating.toFixed(1) %></b> <span class="stars" style="--r:<%= rev.rating %>" aria-hidden="true"></span> <%= rev.count %> reseñas</p><% } %>
+  </div>
+  <div class="reviews">
+    <% rev.reviews.slice(0, 6).forEach(x => { %>
+    <figure class="win review">
+      <div class="win__bar"><span class="win__title"><%= x.author %></span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="review__body">
+        <span class="stars" style="--r:<%= x.rating %>" role="img" aria-label="<%= x.rating %> de 5 estrellas"></span>
+        <blockquote><%= x.body.length > 260 ? x.body.slice(0, 257) + '…' : x.body %></blockquote>
+        <% if (x.date_label) { %><figcaption><%= x.date_label %></figcaption><% } %>
+      </div>
+    </figure>
+    <% }) %>
+  </div>
+  <% if (rev.url) { %><p class="center"><a class="btn btn--ghost" href="<%= rev.url %>" target="_blank" rel="noopener">Ver todas las reseñas en Google</a></p><% } %>
+</section>
+<% } %>
+
+<% if (posts.length) { %>
+<section class="wrap sec">
+  <div class="sec__head"><h2 class="logo-type">Del blog</h2><a class="link" href="/blog">Ver todas las entradas</a></div>
+  <div class="posts"><% posts.forEach(post => { %><%- include('partials/postcard', { post }) %><% }) %></div>
+</section>
+<% } %>
+<%- include('partials/foot') %>

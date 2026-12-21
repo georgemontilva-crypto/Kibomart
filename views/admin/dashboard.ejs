@@ -1,0 +1,27 @@
+<%- include('partials/head', { title: 'Inicio' }) %>
+<h1>Hola 👋</h1>
+<div class="stats">
+  <a class="card stat" href="/admin/pedidos?estado=pendiente"><b><%= pendingOrders %></b><span>pedidos por verificar</span></a>
+  <div class="card stat"><b><%= fmt.usd(stats.month.t) %></b><span>vendido este mes (<%= stats.month.n %> pedidos)</span></div>
+  <a class="card stat" href="/admin/productos"><b><%= stats.products %></b><span>productos</span></a>
+  <a class="card stat" href="/admin/inventario?ver=sinconteo"><b><%= stats.tracked %> / <%= stats.variants %></b><span>opciones con conteo de inventario</span></a>
+</div>
+<% if (stats.tracked < stats.variants) { %>
+<p class="flash flash--warn">Hay <b><%= stats.variants - stats.tracked %></b> opciones sin cantidad cargada: se venden como «disponible» o «agotado» a mano. Escribe cuántas unidades tienes en <a href="/admin/inventario">Inventario</a> y la tienda las descontará sola con cada pedido.</p>
+<% } %>
+<div class="cols">
+  <section class="card">
+    <h2>Últimas unidades <span class="pill pill--pink"><%= lowStock.length %></span></h2>
+    <% if (!lowStock.length) { %><p class="muted">Nada por agotarse.</p><% } %>
+    <ul class="list"><% lowStock.forEach(v => { %><li><a href="/admin/productos/<%= v.product_id %>"><%= v.product_name %><%= v.name ? ' – ' + v.name : '' %></a><b class="pill pill--pink">queda<%= v.stock === 1 ? '' : 'n' %> <%= v.stock %></b></li><% }) %></ul>
+    <h2>Agotados <span class="pill"><%= soldOut.length %></span></h2>
+    <% if (!soldOut.length) { %><p class="muted">Ningún producto con conteo está en cero.</p><% } %>
+    <ul class="list"><% soldOut.forEach(v => { %><li><a href="/admin/productos/<%= v.product_id %>"><%= v.product_name %><%= v.name ? ' – ' + v.name : '' %></a><span class="muted">0</span></li><% }) %></ul>
+  </section>
+  <section class="card">
+    <h2>Pedidos recientes</h2>
+    <% if (!orders.length) { %><p class="muted">Aún no hay pedidos. Cuando alguien compre, aparecerá aquí.</p><% } %>
+    <ul class="list"><% orders.forEach(o => { %><li><a href="/admin/pedidos/<%= o.id %>">#<%= o.id %> · <%= o.first_name %> <%= o.last_name %></a><span><%= fmt.usd(o.total) %> <span class="status status--<%= o.status %>"><%= STATUS[o.status] %></span></span></li><% }) %></ul>
+  </section>
+</div>
+<%- include('partials/foot') %>

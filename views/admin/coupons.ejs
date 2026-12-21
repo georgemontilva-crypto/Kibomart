@@ -1,0 +1,17 @@
+<%- include('partials/head', { title: 'Cupones' }) %>
+<h1>Cupones</h1>
+<section class="card">
+  <% if (!coupons.length) { %><p class="muted">Aún no hay cupones.</p><% } %>
+  <ul class="list"><% coupons.forEach(c => { %><li><span><b><%= c.code %></b> · <%= c.kind === 'pct' ? c.amount + '%' : fmt.usd(c.amount) %> de descuento · usado <%= c.uses %><%= c.max_uses !== null ? ' de ' + c.max_uses : '' %> veces<%= c.expires ? ' · vence ' + c.expires : '' %>
+    <span class="status status--<%= c.active ? 'entregado' : 'cancelado' %>"><%= c.active ? 'Activo' : 'Pausado' %></span></span>
+    <form method="post" action="/admin/cupones" class="inline"><button class="linkbtn" name="toggle" value="<%= c.id %>"><%= c.active ? 'Pausar' : 'Activar' %></button><button class="linkbtn danger" name="delete" value="<%= c.id %>">Eliminar</button></form></li><% }) %></ul>
+  <h2>Crear cupón</h2>
+  <form method="post" action="/admin/cupones" class="form"><div class="row">
+    <label>Código <input name="code" required placeholder="KIBO10"></label>
+    <label>Tipo <select name="kind"><option value="pct">Porcentaje (%)</option><option value="fijo">Monto fijo ($)</option></select></label>
+    <label>Valor <input name="amount" type="number" step="0.01" min="0" required></label>
+    <label>Límite de usos (opcional) <input name="max_uses" type="number" min="1"></label>
+    <label>Vence (opcional) <input name="expires" type="date"></label></div>
+    <div class="actions"><button class="btn">Crear cupón</button></div></form>
+</section>
+<%- include('partials/foot') %>
