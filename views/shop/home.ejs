@@ -43,7 +43,7 @@
     <div class="win__bar"><span class="win__title">C:\kibomart\categorías</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
     <div class="desktop">
       <% cats.forEach(c => { %>
-      <a class="dicon" href="/catalogo?cat=<%= c.slug %>"><span class="dicon__folder" aria-hidden="true"><b><%= c.n %></b></span><span class="dicon__name"><%= c.name %></span></a>
+      <a class="dicon" href="/catalogo?cat=<%= c.slug %>"><span class="dicon__folder" aria-hidden="true"><% for (let i = 0; i < 4; i++) { %><% if (c.preview[i]) { %><img src="<%= fmt.thumb(c.preview[i], 160) %>" alt="" loading="lazy" width="80" height="80"><% } else { %><i></i><% } %><% } %><b><%= c.n %></b></span><span class="dicon__name"><%= c.name %></span></a>
       <% }) %>
     </div>
     <div class="explorer__foot"><span><%= cats.length %> carpetas</span><a href="/catalogo">Abrir todo el catálogo</a></div>

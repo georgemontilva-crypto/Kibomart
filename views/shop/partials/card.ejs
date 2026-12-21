@@ -1,7 +1,7 @@
 <a class="pcard<%= p.available ? '' : ' is-out' %>" href="/producto/<%= p.slug %>">
   <span class="win__bar"><span class="win__title"><%= p.cat_name || 'Kibomart' %></span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></span>
   <span class="pcard__img">
-    <img src="<%= fmt.img(p.image) %>" alt="" loading="lazy" width="400" height="400">
+    <img src="<%= fmt.thumb(p.image) %>" alt="" loading="lazy" width="400" height="400">
     <% if (!p.available) { %><span class="tag tag--out">Agotado</span>
     <% } else if (p.last_units === 1) { %><span class="tag tag--last">¡Última unidad!</span>
     <% } else if (p.last_units > 1) { %><span class="tag tag--last">Quedan <%= p.last_units %></span><% } %>

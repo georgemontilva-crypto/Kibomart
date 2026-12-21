@@ -5,7 +5,7 @@ const express = require('express');
 const compression = require('compression');
 const multer = require('multer');
 const { marked } = require('marked');
-const { db, settings, UPLOADS, PROOFS } = require('./src/db');
+const { db, settings, UPLOADS, PROOFS, DATA_DIR } = require('./src/db');
 const store = require('./src/store');
 
 const app = express();
@@ -20,6 +20,25 @@ app.use((req, res, next) => {
 });
 app.use(express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
 app.use('/media', express.static(UPLOADS, { maxAge: '30d', immutable: true }));
+
+// Miniaturas livianas (se generan una vez y quedan guardadas en disco)
+const sharp = require('sharp');
+const THUMBS = path.join(DATA_DIR, 'thumbs');
+fs.mkdirSync(THUMBS, { recursive: true });
+app.get('/thumb/:size/:file', async (req, res, next) => {
+  const size = Number(req.params.size), file = req.params.file;
+  if (![160, 480].includes(size) || !/^[\w.-]+\.(webp|png|jpe?g)$/i.test(file)) return next();
+  const out = path.join(THUMBS, `${size}-${file}.webp`);
+  try {
+    if (!fs.existsSync(out)) {
+      const src = path.join(UPLOADS, file);
+      if (!fs.existsSync(src)) return next();
+      await sharp(src).resize(size, size, { fit: 'cover' }).webp({ quality: 74 }).toFile(out + '.tmp');
+      fs.renameSync(out + '.tmp', out);
+    }
+    res.set('Cache-Control', 'public, max-age=2592000, immutable').type('image/webp').sendFile(out);
+  } catch (e) { next(); }
+});
 app.use(express.urlencoded({ extended: true, limit: '2mb', parameterLimit: 20000 }));
 app.use(express.json({ limit: '200kb' }));
 
@@ -34,6 +53,7 @@ const fmt = {
   usd: (c) => '$' + (c / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }),
   bs: (c, r) => ((c / 100) * (r ?? store.rate())).toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Bs',
   img: (f) => (f ? '/media/' + f : '/img/sin-foto.svg'),
+  thumb: (f, size = 480) => (f ? `/thumb/${size}/${f}` : '/img/sin-foto.svg'),
   date: (s) => new Date(String(s).replace(' ', 'T') + (String(s).includes('Z') ? '' : 'Z'))
     .toLocaleDateString('es-VE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Caracas' }),
   lines: (s) => String(s || '').split('\n').map(x => x.trim()).filter(Boolean),
@@ -57,7 +77,9 @@ app.get('/', async (req, res, next) => {
     const all = store.listProducts({ onlyAvailable: true, order: 'nuevo' });
     res.render('shop/home', {
       banners: db.prepare('SELECT * FROM banners WHERE active=1 ORDER BY position, id').all(),
-      cats: store.categoriesWithCounts().filter(c => c.n).sort((a, b) => b.n - a.n),
+      cats: store.categoriesWithCounts().filter(c => c.n).sort((a, b) => b.n - a.n).map(c => ({
+        ...c, preview: store.listProducts({ cat: c.slug }).filter(p => p.image).slice(0, 4).map(p => p.image),
+      })),
       nuevos: all.slice(0, 10),
       ultimas: all.filter(p => p.last_units).slice(0, 8),
       destacados: store.listProducts({ onlyAvailable: true }).filter(p => p.featured).slice(0, 8),

@@ -135,9 +135,11 @@ input[type=checkbox], input[type=radio] { width: 1.1rem; height: 1.1rem; accent-
 .desktop { display: grid; grid-template-columns: repeat(6, 1fr); gap: .4rem; padding: 1.1rem 1rem .6rem; }
 .dicon { display: grid; align-content: start; justify-items: center; gap: .55rem; padding: .9rem .4rem .6rem; border-radius: 10px; border: 2px dashed transparent; text-decoration: none; color: var(--text); text-align: center; }
 .dicon:hover, .dicon:focus-visible { border-color: var(--cyan); background: rgba(59, 108, 212, .22); }
-.dicon__folder { width: 72px; height: 50px; border-radius: 4px 9px 9px 9px; border: 2px solid var(--blue); background: linear-gradient(180deg, var(--cyan) 0 45%, var(--pink) 100%); position: relative; margin-top: 11px; box-shadow: 3px 3px 0 var(--blue-deep); transition: transform .15s; display: grid; place-items: center; }
-.dicon__folder::before { content: ''; position: absolute; left: -2px; top: -12px; width: 32px; height: 12px; border: 2px solid var(--blue); border-bottom: 0; border-radius: 6px 6px 0 0; background: var(--cyan); }
-.dicon__folder b { font: 700 1.05rem/1 var(--pixel); color: var(--ink); }
+.dicon__folder { width: 118px; height: 96px; border-radius: 5px 11px 11px 11px; border: 2px solid var(--blue); background: linear-gradient(180deg, var(--cyan) 0 40%, var(--pink) 100%); position: relative; margin-top: 14px; box-shadow: 4px 4px 0 var(--blue-deep); transition: transform .15s;
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 4px; padding: 6px; }
+.dicon__folder::before { content: ''; position: absolute; left: -2px; top: -14px; width: 46px; height: 14px; border: 2px solid var(--blue); border-bottom: 0; border-radius: 7px 7px 0 0; background: var(--cyan); }
+.dicon__folder img, .dicon__folder i { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 5px; border: 1.5px solid var(--blue-deep); background: rgba(255, 255, 255, .45); }
+.dicon__folder b { position: absolute; top: -12px; right: -10px; min-width: 26px; padding: 2px 6px; border-radius: 10px; background: var(--ink); border: 2px solid var(--pink); color: var(--pink); font: 700 .78rem/1.2 var(--pixel); }
 .dicon:hover .dicon__folder { transform: translateY(-4px) rotate(-3deg); }
 .dicon__name { font: 500 .9rem/1.25 var(--pixel); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; height: 2.5em; }
 .explorer__foot { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem .9rem; border-top: 2px solid var(--blue-deep); font: 500 .8rem var(--pixel); color: var(--muted); background: rgba(5, 6, 15, .35); }
@@ -272,10 +274,10 @@ label { display: grid; gap: .3rem; font-weight: 700; font-size: .92rem; }
   .pdp, .co { grid-template-columns: 1fr; gap: 1.5rem; } .co__side { position: static; }
   .foot__in { grid-template-columns: 1fr 1fr; }
   /* En pantallas chicas las carpetas se deslizan de lado, en dos filas */
-  .desktop { grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: 104px; gap: .2rem; overflow-x: auto; scroll-snap-type: x proximity; padding: .8rem .6rem .4rem; scrollbar-width: none;
+  .desktop { grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: 124px; gap: .2rem; overflow-x: auto; scroll-snap-type: x proximity; padding: .8rem .6rem .4rem; scrollbar-width: none;
     mask-image: linear-gradient(90deg, #000 86%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent); }
   .desktop::-webkit-scrollbar { display: none; }
-  .dicon { scroll-snap-align: start; padding: .6rem .2rem .4rem; } .dicon__folder { width: 60px; height: 42px; } .dicon__name { font-size: .82rem; -webkit-line-clamp: 3; height: 3.75em; }
+  .dicon { scroll-snap-align: start; padding: .6rem .2rem .4rem; } .dicon__folder { width: 96px; height: 80px; padding: 5px; gap: 3px; } .dicon__name { font-size: .82rem; -webkit-line-clamp: 3; height: 3.75em; }
 }
 @media (max-width: 560px) {
   .chips { flex-wrap: nowrap; overflow-x: auto; }
