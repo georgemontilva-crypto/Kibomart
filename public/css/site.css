@@ -296,7 +296,7 @@ html.kb-intro .intro.is-go { animation: intro-out .55s cubic-bezier(.7, 0, .3, 1
 .intro__in img { width: 100%; filter: drop-shadow(0 0 40px rgba(127, 239, 240, .25)); }
 .intro__bar { width: min(280px, 70%); height: 18px; border: 2px solid var(--blue); border-radius: 6px; padding: 2px; background: var(--navy); }
 .intro__bar i { display: block; height: 100%; width: 0; border-radius: 3px; background: linear-gradient(90deg, var(--cyan), var(--pink)); }
-.intro.is-go .intro__bar i { animation: intro-load 2.5s steps(14) .2s both; }
+.intro.is-go .intro__bar i { animation: intro-load 2.6s cubic-bezier(.3, 0, .2, 1) .2s both; }
 @keyframes intro-pop { 0% { transform: scale(.2) rotate(-14deg); opacity: 0; } 60% { opacity: 1; } 100% { transform: none; } }
 @keyframes intro-load { from { width: 0; } to { width: 100%; } }
 @keyframes intro-fade { from { opacity: 0; } }
