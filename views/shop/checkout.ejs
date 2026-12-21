@@ -47,7 +47,7 @@
             <legend>Método de pago</legend>
             <% methods.forEach((m, i) => { %>
             <label class="pay__opt"><input type="radio" name="payment_id" value="<%= m.id %>" data-min="<%= m.min_total %>" data-holder="<%= m.ask_holder %>" <%= i === 0 ? 'checked' : '' %>>
-              <span><b><%= m.name %></b><% if (m.discount_pct) { %> <em>Ahorra <%= m.discount_pct %>%</em><% } %><% if (m.fee_pct) { %> <em class="fee">+<%= m.fee_pct %>% comisión</em><% } %><% if (m.note) { %> <small><%= m.note %></small><% } %></span></label>
+              <span><b><%= m.name %></b><% if (m.discount_pct) { %> <em>Ahorra <%= m.discount_pct %>%</em><% } %><% if (m.fee_pct) { %> <em class="fee">+<%= String(m.fee_pct).replace('.', ',') %> % comisión</em><% } else if (m.note) { %> <small><%= m.note %></small><% } %><% if (m.fee_pct && m.note && !/comisi/i.test(m.note)) { %> <small><%= m.note %></small><% } %></span></label>
             <div class="pay__info" data-pay-info="<%= m.id %>" hidden><% if (m.instructions) { %><% m.instructions.split('\n').forEach(l => { %><%= l %><br><% }) %><% } else { %>Te enviaremos los datos de pago por WhatsApp al confirmar tu pedido.<% } %></div>
             <% }) %>
           </fieldset>

@@ -178,5 +178,10 @@ if (!settings.get('zelle_added')) {
   db.prepare("UPDATE payment_methods SET note='Se suma la comisión' WHERE name='PayPal' AND note='Paga sin comisión'").run();
   settings.set('zelle_added', '1');
 }
+// Comisión de PayPal: 5,4 % sobre el total (solo se aplica una vez; después manda lo que se ponga en el panel).
+if (!settings.get('paypal_fee_set')) {
+  db.prepare("UPDATE payment_methods SET fee_pct=5.4, note='Se suma 5,4 % de comisión' WHERE name='PayPal' AND fee_pct=0").run();
+  settings.set('paypal_fee_set', '1');
+}
 
 module.exports = { db, settings, slugify, uniqueSlug, DATA_DIR, UPLOADS, PROOFS, ROOT };
