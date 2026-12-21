@@ -57,7 +57,7 @@ app.get('/', async (req, res, next) => {
     const all = store.listProducts({ onlyAvailable: true, order: 'nuevo' });
     res.render('shop/home', {
       banners: db.prepare('SELECT * FROM banners WHERE active=1 ORDER BY position, id').all(),
-      cats: store.categoriesWithCounts().filter(c => c.n),
+      cats: store.categoriesWithCounts().filter(c => c.n).sort((a, b) => b.n - a.n),
       nuevos: all.slice(0, 10),
       ultimas: all.filter(p => p.last_units).slice(0, 8),
       destacados: store.listProducts({ onlyAvailable: true }).filter(p => p.featured).slice(0, 8),
