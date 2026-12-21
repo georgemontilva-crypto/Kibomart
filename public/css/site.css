@@ -228,7 +228,7 @@ label { display: grid; gap: .3rem; font-weight: 700; font-size: .92rem; }
 .pay { border: 0; padding: 0; margin: 0; display: grid; gap: .45rem; } .pay legend { font-weight: 800; padding: 0; margin-bottom: .3rem; }
 .pay__opt { display: flex; align-items: center; gap: .6rem; grid-template-columns: none; padding: .5rem .7rem; border: 2px solid #c5d5ee; border-radius: 9px; cursor: pointer; font-weight: 500; }
 .pay__opt:has(:checked) { border-color: var(--blue); background: #dff3fb; }
-.pay__opt em { font-style: normal; background: var(--pink); border-radius: 6px; padding: .05rem .4rem; font: 700 .76rem var(--pixel); } .pay__opt small { color: #4a5a8f; }
+.pay__opt em { font-style: normal; background: var(--pink); border-radius: 6px; padding: .05rem .4rem; font: 700 .76rem var(--pixel); } .pay__opt small { color: #4a5a8f; } .pay__opt em.fee { background: #f4d06f; } .pay__opt:has(:disabled) { opacity: .5; cursor: not-allowed; }
 .pay__info { background: #fff; border: 2px dashed var(--blue); border-radius: 9px; padding: .7rem .8rem; font-size: .9rem; }
 .error { background: #ffe1e6; color: #8d1030; border: 2px solid #d6446a; border-radius: 9px; padding: .6rem .8rem; font-weight: 700; } .error a { color: inherit; }
 .lead { font-size: 1.15rem; } .big { font: 400 1.5rem var(--display); color: var(--cyan); display: inline-block; }

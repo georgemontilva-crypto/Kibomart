@@ -112,7 +112,8 @@ function totals(lines, coupon, method) {
   if (coupon) couponDiscount = coupon.kind === 'pct' ? Math.round(subtotal * coupon.amount / 100) : Math.min(subtotal, coupon.amount);
   const base = subtotal - couponDiscount;
   const paymentDiscount = method && method.discount_pct > 0 ? Math.round(base * method.discount_pct / 100) : 0;
-  return { subtotal, couponDiscount, paymentDiscount, total: base - paymentDiscount };
+  const paymentFee = method && method.fee_pct > 0 ? Math.round((base - paymentDiscount) * method.fee_pct / 100) : 0;
+  return { subtotal, couponDiscount, paymentDiscount, paymentFee, base, total: base - paymentDiscount + paymentFee };
 }
 
 class OrderError extends Error {}
@@ -129,13 +130,15 @@ const createOrder = db.transaction((data, items, proofFile) => {
   if (!method) throw new OrderError('Elige un método de pago.');
   const coupon = findCoupon(data.coupon);
   const t = totals(lines, coupon, method);
+  if (method.min_total && t.base < method.min_total) throw new OrderError(`${method.name} solo está disponible para pedidos desde $${(method.min_total / 100).toFixed(2)}. Elige otro método de pago.`);
+  if (method.ask_holder && !data.payer_name) throw new OrderError(`Indica el nombre del titular de la cuenta desde la que pagas por ${method.name}.`);
   const token = crypto.randomBytes(9).toString('base64url');
   const id = db.prepare(`INSERT INTO orders(token,first_name,last_name,email,phone,cedula,ship_first,ship_last,state,ship_method,
-      agency,agency_address,notes,payment_name,payment_ref,proof,subtotal,coupon_code,coupon_discount,payment_discount,total,rate)
-    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).run(
+      agency,agency_address,notes,payment_name,payment_ref,proof,subtotal,coupon_code,coupon_discount,payment_discount,total,rate,payment_fee,payer_name)
+    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).run(
     token, data.first_name, data.last_name, data.email, data.phone, data.cedula, data.ship_first, data.ship_last, data.state,
     data.ship_method, data.agency, data.agency_address, data.notes, method.name, data.payment_ref, proofFile || '',
-    t.subtotal, coupon ? coupon.code : '', t.couponDiscount, t.paymentDiscount, t.total, rate()).lastInsertRowid;
+    t.subtotal, coupon ? coupon.code : '', t.couponDiscount, t.paymentDiscount, t.total, rate(), t.paymentFee, data.payer_name || '').lastInsertRowid;
   const insItem = db.prepare('INSERT INTO order_items(order_id,product_id,variant_id,name,variant_name,price,qty) VALUES(?,?,?,?,?,?,?)');
   const dec = db.prepare('UPDATE variants SET stock = stock - ? WHERE id = ? AND stock IS NOT NULL AND stock >= ?');
   for (const l of lines) {

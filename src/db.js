@@ -77,6 +77,14 @@ CREATE INDEX IF NOT EXISTS idx_variants_product ON variants(product_id);
 CREATE INDEX IF NOT EXISTS idx_images_product ON product_images(product_id);
 `);
 
+// Columnas agregadas después del primer arranque
+const addColumn = (table, col, def) => { if (!db.prepare(`PRAGMA table_info(${table})`).all().some(c => c.name === col)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`); };
+addColumn('payment_methods', 'fee_pct', 'REAL DEFAULT 0');       // recargo (comisión) que se suma al total
+addColumn('payment_methods', 'min_total', 'INTEGER DEFAULT 0');  // monto mínimo del pedido, en centavos
+addColumn('payment_methods', 'ask_holder', 'INTEGER DEFAULT 0'); // pedir el titular de la cuenta que paga
+addColumn('orders', 'payment_fee', 'INTEGER DEFAULT 0');
+addColumn('orders', 'payer_name', "TEXT DEFAULT ''");
+
 const getS = db.prepare('SELECT value FROM settings WHERE key=?');
 const setS = db.prepare('INSERT INTO settings(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value');
 const settings = {
@@ -162,5 +170,13 @@ for (const [k, v] of Object.entries({
   google_write_review_url: 'https://g.page/r/CVqtYj4-oHYbEBM/review',
   google_reviews_url: 'https://g.page/r/CVqtYj4-oHYbEBM',
 })) if (!settings.get(k)) settings.set(k, v);
+// Zelle: solo para pedidos desde $10 y pidiendo el titular de quien transfiere. Los datos de la cuenta se cargan en el panel.
+if (!settings.get('zelle_added')) {
+  if (!db.prepare("SELECT 1 FROM payment_methods WHERE name LIKE 'Zelle%'").get()) {
+    db.prepare("INSERT INTO payment_methods(name,note,min_total,ask_holder,position) VALUES('Zelle','Solo pagos desde $10',1000,1,(SELECT COALESCE(MAX(position),0)+1 FROM payment_methods))").run();
+  }
+  db.prepare("UPDATE payment_methods SET note='Se suma la comisión' WHERE name='PayPal' AND note='Paga sin comisión'").run();
+  settings.set('zelle_added', '1');
+}
 
 module.exports = { db, settings, slugify, uniqueSlug, DATA_DIR, UPLOADS, PROOFS, ROOT };

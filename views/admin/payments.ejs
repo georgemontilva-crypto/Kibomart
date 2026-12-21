@@ -1,14 +1,17 @@
 <%- include('partials/head', { title: 'Pagos' }) %>
 <h1>Métodos de pago</h1>
-<p class="muted">Las instrucciones (banco, teléfono, correo) solo se muestran en el checkout y en la página del pedido. Si un método tiene descuento, se aplica solo al elegirlo.</p>
-<% [...methods, { id: 'nuevo', name: '', note: '', instructions: '', discount_pct: 0, in_bs: 0, active: 1, position: methods.length }].forEach(m => { %>
+<p class="muted">Las instrucciones (banco, teléfono, correo) solo se muestran en el checkout y en la página del pedido. El descuento o la comisión de cada método se calculan solos al elegirlo; con «Pedido mínimo» el método solo se puede elegir desde ese monto.</p>
+<% [...methods, { id: 'nuevo', name: '', note: '', instructions: '', discount_pct: 0, fee_pct: 0, min_total: 0, ask_holder: 0, in_bs: 0, active: 1, position: methods.length }].forEach(m => { %>
 <form method="post" action="/admin/pagos/<%= m.id %>" class="card form">
   <h2><%= m.id === 'nuevo' ? 'Agregar método de pago' : m.name %></h2>
   <div class="row"><label>Nombre <input name="name" value="<%= m.name %>" required></label><label>Nota corta <input name="note" value="<%= m.note %>" placeholder="Ej.: A tasa BCV"></label>
     <label>Descuento (%) <input class="num" name="discount_pct" type="number" min="0" max="100" step="0.5" value="<%= m.discount_pct %>"></label>
+    <label>Comisión que se suma (%) <input class="num" name="fee_pct" type="number" min="0" max="100" step="0.1" value="<%= m.fee_pct %>"></label>
+    <label>Pedido mínimo ($) <input class="num" name="min_total" type="number" min="0" step="0.01" value="<%= (m.min_total / 100).toFixed(2) %>"></label>
     <label>Orden <input class="num" name="position" type="number" value="<%= m.position %>"></label></div>
   <label>Instrucciones de pago <textarea name="instructions" rows="3" placeholder="Banco, cédula, teléfono o correo al que deben pagar"><%= m.instructions %></textarea></label>
   <div class="actions"><label class="check"><input type="checkbox" name="in_bs" <%= m.in_bs ? 'checked' : '' %>> Se paga en bolívares (muestra el total en Bs)</label>
+    <label class="check"><input type="checkbox" name="ask_holder" <%= m.ask_holder ? 'checked' : '' %>> Pedir el titular de la cuenta que paga</label>
     <label class="check"><input type="checkbox" name="active" <%= m.active ? 'checked' : '' %>> Activo</label>
     <button class="btn"><%= m.id === 'nuevo' ? 'Agregar método' : 'Guardar método' %></button>
     <% if (m.id !== 'nuevo') { %><button class="linkbtn danger" name="delete" value="1" data-confirm-btn="¿Eliminar este método de pago?">Eliminar</button><% } %></div>

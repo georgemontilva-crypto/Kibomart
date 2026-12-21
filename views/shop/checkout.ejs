@@ -46,13 +46,14 @@
           <fieldset class="pay">
             <legend>Método de pago</legend>
             <% methods.forEach((m, i) => { %>
-            <label class="pay__opt"><input type="radio" name="payment_id" value="<%= m.id %>" <%= i === 0 ? 'checked' : '' %>>
-              <span><b><%= m.name %></b><% if (m.discount_pct) { %> <em>Ahorra <%= m.discount_pct %>%</em><% } %><% if (m.note) { %> <small><%= m.note %></small><% } %></span></label>
+            <label class="pay__opt"><input type="radio" name="payment_id" value="<%= m.id %>" data-min="<%= m.min_total %>" data-holder="<%= m.ask_holder %>" <%= i === 0 ? 'checked' : '' %>>
+              <span><b><%= m.name %></b><% if (m.discount_pct) { %> <em>Ahorra <%= m.discount_pct %>%</em><% } %><% if (m.fee_pct) { %> <em class="fee">+<%= m.fee_pct %>% comisión</em><% } %><% if (m.note) { %> <small><%= m.note %></small><% } %></span></label>
             <div class="pay__info" data-pay-info="<%= m.id %>" hidden><% if (m.instructions) { %><% m.instructions.split('\n').forEach(l => { %><%= l %><br><% }) %><% } else { %>Te enviaremos los datos de pago por WhatsApp al confirmar tu pedido.<% } %></div>
             <% }) %>
           </fieldset>
           <label class="proof">Comprobante de pago (imagen o PDF, opcional)
             <input type="file" name="proof" accept="image/*,application/pdf"></label>
+          <label data-holder-field hidden>Titular de la cuenta desde la que pagas <input name="payer_name" autocomplete="off" disabled></label>
           <label>Número de referencia (opcional) <input name="payment_ref" autocomplete="off"></label>
           <p class="error" data-error role="alert" hidden></p>
           <button class="btn btn--big btn--block" type="submit" data-submit>Realizar el pedido</button>

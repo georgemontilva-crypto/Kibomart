@@ -24,6 +24,7 @@
         <tr class="sum__line"><td>Subtotal</td><td><%= fmt.usd(o.subtotal) %></td></tr>
         <% if (o.coupon_discount) { %><tr><td>Cupón <%= o.coupon_code %></td><td>−<%= fmt.usd(o.coupon_discount) %></td></tr><% } %>
         <% if (o.payment_discount) { %><tr><td>Descuento por <%= o.payment_name %></td><td>−<%= fmt.usd(o.payment_discount) %></td></tr><% } %>
+        <% if (o.payment_fee) { %><tr><td>Comisión de <%= o.payment_name %></td><td>+<%= fmt.usd(o.payment_fee) %></td></tr><% } %>
         <tr><td>Envío</td><td><%= o.ship_method %><% if (o.agency && /env/i.test(o.ship_method)) { %> · <%= o.agency %><% } %></td></tr>
         <tr class="sum__total"><td>Total</td><td><%= fmt.usd(o.total) %></td></tr>
         <% if (o.rate) { %><tr><td>Total (Bs) a tasa <%= fmt.bs(100, o.rate) %></td><td><%= fmt.bs(o.total, o.rate) %></td></tr><% } %>

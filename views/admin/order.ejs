@@ -8,11 +8,12 @@
       <tr><td></td><td>Subtotal</td><td><%= fmt.usd(o.subtotal) %></td></tr>
       <% if (o.coupon_discount) { %><tr><td></td><td>Cupón <%= o.coupon_code %></td><td>−<%= fmt.usd(o.coupon_discount) %></td></tr><% } %>
       <% if (o.payment_discount) { %><tr><td></td><td>Descuento por método de pago</td><td>−<%= fmt.usd(o.payment_discount) %></td></tr><% } %>
+      <% if (o.payment_fee) { %><tr><td></td><td>Comisión del método de pago</td><td>+<%= fmt.usd(o.payment_fee) %></td></tr><% } %>
       <tr><td></td><td><b>Total</b></td><td><b><%= fmt.usd(o.total) %></b></td></tr>
       <% if (o.rate) { %><tr><td></td><td>En Bs (tasa <%= fmt.bs(100, o.rate) %>)</td><td><%= fmt.bs(o.total, o.rate) %></td></tr><% } %>
     </tbody></table>
     <h2>Pago</h2>
-    <p><b><%= o.payment_name %></b><% if (o.payment_ref) { %> · Ref. <%= o.payment_ref %><% } %></p>
+    <p><b><%= o.payment_name %></b><% if (o.payment_ref) { %> · Ref. <%= o.payment_ref %><% } %><% if (o.payer_name) { %><br>Titular que paga: <b><%= o.payer_name %></b><% } %></p>
     <% if (o.proof) { %><p><a class="btn btn--sec" href="/admin/pedidos/<%= o.id %>/comprobante" target="_blank" rel="noopener">Ver comprobante</a></p><% } else { %><p class="muted">El cliente no adjuntó comprobante en la web.</p><% } %>
   </section>
   <section class="card">

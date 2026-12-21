@@ -154,7 +154,7 @@ app.post('/api/pedido', (req, res) => {
       first_name: clean('first_name'), last_name: clean('last_name'), email: clean('email'), phone: clean('phone', 30),
       cedula: clean('cedula', 20), ship_first: clean('ship_first') || clean('first_name'), ship_last: clean('ship_last') || clean('last_name'),
       state: clean('state', 40), ship_method: clean('ship_method'), agency: clean('agency', 40), agency_address: clean('agency_address', 300),
-      notes: clean('notes', 500), payment_ref: clean('payment_ref', 80), payment_id: parseInt(b.payment_id, 10) || 0, coupon: clean('coupon', 40),
+      notes: clean('notes', 500), payment_ref: clean('payment_ref', 80), payer_name: clean('payer_name', 80), payment_id: parseInt(b.payment_id, 10) || 0, coupon: clean('coupon', 40),
     };
     const missing = [['first_name', 'tu nombre'], ['last_name', 'tu apellido'], ['email', 'tu email'], ['phone', 'tu teléfono'],
       ['ship_method', 'el método de envío']].find(([k]) => !data[k]);

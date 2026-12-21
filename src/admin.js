@@ -300,9 +300,10 @@ module.exports = ({ fmt, STATUS, notify, reqBase }) => {
     const b = req.body, id = req.params.id;
     if (b.delete) { db.prepare('DELETE FROM payment_methods WHERE id=?').run(id); return res.redirect('/admin/pagos'); }
     const vals = [String(b.name || '').trim() || 'Método de pago', String(b.note || '').trim(), String(b.instructions || '').trim(),
-      Math.min(100, Math.max(0, parseFloat(b.discount_pct) || 0)), b.in_bs ? 1 : 0, b.active ? 1 : 0, parseInt(b.position, 10) || 0];
-    if (id === 'nuevo') db.prepare('INSERT INTO payment_methods(name,note,instructions,discount_pct,in_bs,active,position) VALUES(?,?,?,?,?,?,?)').run(...vals);
-    else db.prepare('UPDATE payment_methods SET name=?,note=?,instructions=?,discount_pct=?,in_bs=?,active=?,position=? WHERE id=?').run(...vals, id);
+      Math.min(100, Math.max(0, parseFloat(b.discount_pct) || 0)), b.in_bs ? 1 : 0, b.active ? 1 : 0, parseInt(b.position, 10) || 0,
+      Math.min(100, Math.max(0, parseFloat(String(b.fee_pct || '').replace(',', '.')) || 0)), cents(b.min_total || 0), b.ask_holder ? 1 : 0];
+    if (id === 'nuevo') db.prepare('INSERT INTO payment_methods(name,note,instructions,discount_pct,in_bs,active,position,fee_pct,min_total,ask_holder) VALUES(?,?,?,?,?,?,?,?,?,?)').run(...vals);
+    else db.prepare('UPDATE payment_methods SET name=?,note=?,instructions=?,discount_pct=?,in_bs=?,active=?,position=?,fee_pct=?,min_total=?,ask_holder=? WHERE id=?').run(...vals, id);
     res.redirect('/admin/pagos?ok=' + encodeURIComponent('Método de pago guardado.'));
   });
 

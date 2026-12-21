@@ -214,9 +214,15 @@
     const refresh = async () => {
       const items = cart.get();
       if (!items.length) { location.href = '/carrito'; return; }
-      const pay = $('input[name=payment_id]:checked', co);
+      let pay = $('input[name=payment_id]:checked', co);
+      let d = await api('/api/carrito', { items, coupon, payment_id: pay?.value });
+      // Métodos con pedido mínimo (p. ej. Zelle desde $10): se bloquean si el pedido no llega.
+      const radios = $$('input[name=payment_id]', co);
+      radios.forEach(r => { r.disabled = +r.dataset.min > d.base; });
+      if (pay && pay.disabled) { pay = radios.find(r => !r.disabled); if (pay) { pay.checked = true; d = await api('/api/carrito', { items, coupon, payment_id: pay.value }); } }
       $$('[data-pay-info]', co).forEach(el => { el.hidden = !pay || el.dataset.payInfo !== pay.value; });
-      const d = await api('/api/carrito', { items, coupon, payment_id: pay?.value });
+      const holder = $('[data-holder-field]', co), needs = !!pay && pay.dataset.holder === '1';
+      holder.hidden = !needs; $('input', holder).disabled = !needs; $('input', holder).required = needs;
       const lines = d.lines.filter(l => l.available);
       const msg = $('[data-coupon-msg]');
       msg.textContent = d.coupon ? `Cupón ${d.coupon.code} aplicado.` : (d.couponInvalid ? 'Ese cupón no existe o ya venció.' : '');
@@ -226,6 +232,7 @@
         row('Subtotal', usd(d.subtotal), 'sum__line'),
         d.couponDiscount ? row('Cupón ' + d.coupon.code, '−' + usd(d.couponDiscount)) : null,
         d.paymentDiscount ? row('Descuento por método de pago', '−' + usd(d.paymentDiscount)) : null,
+        d.paymentFee ? row('Comisión del método de pago', '+' + usd(d.paymentFee)) : null,
         row('Envío', $('[data-ship-method]').value),
         d.rate ? row('Tasa del dólar', bs(100, d.rate)) : null,
         row('Total', usd(d.total), 'sum__total'),
