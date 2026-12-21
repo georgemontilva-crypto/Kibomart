@@ -194,6 +194,18 @@
   }
   document.addEventListener('kb:added', () => openDrawer());
 
+  // ---------- Suscripción a novedades ----------
+  const news = $('[data-news]');
+  if (news) news.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const msg = $('[data-news-msg]', news), input = $('input', news), btn = $('button', news);
+    if (!/^\S+@\S+\.\S+$/.test(input.value.trim())) { msg.textContent = 'Escribe un email válido.'; input.focus(); return; }
+    btn.disabled = true;
+    try { const d = await api('/api/suscribir', { email: input.value.trim() }); msg.textContent = d.ok ? '¡Listo! Te avisaremos de lo nuevo.' : (d.error || 'No pudimos suscribirte.'); if (d.ok) input.value = ''; }
+    catch { msg.textContent = 'Se cayó la conexión. Intenta de nuevo.'; }
+    btn.disabled = false;
+  });
+
   // ---------- Checkout ----------
   const co = $('[data-checkout]');
   if (co) {

@@ -167,28 +167,39 @@ const unrestock = db.transaction((orderId) => {
 });
 
 // ---------- Reseñas de Google ----------
+// El enlace corto de Google (g.page/r/XXXX) lleva dentro el identificador (CID) de la ficha.
+function cidFromLink(url) {
+  const m = /\/r\/([\w-]+)/.exec(String(url || ''));
+  if (!m) return '';
+  try { const b = Buffer.from(m[1], 'base64url'); return b.length >= 9 && b[0] === 0x09 ? b.readBigUInt64LE(1).toString() : ''; } catch { return ''; }
+}
 async function googleReviews() {
-  const placeId = settings.get('google_place_id'), key = process.env.GOOGLE_PLACES_API_KEY || settings.get('google_api_key');
+  const key = process.env.GOOGLE_PLACES_API_KEY || settings.get('google_api_key');
+  const placeId = settings.get('google_place_id'), cid = cidFromLink(settings.get('google_write_review_url') || settings.get('google_reviews_url'));
+  const ref = placeId || (cid ? 'cid:' + cid : '');
   let cache = null;
   try { cache = JSON.parse(settings.get('google_cache') || 'null'); } catch { /* cache vacío */ }
-  if (!placeId || !key) return null;
-  if (cache && cache.placeId === placeId && Date.now() - cache.at < 12 * 3600e3) return cache;
+  if (!key || !ref) return null;
+  if (cache && cache.ref === ref && Date.now() - cache.at < 12 * 3600e3) return cache;
   try {
-    const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(placeId)}?languageCode=es`, {
-      headers: { 'X-Goog-Api-Key': key, 'X-Goog-FieldMask': 'rating,userRatingCount,googleMapsUri,reviews' },
-      signal: AbortSignal.timeout(8000),
-    });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const j = await r.json();
-    cache = {
-      at: Date.now(), placeId, rating: j.rating, count: j.userRatingCount, url: j.googleMapsUri,
-      reviews: (j.reviews || []).map(x => ({
-        author: x.authorAttribution?.displayName || 'Cliente', photo: x.authorAttribution?.photoUri || '',
-        rating: x.rating, body: x.text?.text || x.originalText?.text || '', date_label: x.relativePublishTimeDescription || '',
-      })).filter(x => x.body),
-    };
+    let fresh;
+    if (placeId) {
+      const r = await fetch(`https://places.googleapis.com/v1/places/${encodeURIComponent(placeId)}?languageCode=es`, {
+        headers: { 'X-Goog-Api-Key': key, 'X-Goog-FieldMask': 'rating,userRatingCount,googleMapsUri,reviews' }, signal: AbortSignal.timeout(8000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      fresh = { rating: j.rating, count: j.userRatingCount, url: j.googleMapsUri, reviews: (j.reviews || []).map(x => ({
+        author: x.authorAttribution?.displayName || 'Cliente', rating: x.rating, body: x.text?.text || x.originalText?.text || '', date_label: x.relativePublishTimeDescription || '' })) };
+    } else {
+      const r = await fetch(`https://maps.googleapis.com/maps/api/place/details/json?cid=${cid}&language=es&fields=rating,user_ratings_total,url,reviews&key=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(8000) });
+      const j = await r.json();
+      if (j.status !== 'OK') throw new Error(j.status + ' ' + (j.error_message || ''));
+      fresh = { rating: j.result.rating, count: j.result.user_ratings_total, url: j.result.url, reviews: (j.result.reviews || []).map(x => ({
+        author: x.author_name || 'Cliente', rating: x.rating, body: x.text || '', date_label: x.relative_time_description || '' })) };
+    }
+    cache = { at: Date.now(), ref, ...fresh, reviews: fresh.reviews.filter(x => x.body && x.rating >= 4) };
     settings.set('google_cache', JSON.stringify(cache));
-  } catch (e) { console.warn('[reseñas] Google no respondió:', e.message); }
+  } catch (e) { console.warn('[reseñas] Google no respondió:', e.message); settings.set('google_error', String(e.message).slice(0, 160)); }
   return cache;
 }
 
@@ -199,6 +210,7 @@ async function reviewsForHome() {
     reviews: [...manual, ...(g ? g.reviews : [])],
     rating: g?.rating || null, count: g?.count || null,
     url: settings.get('google_reviews_url') || g?.url || '',
+    writeUrl: settings.get('google_write_review_url'),
   };
 }
 

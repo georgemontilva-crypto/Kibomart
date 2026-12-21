@@ -8,7 +8,7 @@ const sharp = require('sharp');
 const { db, settings, uniqueSlug, UPLOADS, PROOFS } = require('./db');
 const store = require('./store');
 
-module.exports = ({ fmt, STATUS }) => {
+module.exports = ({ fmt, STATUS, notify, reqBase }) => {
   const r = express.Router();
 
   // ---------- Acceso ----------
@@ -86,6 +86,8 @@ module.exports = ({ fmt, STATUS }) => {
       soldOut: db.prepare(`SELECT v.*, p.name AS product_name FROM variants v JOIN products p ON p.id=v.product_id
         WHERE v.stock = 0 ORDER BY p.name LIMIT 30`).all(),
       orders: db.prepare('SELECT * FROM orders ORDER BY id DESC LIMIT 8').all(),
+      N: notify.status(),
+      failed: db.prepare("SELECT * FROM events WHERE kind LIKE '%fallido' AND created_at > datetime('now','-2 day') ORDER BY id DESC LIMIT 6").all(),
       stats: {
         products: db.prepare('SELECT COUNT(*) n FROM products').get().n,
         tracked: db.prepare('SELECT COUNT(*) n FROM variants WHERE stock IS NOT NULL').get().n,
@@ -195,13 +197,16 @@ module.exports = ({ fmt, STATUS }) => {
   r.get('/pedidos/:id', (req, res, next) => {
     const o = db.prepare('SELECT * FROM orders WHERE id=?').get(req.params.id);
     if (!o) return next();
-    res.render('admin/order', { o, items: db.prepare('SELECT * FROM order_items WHERE order_id=?').all(o.id) });
+    res.render('admin/order', { o, items: db.prepare('SELECT * FROM order_items WHERE order_id=?').all(o.id), N: notify.status() });
   });
   r.post('/pedidos/:id/estado', (req, res) => {
     const st = req.body.status;
-    if (STATUS[st]) {
+    const before = db.prepare('SELECT status FROM orders WHERE id=?').get(req.params.id);
+    if (STATUS[st] && before && before.status !== st) {
       db.prepare('UPDATE orders SET status=? WHERE id=?').run(st, req.params.id);
       if (st === 'cancelado') store.restock(req.params.id); else store.unrestock(req.params.id);
+      // Aviso al cliente por WhatsApp y correo; al entregar, da las gracias y pide la reseña en Google.
+      if (!req.body.silent) { try { notify.orderStatus(db.prepare('SELECT * FROM orders WHERE id=?').get(req.params.id), reqBase(req)); } catch (e) { console.error('Aviso de estado:', e); } }
     }
     res.redirect(`/admin/pedidos/${req.params.id}?ok=` + encodeURIComponent('Estado actualizado.'));
   });
@@ -301,8 +306,63 @@ module.exports = ({ fmt, STATUS }) => {
     res.redirect('/admin/pagos?ok=' + encodeURIComponent('Método de pago guardado.'));
   });
 
+  // ---------- Correos masivos ----------
+  r.get('/correos', (req, res) => res.render('admin/mailing', {
+    N: notify.status(), campaigns: db.prepare('SELECT * FROM campaigns ORDER BY id DESC').all(),
+    subs: db.prepare('SELECT * FROM subscribers ORDER BY id DESC LIMIT 500').all(),
+    counts: db.prepare('SELECT COALESCE(SUM(active),0) active, COUNT(*) total FROM subscribers').get(),
+  }));
+  r.post('/correos/suscriptores', (req, res) => {
+    const b = req.body;
+    if (b.delete) { db.prepare('DELETE FROM subscribers WHERE id=?').run(b.delete); return res.redirect('/admin/correos#lista'); }
+    const found = String(b.emails || '').split(/[\s,;]+/).map(x => x.trim()).filter(Boolean);
+    let ok = 0; for (const e of found.slice(0, 5000)) if (notify.subscribe(e, '', 'manual')) ok++;
+    res.redirect('/admin/correos?ok=' + encodeURIComponent(`${ok} correo${ok === 1 ? '' : 's'} en la lista${found.length > ok ? ` (${found.length - ok} se descartaron por no ser válidos)` : ''}.`) + '#lista');
+  });
+  r.get('/correos/exportar.csv', (req, res) => {
+    const rows = db.prepare('SELECT email,name,source,active,created_at FROM subscribers ORDER BY id').all();
+    res.type('text/csv').attachment('suscriptores-kibomart.csv').send('email,nombre,origen,activo,fecha\n' + rows.map(x => [x.email, x.name, x.source, x.active, x.created_at].map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(',')).join('\n'));
+  });
+  const blank = { id: 'nuevo', subject: '', title: '', body: '', image: '', cta_text: 'Ver en la tienda', cta_url: '/catalogo', status: 'borrador' };
+  r.get('/correos/:id', (req, res, next) => {
+    const c = req.params.id === 'nuevo' ? blank : db.prepare('SELECT * FROM campaigns WHERE id=?').get(req.params.id);
+    if (!c) return next();
+    res.render('admin/campaign_form', { c, N: notify.status(), active: db.prepare('SELECT COUNT(*) n FROM subscribers WHERE active=1').get().n });
+  });
+  r.get('/correos/:id/vista', (req, res, next) => {
+    const c = db.prepare('SELECT * FROM campaigns WHERE id=?').get(req.params.id);
+    if (!c) return next();
+    res.set('Content-Security-Policy', "default-src 'none'; img-src * data:; style-src 'unsafe-inline'").send(notify.campaignHtml(c, notify.baseUrl(reqBase(req)), ''));
+  });
+  r.post('/correos/:id', upload.single('image'), wrap(async (req, res) => {
+    const b = req.body; let id = req.params.id;
+    const old = id === 'nuevo' ? null : db.prepare('SELECT * FROM campaigns WHERE id=?').get(id);
+    const go = (msg, err) => res.redirect(`/admin/correos/${id}?${err ? 'err' : 'ok'}=` + encodeURIComponent(msg));
+    if (b.delete && old) { if (old.status === 'enviando') return go('No se puede eliminar mientras se envía.', true); db.prepare('DELETE FROM campaigns WHERE id=?').run(id); removeFile(old.image); return res.redirect('/admin/correos'); }
+    if (old && !['borrador', 'pausada'].includes(old.status)) return go('Este envío ya salió; para mandar otro, crea un correo nuevo.', true);
+    let image = old ? old.image : '';
+    if (req.file && /^image\//.test(req.file.mimetype)) { removeFile(image); image = await saveImage(req.file, 1200); }
+    if (b.remove_image) { removeFile(image); image = ''; }
+    const vals = [String(b.subject || '').trim().slice(0, 150) || 'Novedades de Kibomart', String(b.title || '').trim().slice(0, 150), String(b.body || ''), image, String(b.cta_text || '').trim().slice(0, 60), String(b.cta_url || '').trim().slice(0, 300)];
+    if (old) db.prepare('UPDATE campaigns SET subject=?,title=?,body=?,image=?,cta_text=?,cta_url=? WHERE id=?').run(...vals, id);
+    else id = db.prepare('INSERT INTO campaigns(subject,title,body,image,cta_text,cta_url) VALUES(?,?,?,?,?,?)').run(...vals).lastInsertRowid;
+    const c = db.prepare('SELECT * FROM campaigns WHERE id=?').get(id);
+    if (b.action === 'test') {
+      const to = String(b.test_to || '').trim();
+      if (!notify.isEmail(to)) return go('Escribe un correo válido para la prueba.', true);
+      try { await notify.sendTest(c, notify.baseUrl(reqBase(req)), to); return go(`Prueba enviada a ${to}.`); }
+      catch (e) { return go('No se pudo enviar la prueba: ' + e.message, true); }
+    }
+    if (b.action === 'send') {
+      if (!notify.status().mail) return go('Falta configurar el correo (RESEND_API_KEY y MAIL_FROM en Railway).', true);
+      if (!db.prepare('SELECT COUNT(*) n FROM subscribers WHERE active=1').get().n) return go('Todavía no hay suscriptores activos.', true);
+      notify.startCampaign(id, reqBase(req)); return go('El envío empezó. Puedes salir de esta página: sigue solo.');
+    }
+    go('Borrador guardado.');
+  }));
+
   // ---------- Ajustes ----------
-  const KEYS = ['store_name', 'tagline', 'announcement', 'whatsapp', 'instagram', 'tiktok', 'email', 'city', 'low_stock',
+  const KEYS = ['google_write_review_url', 'store_name', 'tagline', 'announcement', 'whatsapp', 'instagram', 'tiktok', 'email', 'city', 'low_stock',
     'agencies', 'ship_methods', 'google_place_id', 'google_api_key', 'google_reviews_url'];
   r.get('/ajustes', (req, res) => res.render('admin/settings', { S: settings.all(), envKey: !!process.env.GOOGLE_PLACES_API_KEY, tempPass: !process.env.ADMIN_PASSWORD }));
   r.post('/ajustes', wrap(async (req, res) => {

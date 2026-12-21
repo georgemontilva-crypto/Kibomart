@@ -69,27 +69,37 @@
   <div class="grid"><% nuevos.forEach(p => { %><%- include('partials/card', { p }) %><% }) %></div>
 </section>
 
-<% if (rev.reviews.length) { %>
 <section class="wrap sec">
   <div class="sec__head">
-    <h2 class="logo-type">Lo que dicen en Google</h2>
+    <h2 class="logo-type"><%= rev.reviews.length ? 'Lo que dicen en Google' : '¿Ya compraste con nosotros?' %></h2>
     <% if (rev.rating) { %><p class="gscore"><b><%= rev.rating.toFixed(1) %></b> <span class="stars" style="--r:<%= rev.rating %>" aria-hidden="true"></span> <%= rev.count %> reseñas</p><% } %>
   </div>
+  <% if (rev.reviews.length) { %>
   <div class="reviews">
     <% rev.reviews.slice(0, 6).forEach(x => { %>
     <figure class="win review">
-      <div class="win__bar"><span class="win__title"><%= x.author %></span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div class="win__bar"><span class="win__title">reseña_de_google.txt</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
       <div class="review__body">
         <span class="stars" style="--r:<%= x.rating %>" role="img" aria-label="<%= x.rating %> de 5 estrellas"></span>
-        <blockquote><%= x.body.length > 260 ? x.body.slice(0, 257) + '…' : x.body %></blockquote>
-        <% if (x.date_label) { %><figcaption><%= x.date_label %></figcaption><% } %>
+        <blockquote><%= x.body.length > 240 ? x.body.slice(0, 237) + '…' : x.body %></blockquote>
+        <figcaption><span class="review__av" aria-hidden="true"><%= (x.author || '?').trim().charAt(0).toUpperCase() %></span><b><%= x.author %></b><% if (x.date_label) { %><small><%= x.date_label %></small><% } %></figcaption>
       </div>
     </figure>
     <% }) %>
   </div>
-  <% if (rev.url) { %><p class="center"><a class="btn btn--ghost" href="<%= rev.url %>" target="_blank" rel="noopener">Ver todas las reseñas en Google</a></p><% } %>
+  <% } %>
+  <div class="win reviewcta">
+    <div class="win__bar"><span class="win__title">califícanos.exe</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="reviewcta__body">
+      <span class="stars reviewcta__stars" aria-hidden="true"></span>
+      <p><%= rev.reviews.length ? '¿Compraste con nosotros? Cuéntalo en Google: tu reseña ayuda a otras personas a animarse.' : 'Tu opinión nos ayuda muchísimo. Cuéntanos en Google cómo te fue con tu pedido.' %></p>
+      <div class="reviewcta__btns">
+        <% if (rev.writeUrl) { %><a class="btn" href="<%= rev.writeUrl %>" target="_blank" rel="noopener">Dejar mi reseña</a><% } %>
+        <% if (rev.url) { %><a class="btn btn--ghost" href="<%= rev.url %>" target="_blank" rel="noopener">Ver todas en Google</a><% } %>
+      </div>
+    </div>
+  </div>
 </section>
-<% } %>
 
 <% if (posts.length) { %>
 <section class="wrap sec">

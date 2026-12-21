@@ -60,6 +60,19 @@ CREATE TABLE IF NOT EXISTS orders (
 CREATE TABLE IF NOT EXISTS order_items (
   id INTEGER PRIMARY KEY, order_id INTEGER NOT NULL REFERENCES orders(id) ON DELETE CASCADE,
   product_id INTEGER, variant_id INTEGER, name TEXT, variant_name TEXT, price INTEGER, qty INTEGER);
+CREATE TABLE IF NOT EXISTS events (
+  id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT DEFAULT '', created_at TEXT DEFAULT (datetime('now')));
+CREATE TABLE IF NOT EXISTS subscribers (
+  id INTEGER PRIMARY KEY, email TEXT UNIQUE NOT NULL COLLATE NOCASE, name TEXT DEFAULT '', source TEXT DEFAULT 'web',
+  active INTEGER DEFAULT 1, token TEXT UNIQUE NOT NULL, created_at TEXT DEFAULT (datetime('now')));
+CREATE TABLE IF NOT EXISTS campaigns (
+  id INTEGER PRIMARY KEY, subject TEXT NOT NULL, title TEXT DEFAULT '', body TEXT DEFAULT '', image TEXT DEFAULT '',
+  cta_text TEXT DEFAULT '', cta_url TEXT DEFAULT '', status TEXT DEFAULT 'borrador', base TEXT DEFAULT '',
+  total INTEGER DEFAULT 0, sent INTEGER DEFAULT 0, failed INTEGER DEFAULT 0,
+  created_at TEXT DEFAULT (datetime('now')), sent_at TEXT);
+CREATE TABLE IF NOT EXISTS campaign_sends (
+  campaign_id INTEGER NOT NULL REFERENCES campaigns(id) ON DELETE CASCADE, subscriber_id INTEGER NOT NULL,
+  ok INTEGER DEFAULT 1, PRIMARY KEY (campaign_id, subscriber_id));
 CREATE INDEX IF NOT EXISTS idx_variants_product ON variants(product_id);
 CREATE INDEX IF NOT EXISTS idx_images_product ON product_images(product_id);
 `);
@@ -143,5 +156,11 @@ function seed() {
   settings.set('seeded', '1');
 }
 seed();
+
+// Ajustes que se agregaron después del primer arranque: se crean si faltan, sin pisar lo que ya esté guardado.
+for (const [k, v] of Object.entries({
+  google_write_review_url: 'https://g.page/r/CVqtYj4-oHYbEBM/review',
+  google_reviews_url: 'https://g.page/r/CVqtYj4-oHYbEBM',
+})) if (!settings.get(k)) settings.set(k, v);
 
 module.exports = { db, settings, slugify, uniqueSlug, DATA_DIR, UPLOADS, PROOFS, ROOT };

@@ -30,6 +30,8 @@
     <h2>Reseñas de Google</h2>
     <div class="row"><label>Place ID de tu ficha de Google <input name="google_place_id" value="<%= S.google_place_id %>" placeholder="ChIJ…"></label>
       <label>Clave de Google Places API <input name="google_api_key" value="<%= S.google_api_key %>" <%= envKey ? 'placeholder="Configurada en Railway (GOOGLE_PLACES_API_KEY)"' : '' %> autocomplete="off"></label></div>
+    <label>Enlace para calificar la tienda (se envía al cliente cuando el pedido se marca «Entregado») <input name="google_write_review_url" value="<%= S.google_write_review_url %>" placeholder="https://g.page/r/…/review"></label>
+    <p class="muted">Con la clave de Google Places API la tienda trae sola las reseñas de 4 y 5 estrellas de esta ficha; el Place ID es opcional. Sin clave, se muestran las que copies en <a href="/admin/resenas">Reseñas</a>.</p>
     <label>Enlace a tus reseñas en Google (para el botón «Ver todas») <input name="google_reviews_url" value="<%= S.google_reviews_url %>" placeholder="https://g.page/…"></label>
   </section>
   <div class="actions actions--sticky"><button class="btn">Guardar ajustes</button></div>

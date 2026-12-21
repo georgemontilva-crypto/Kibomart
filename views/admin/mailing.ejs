@@ -1,0 +1,26 @@
+<%- include('partials/head', { title: 'Correos' }) %>
+<div class="headrow"><h1>Correos masivos</h1><a class="btn" href="/admin/correos/nuevo">Escribir correo</a></div>
+<% if (!N.mail) { %><p class="flash flash--warn"><b>El correo no está configurado.</b> Puedes preparar borradores, pero para enviar necesitas <code>RESEND_API_KEY</code> y <code>MAIL_FROM</code> en Railway (el remitente debe ser de un dominio verificado en Resend).</p>
+<% } else { %><p class="flash flash--ok">Los correos salen como <b><%= N.from %></b>.</p><% } %>
+<div class="stats"><div class="card stat"><b><%= counts.active %></b><span>suscriptores activos</span></div><div class="card stat"><b><%= counts.total - counts.active %></b><span>se dieron de baja</span></div><div class="card stat"><b><%= campaigns.filter(c => c.status === 'enviada').length %></b><span>correos enviados</span></div></div>
+<section class="card">
+  <h2>Envíos</h2>
+  <% if (!campaigns.length) { %><p class="muted">Aún no has escrito ningún correo. Úsalos para avisar de pedidos abiertos, cosas nuevas o eventos.</p><% } %>
+  <ul class="list"><% campaigns.forEach(c => { %><li><a href="/admin/correos/<%= c.id %>"><b><%= c.subject %></b></a>
+    <span><% if (c.status !== 'borrador') { %><%= c.sent %> de <%= c.total %> enviados<%= c.failed ? ' · ' + c.failed + ' fallidos' : '' %> <% } %><span class="status status--<%= { borrador: 'pendiente', enviando: 'enviado', enviada: 'entregado', pausada: 'cancelado' }[c.status] %>"><%= { borrador: 'Borrador', enviando: 'Enviando…', enviada: 'Enviado', pausada: 'Pausado por error' }[c.status] %></span></span></li><% }) %></ul>
+</section>
+<section class="card" id="lista">
+  <div class="headrow"><h2>Lista de suscriptores</h2><a href="/admin/correos/exportar.csv">Descargar lista (CSV)</a></div>
+  <p class="muted">Se suman solos quienes dejan su correo en el pie de la tienda o marcan la casilla en el checkout. Cada correo lleva un enlace para darse de baja.</p>
+  <form method="post" action="/admin/correos/suscriptores" class="form">
+    <label>Agregar correos a mano (uno por línea o separados por comas) <textarea name="emails" rows="3" placeholder="cliente@correo.com"></textarea></label>
+    <p class="muted">Agrega solo personas que te dieron permiso para escribirles: enviar a quien no lo pidió hace que tus correos caigan en spam y que Resend suspenda la cuenta.</p>
+    <div class="actions"><button class="btn btn--sec">Agregar a la lista</button></div>
+  </form>
+  <div class="tablewrap"><table class="table"><thead><tr><th>Correo</th><th>Origen</th><th>Estado</th><th></th></tr></thead><tbody>
+  <% subs.forEach(x => { %><tr><td><%= x.email %></td><td><%= { web: 'Pie de la tienda', checkout: 'Checkout', manual: 'A mano' }[x.source] || x.source %></td>
+    <td><span class="status status--<%= x.active ? 'entregado' : 'cancelado' %>"><%= x.active ? 'Activo' : 'De baja' %></span></td>
+    <td><form method="post" action="/admin/correos/suscriptores"><button class="linkbtn danger" name="delete" value="<%= x.id %>">Quitar</button></form></td></tr><% }) %>
+  </tbody></table></div>
+</section>
+<%- include('partials/foot') %>

@@ -7,6 +7,7 @@ const multer = require('multer');
 const { marked } = require('marked');
 const { db, settings, UPLOADS, PROOFS, DATA_DIR } = require('./src/db');
 const store = require('./src/store');
+const notify = require('./src/notify');
 
 const app = express();
 app.set('trust proxy', 1);
@@ -135,6 +136,7 @@ const proofUpload = multer({
   fileFilter: (req, file, cb) => cb(null, !!PROOF_TYPES[file.mimetype]),
 }).single('proof');
 
+const reqBase = (req) => `${req.protocol}://${req.get('host')}`;
 const hits = new Map();
 function limited(ip, max, windowMs) {
   const now = Date.now(), arr = (hits.get(ip) || []).filter(t => now - t < windowMs);
@@ -167,6 +169,11 @@ app.post('/api/pedido', (req, res) => {
     try {
       const o = store.createOrder(data, items, req.file ? req.file.filename : '');
       res.json({ ok: true, url: '/pedido/' + o.token });
+      // Avisos después de responder: si WhatsApp o el correo fallan, el pedido ya quedó registrado.
+      try {
+        if (b.newsletter) notify.subscribe(data.email, data.first_name, 'checkout');
+        notify.orderCreated(db.prepare('SELECT * FROM orders WHERE id=?').get(o.id), reqBase(req));
+      } catch (e2) { console.error('Avisos del pedido:', e2); }
     } catch (e) {
       drop();
       if (e instanceof store.OrderError) return res.status(409).json({ error: e.message });
@@ -204,10 +211,28 @@ app.get('/blog/:slug', (req, res, next) => {
   });
 });
 
-app.get('/robots.txt', (req, res) => res.type('text').send('User-agent: *\nDisallow: /admin\nDisallow: /pedido/\nDisallow: /checkout\n'));
+// Suscripción a novedades y baja
+app.post('/api/suscribir', (req, res) => {
+  if (limited('s:' + req.ip, 6, 3600e3)) return res.status(429).json({ error: 'Demasiados intentos. Prueba de nuevo más tarde.' });
+  if (!notify.subscribe(req.body.email, '', 'web')) return res.status(400).json({ error: 'Revisa tu email: no parece válido.' });
+  res.json({ ok: true });
+});
+app.get('/baja/:token', (req, res) => {
+  const sub = db.prepare('SELECT * FROM subscribers WHERE token=?').get(req.params.token);
+  res.set('X-Robots-Tag', 'noindex');
+  res.render('shop/unsub', { title: 'Darme de baja', sub, done: false });
+});
+app.post('/baja/:token', (req, res) => { // también atiende la baja de un clic de Gmail y Outlook
+  const sub = db.prepare('SELECT * FROM subscribers WHERE token=?').get(req.params.token);
+  if (sub) db.prepare('UPDATE subscribers SET active=0 WHERE id=?').run(sub.id);
+  res.set('X-Robots-Tag', 'noindex');
+  res.render('shop/unsub', { title: 'Darme de baja', sub, done: true });
+});
+
+app.get('/robots.txt', (req, res) => res.type('text').send('User-agent: *\nDisallow: /admin\nDisallow: /pedido/\nDisallow: /checkout\nDisallow: /baja/\n'));
 
 // ---------------- Admin ----------------
-app.use('/admin', require('./src/admin')({ fmt, STATUS }));
+app.use('/admin', require('./src/admin')({ fmt, STATUS, notify, reqBase }));
 
 app.use((req, res) => res.status(404).render('shop/404', { title: 'Página no encontrada' }));
 app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars

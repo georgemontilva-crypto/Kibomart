@@ -1,0 +1,12 @@
+<%- include('partials/head') %>
+<section class="wrap page page--narrow center">
+  <div class="win empty"><div class="win__bar"><span class="win__title">suscripción.exe</span><span class="win__btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="empty__body">
+      <% if (!sub) { %><h1 class="logo-type">Enlace no válido</h1><p>Este enlace de baja no existe o ya no sirve.</p>
+      <% } else if (done || !sub.active) { %><h1 class="logo-type">Listo</h1><p>Ya no enviaremos más correos a <b><%= sub.email %></b>.</p>
+      <% } else { %><h1 class="logo-type">¿Darte de baja?</h1><p>Dejaremos de enviar novedades a <b><%= sub.email %></b>.</p>
+        <form method="post"><button class="btn">Sí, darme de baja</button></form><% } %>
+      <a class="link" href="/">Volver a la tienda</a>
+    </div></div>
+</section>
+<%- include('partials/foot') %>

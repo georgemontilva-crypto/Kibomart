@@ -1,0 +1,35 @@
+<%- include('partials/head', { title: c.subject || 'Nuevo correo' }) %>
+<% const editable = ['borrador', 'pausada'].includes(c.status); %>
+<div class="headrow"><h1><%= c.id === 'nuevo' ? 'Nuevo correo' : c.subject %></h1><a href="/admin/correos">Volver a correos</a></div>
+<% if (c.status === 'enviando') { %><p class="flash flash--ok">Enviando: <b><%= c.sent %></b> de <%= c.total %>. Recarga la página para ver el avance.</p><% } %>
+<% if (c.status === 'enviada') { %><p class="flash flash--ok">Enviado a <b><%= c.sent %></b> suscriptores<%= c.failed ? ' · ' + c.failed + ' fallidos' : '' %>.</p><% } %>
+<% if (c.status === 'pausada') { %><p class="flash flash--err">El envío se pausó porque Resend rechazó un lote (<%= c.sent %> enviados, <%= c.failed %> sin enviar). Revisa el aviso en Inicio; al volver a enviar solo sale a quienes faltan.</p><% } %>
+<div class="cols">
+<form method="post" action="/admin/correos/<%= c.id %>" enctype="multipart/form-data" class="form">
+  <section class="card"><fieldset <%= editable ? '' : 'disabled' %> class="plain">
+    <label>Asunto <input name="subject" value="<%= c.subject %>" required placeholder="¡Pedido abierto de figuras!"></label>
+    <label>Título dentro del correo <input name="title" value="<%= c.title %>" placeholder="Llegaron cositas nuevas"></label>
+    <label>Mensaje <textarea name="body" rows="9" placeholder="Escribe aquí. Deja una línea en blanco entre párrafos."><%= c.body %></textarea></label>
+    <p class="muted">Formato rápido: <code>**negrita**</code> · <code>## Subtítulo</code> · <code>- lista</code> · <code>[texto](enlace)</code></p>
+    <div class="row"><label>Texto del botón <input name="cta_text" value="<%= c.cta_text %>"></label><label>Enlace del botón <input name="cta_url" value="<%= c.cta_url %>" placeholder="/catalogo?cat=figuras"></label></div>
+    <% if (c.image) { %><img class="bannerprev" src="/media/<%= c.image %>" alt=""><label class="check"><input type="checkbox" name="remove_image"> Quitar imagen</label><% } %>
+    <label>Imagen de cabecera (opcional) <input type="file" name="image" accept="image/*"></label>
+  </fieldset></section>
+  <% if (editable) { %>
+  <section class="card">
+    <div class="actions"><button class="btn btn--sec" name="action" value="save">Guardar borrador</button></div>
+    <h2>Probar antes de enviar</h2>
+    <div class="inline"><input type="email" name="test_to" value="<%= N.mailStore %>" placeholder="tu@correo.com" aria-label="Correo para la prueba"><button class="btn btn--sec" name="action" value="test">Enviarme una prueba</button></div>
+    <h2>Enviar a la lista</h2>
+    <p>Saldrá a <b><%= active %></b> suscriptor<%= active === 1 ? '' : 'es' %> activo<%= active === 1 ? '' : 's' %>.</p>
+    <div class="actions"><button class="btn" name="action" value="send" data-confirm-btn="¿Enviar este correo a <%= active %> suscriptores? No se puede deshacer.">Enviar a todos</button>
+      <% if (c.id !== 'nuevo') { %><button class="linkbtn danger" name="delete" value="1" data-confirm-btn="¿Eliminar este borrador?">Eliminar</button><% } %></div>
+  </section>
+  <% } %>
+</form>
+<section class="card"><h2>Vista previa</h2>
+  <% if (c.id === 'nuevo') { %><p class="muted">Guarda el borrador para ver cómo queda el correo.</p>
+  <% } else { %><iframe class="mailprev" src="/admin/correos/<%= c.id %>/vista" title="Vista previa del correo" sandbox></iframe><% } %>
+</section>
+</div>
+<%- include('partials/foot') %>

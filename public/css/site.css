@@ -244,6 +244,15 @@ label { display: grid; gap: .3rem; font-weight: 700; font-size: .92rem; }
 .reviews { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 1.6rem; }
 .review { margin: 0; } .review__body { padding: 1rem; display: grid; gap: .6rem; } .review blockquote { margin: 0; } .review figcaption { color: var(--muted); font: 500 .8rem var(--pixel); }
 
+.review figcaption { display: flex; align-items: center; gap: .55rem; color: var(--text); font-family: var(--body); font-size: .92rem; } .review figcaption small { color: var(--muted); font: 500 .78rem var(--pixel); margin-left: auto; }
+.review__av { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: linear-gradient(180deg, var(--cyan) 0 50%, var(--pink) 50%); color: var(--ink); font: 400 .95rem var(--display); border: 2px solid var(--ink); flex: none; }
+.review blockquote { line-height: 1.5; }
+.reviewcta__body { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; padding: 1.1rem 1.3rem; } .reviewcta__body p { flex: 1 1 260px; }
+.reviewcta__stars { font-size: 1.5rem; } .reviewcta__btns { display: flex; flex-wrap: wrap; gap: .8rem; }
+.checkline { display: flex; align-items: center; gap: .6rem; font-weight: 500; }
+.news { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1.5rem 2.5rem; align-items: center; padding: 2.5rem 0 2rem; border-bottom: 2px solid var(--blue-deep); }
+.news .logo-type { font-size: clamp(1.4rem, 1rem + 1.6vw, 2.1rem); margin-bottom: .4rem; } .news p { color: #cfdbff; }
+.news__form { display: grid; grid-template-columns: 1fr auto; gap: .6rem; } .news__form .hint { grid-column: 1 / -1; margin: 0; }
 /* Blog */
 .posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
 .postcard { transition: transform .14s, box-shadow .14s; } .postcard:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--pink); }
@@ -318,6 +327,7 @@ html.kb-intro .intro.is-go { animation: intro-out .55s cubic-bezier(.7, 0, .3, 1
   .slide { grid-template-columns: 1fr; min-height: 0; padding: 1.5rem 1.2rem 4rem; text-align: left; } .slide__art { order: -1; } .slide__art img { width: min(300px, 78%); margin: 0 auto; }
   .pdp, .co { grid-template-columns: 1fr; gap: 1.5rem; } .co__side { position: static; }
   .foot__in { grid-template-columns: 1fr 1fr; }
+  .news { grid-template-columns: 1fr; }
   /* En pantallas chicas las carpetas se deslizan de lado, en dos filas */
   .desktop { grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: 124px; gap: .2rem; overflow-x: auto; scroll-snap-type: x proximity; padding: .8rem .6rem .4rem; scrollbar-width: none;
     mask-image: linear-gradient(90deg, #000 86%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent); }

@@ -26,8 +26,9 @@
     <h2>Cambiar estado</h2>
     <form method="post" action="/admin/pedidos/<%= o.id %>/estado" class="inline">
       <select name="status"><% Object.entries(STATUS).forEach(([k, v]) => { %><option value="<%= k %>" <%= o.status === k ? 'selected' : '' %>><%= v %></option><% }) %></select>
-      <button class="btn">Actualizar estado</button></form>
-    <p class="muted">Al cancelar, las unidades vuelven al inventario automáticamente.</p>
+      <button class="btn">Actualizar estado</button>
+      <label class="check"><input type="checkbox" name="silent" value="1"> No avisar al cliente</label></form>
+    <p class="muted">Al cambiar el estado se avisa al cliente<%= N.whatsapp ? ' por WhatsApp' : '' %><%= N.whatsapp && N.mail ? ' y' : '' %><%= N.mail ? ' por correo' : '' %><%= !N.whatsapp && !N.mail ? ' (cuando actives WhatsApp o el correo en Railway)' : '' %>. En «Entregado» el mensaje da las gracias y pide calificar la tienda en Google. Al cancelar, las unidades vuelven al inventario.</p>
     <p><a href="/pedido/<%= o.token %>" target="_blank" rel="noopener">Ver la página que ve el cliente</a></p>
   </section>
 </div>

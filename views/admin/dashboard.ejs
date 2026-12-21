@@ -9,6 +9,9 @@
 <% if (stats.tracked < stats.variants) { %>
 <p class="flash flash--warn">Hay <b><%= stats.variants - stats.tracked %></b> opciones sin cantidad cargada: se venden como «disponible» o «agotado» a mano. Escribe cuántas unidades tienes en <a href="/admin/inventario">Inventario</a> y la tienda las descontará sola con cada pedido.</p>
 <% } %>
+<% if (!N.whatsapp) { %><p class="flash flash--warn"><b>WhatsApp sin activar.</b> Los avisos de pedido y el mensaje de gracias con el enlace para calificar en Google no saldrán por WhatsApp hasta que pongas <code>TEXTMEBOT_KEY</code> y <code>WHATSAPP_TIENDA</code> en Railway.</p><% } else if (!N.whatsappStore) { %><p class="flash flash--warn">Falta <code>WHATSAPP_TIENDA</code> (tu número con prefijo de país) para que te llegue cada pedido nuevo por WhatsApp.</p><% } %>
+<% if (!N.mail) { %><p class="flash flash--warn"><b>Correo sin activar.</b> Para los avisos por correo y los envíos masivos, pon <code>RESEND_API_KEY</code> y <code>MAIL_FROM</code> en Railway.</p><% } %>
+<% if (failed.length) { %><div class="flash flash--err"><b>Avisos que no salieron (últimos 2 días):</b><ul><% failed.forEach(f => { %><li><%= f.kind === 'whatsapp_fallido' ? 'WhatsApp' : 'Correo' %>: <%= f.detail %></li><% }) %></ul></div><% } %>
 <div class="cols">
   <section class="card">
     <h2>Últimas unidades <span class="pill pill--pink"><%= lowStock.length %></span></h2>

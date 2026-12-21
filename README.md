@@ -22,6 +22,12 @@ La primera vez se cargan los 194 productos de `seed/products.json` con sus fotos
 | `DATA_DIR` | `/data` (la ruta del volumen) |
 | `ADMIN_PASSWORD` | Contraseña del panel `/admin`. Sin ella se genera una temporal que sale en los logs |
 | `SESSION_SECRET` | Opcional. Texto largo al azar para firmar la sesión del panel |
+| `TEXTMEBOT_KEY` | Clave de TextMeBot: activa los avisos por WhatsApp (pedido recibido, cambios de estado y, al entregar, gracias + enlace para calificar en Google) |
+| `WHATSAPP_TIENDA` | Tu número con prefijo de país, para recibir cada pedido nuevo |
+| `WHATSAPP_PAIS` | Prefijo que se añade si el cliente escribe su número sin él (por defecto 58) |
+| `RESEND_API_KEY`, `MAIL_FROM` | Correo con Resend: avisos de pedido y envíos masivos. El remitente debe ser de un dominio verificado |
+| `MAIL_TIENDA` | Correo donde la tienda recibe el aviso de cada pedido nuevo |
+| `PUBLIC_URL` | Dirección pública de la tienda (para los enlaces de correos y WhatsApp) |
 | `GOOGLE_PLACES_API_KEY` | Opcional. Clave de Places API para traer las reseñas de Google (también se puede poner en Ajustes) |
 
 ## Cómo funciona el inventario
