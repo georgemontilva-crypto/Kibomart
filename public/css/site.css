@@ -262,9 +262,53 @@ label { display: grid; gap: .3rem; font-weight: 700; font-size: .92rem; }
 .foot__logo { height: 38px; width: auto; margin-bottom: .8rem; }
 .foot nav { display: grid; gap: .45rem; align-content: start; } .foot h3 { font: 700 .95rem var(--pixel); color: var(--pink); margin-bottom: .2rem; }
 .foot nav a { color: var(--text); text-decoration: none; } .foot nav a:hover { color: var(--cyan); text-decoration: underline; }
-.foot__end { padding: 1rem 0 1.6rem; color: var(--muted); font-size: .85rem; }
+.foot__end { padding: 1rem 5rem 1.6rem 0; color: var(--muted); font-size: .85rem; }
 .toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); z-index: 50; width: max-content; max-width: calc(100% - 2rem); background: var(--frost); color: var(--ink); border: 2px solid var(--ink); border-radius: 10px; box-shadow: 5px 5px 0 var(--pink); padding: .7rem 1rem; font-weight: 700; }
 .toast a { color: var(--blue-deep); }
+
+/* Carrito flotante */
+.fab { position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 30; width: 62px; height: 62px; border-radius: 16px; border: 2px solid var(--ink); cursor: pointer; color: var(--ink); display: grid; place-items: center;
+  background: linear-gradient(180deg, var(--cyan) 0 50%, var(--pink) 50% 100%); box-shadow: 5px 5px 0 var(--blue); transition: transform .12s, box-shadow .12s; view-transition-name: fab; }
+.fab:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--blue); }
+.fab .cartbtn__n { top: -10px; right: -10px; border: 2px solid var(--ink); min-width: 26px; height: 26px; line-height: 22px; border-radius: 13px; }
+.shade { position: fixed; inset: 0; z-index: 40; background: rgba(5, 6, 15, .6); backdrop-filter: blur(3px); opacity: 0; transition: opacity .3s; }
+.shade.is-on { opacity: 1; }
+.drawer { position: fixed; z-index: 41; top: 12px; bottom: 12px; right: 12px; width: min(430px, calc(100% - 24px)); display: flex; flex-direction: column;
+  border: 2px solid var(--blue); border-radius: 16px; background: var(--panel); box-shadow: -8px 8px 0 var(--blue-deep); overflow: hidden;
+  transform: translateX(calc(100% + 30px)); visibility: hidden; transition: transform .38s cubic-bezier(.2, .9, .25, 1), visibility .38s; }
+.drawer.is-open { transform: none; visibility: visible; }
+.drawer .win__bar { padding: .5rem .6rem .5rem .9rem; font-size: .95rem; } .drawer .win__bar .x { background: var(--pink); color: var(--ink); border-color: var(--ink); width: 30px; height: 30px; }
+.drawer__body { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: .4rem 1rem 1rem; gap: .8rem; }
+.drawer__body .cartlist { flex: 1; overflow-y: auto; margin: 0 -1rem; padding: 0 .2rem; }
+.drawer__body .cartlist li { grid-template-columns: 56px 1fr auto; gap: .5rem .8rem; padding: .8rem; }
+.drawer__body .cartlist img { width: 56px; height: 56px; grid-row: span 2; } .drawer__body .cartlist .x { grid-row: 1; grid-column: 3; }
+.drawer__body .cartlist .qty { grid-column: 2; justify-self: start; } .drawer__body .cartlist__price { grid-column: 3; }
+.drawer__body .carttotal { border-top: 2px solid var(--blue-deep); padding-top: .9rem; } .drawer__body .carttotal .btn { flex: 1; }
+.cartempty { display: grid; gap: 1rem; justify-items: start; padding: 1rem 0; }
+html.lock { overflow: hidden; }
+
+/* Animación del logo al entrar */
+.intro { display: none; }
+html.kb-intro { overflow: hidden; }
+html.kb-intro .intro { display: grid; place-items: center; position: fixed; inset: 0; z-index: 100; cursor: pointer; background: radial-gradient(40rem 26rem at 50% 45%, #14205f, var(--void) 70%); animation: intro-out .55s cubic-bezier(.7, 0, .3, 1) 2s both; }
+.intro__in { display: grid; justify-items: center; gap: 1.4rem; width: min(520px, 82vw); font: 500 .9rem var(--pixel); color: var(--blue-soft); }
+.intro__in img { animation: intro-pop .9s cubic-bezier(.2, 1.5, .4, 1) both, floaty 5s ease-in-out .9s infinite; filter: drop-shadow(0 0 40px rgba(127, 239, 240, .35)); }
+.intro__bar { width: min(280px, 70%); height: 18px; border: 2px solid var(--blue); border-radius: 6px; padding: 2px; background: var(--navy); animation: intro-fade .4s .5s both; }
+.intro__bar i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--cyan), var(--pink)); animation: intro-load 1.3s steps(12) .6s both; }
+.intro__in span { animation: intro-fade .4s .5s both; }
+@keyframes intro-pop { 0% { transform: scale(.2) rotate(-14deg); opacity: 0; } 60% { opacity: 1; } 100% { transform: none; } }
+@keyframes intro-load { from { width: 0; } to { width: 100%; } }
+@keyframes intro-fade { from { opacity: 0; } }
+@keyframes intro-out { to { transform: translateY(-100%); visibility: hidden; } }
+
+/* Paso suave entre páginas */
+@view-transition { navigation: auto; }
+.top { view-transition-name: top; }
+::view-transition-old(root) { animation: vt-out .2s ease-in both; }
+::view-transition-new(root) { animation: vt-in .38s cubic-bezier(.2, .8, .3, 1) both; }
+@keyframes vt-out { to { opacity: 0; transform: translateY(-10px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(18px); } }
+.no-vt main { animation: vt-in .4s cubic-bezier(.2, .8, .3, 1) both; }
 
 @media (max-width: 900px) {
   .top__in { flex-wrap: wrap; gap: .5rem .7rem; } .top__logo img { height: 28px; }
