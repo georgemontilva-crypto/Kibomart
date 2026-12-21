@@ -40,7 +40,10 @@
     const done = () => { document.documentElement.classList.remove('kb-intro'); intro.remove(); };
     intro.addEventListener('animationend', e => { if (e.animationName === 'intro-out') done(); });
     intro.addEventListener('click', done);
-    setTimeout(done, 3200);
+    // La secuencia arranca cuando el logo ya cargó, para que no se corte a la mitad.
+    const logo = $('[data-intro-logo]');
+    const go = () => { if (intro.classList.contains('is-go')) return; intro.classList.add('is-go'); setTimeout(done, 4200); };
+    if (logo.complete) go(); else { logo.addEventListener('load', go); logo.addEventListener('error', done); setTimeout(go, 1500); }
   }
   if (!('CSSViewTransitionRule' in window)) document.documentElement.classList.add('no-vt');
 
