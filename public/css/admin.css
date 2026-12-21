@@ -1,5 +1,7 @@
 :root { --void: #05060f; --navy: #0b1030; --panel: #101848; --blue: #3b6cd4; --blue-deep: #2447a3; --cyan: #7feff0; --pink: #e58ae0; --frost: #eef6fa; --ink: #0d1440; --text: #e9f1ff; --muted: #9fb0dc; }
 * { box-sizing: border-box; }
+html { color-scheme: dark; scrollbar-color: var(--blue) var(--navy); }
+.tabs, .abar nav { scrollbar-width: none; } .tabs::-webkit-scrollbar, .abar nav::-webkit-scrollbar { display: none; }
 body { margin: 0; font: 500 .96rem/1.5 'Nunito', system-ui, sans-serif; background: var(--void); color: var(--text); }
 a { color: var(--cyan); } img { max-width: 100%; }
 h1 { font: 400 1.7rem/1.2 'Russo One', sans-serif; margin: 0 0 1rem; } h2 { font: 700 1.05rem 'Pixelify Sans', monospace; color: var(--pink); margin: 1.2rem 0 .6rem; } h2:first-child { margin-top: 0; }

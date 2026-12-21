@@ -6,7 +6,8 @@
   --shadow: 6px 6px 0 var(--blue-deep);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; color-scheme: dark; scrollbar-color: var(--blue) var(--navy); }
+.chips, .top__nav, .pdp__thumbs { scrollbar-width: none; } .chips::-webkit-scrollbar, .top__nav::-webkit-scrollbar, .pdp__thumbs::-webkit-scrollbar { display: none; }
 body {
   margin: 0; font: 500 1rem/1.55 var(--body); color: var(--text); background-color: var(--void);
   background-image:
@@ -159,7 +160,7 @@ input[type=checkbox], input[type=radio] { width: 1.1rem; height: 1.1rem; accent-
 @keyframes pulse { 50% { box-shadow: 0 0 0 5px rgba(229, 138, 224, .35); } }
 
 /* Catálogo */
-.chips { display: flex; gap: .5rem; overflow-x: auto; padding: 4px 4px .8rem; margin: 0 -4px; scrollbar-width: thin; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 4px 4px .8rem; margin: 0 -4px; }
 .chip { flex: none; padding: .38rem .8rem; border-radius: 8px; border: 2px solid var(--blue-deep); color: var(--text); text-decoration: none; font: 500 .88rem var(--pixel); background: var(--navy); }
 .chip:hover { border-color: var(--cyan); }
 .chip[aria-current] { background: linear-gradient(180deg, var(--cyan) 0 50%, var(--pink) 50%); color: var(--ink); border-color: var(--ink); font-weight: 700; }
@@ -270,6 +271,7 @@ label { display: grid; gap: .3rem; font-weight: 700; font-size: .92rem; }
   .foot__in { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) {
+  .chips { flex-wrap: nowrap; overflow-x: auto; }
   .grid { grid-template-columns: 1fr 1fr; gap: 1rem .8rem; } .pcard { box-shadow: 4px 4px 0 var(--blue-deep); } .pcard__body { padding: .6rem .65rem .8rem; } .pcard__name { font-size: .92rem; }
   .fields { grid-template-columns: 1fr; } .desktop { grid-template-columns: repeat(3, 1fr); }
   .cartlist li { grid-template-columns: 56px 1fr auto; } .cartlist img { width: 56px; height: 56px; } .cartlist__price { grid-column: 2; text-align: left; } .cartlist .qty { grid-column: 2; justify-self: start; } .cartlist .x { grid-row: 1; grid-column: 3; }
